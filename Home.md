@@ -71,7 +71,7 @@ Explore the depths of the Eryxian universe through these key sections:
 
 ## Community
 
-Join us in expanding the Eryxian universe! This wiki is an ongoing project, and we welcome players passionate about this unique setting. See our [Contribution Guidelines](Contribution-Guidelines) to learn how you can help.
+Become part of the Eryxian community and help us build this unique world! Find out more on our [Get Involved](Get-Involved) page. 
 ***
 
 ***

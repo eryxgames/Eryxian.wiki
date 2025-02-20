@@ -6,7 +6,7 @@ The Eryxian universe is an ever-expanding project, built on the principles of op
 
 The most valuable contribution you can make right now is to experience the Eryxian universe firsthand. We are committed to making Eryxia accessible to everyone, offering a variety of free and open-source options:
 
-*   **Eryxian (Card Game):** [Link to game page/store/download] - Dive into the strategic challenges of building a civilization on Eryxia. Available as a free print-and-play PDF and on Tabletop Simulator.
+*   **Eryxian (Card Game):** [Link to github main page for Eryxian projects](https://github.com/eryxgames) - Dive into the strategic challenges of building a civilization on Eryxia. Soon available as a free print-and-play PDF and on Tabletop Simulator.
 *   **Cargo:** [Link to Cargo game](https://github.com/eryxgames/Cargo) - Embark on a text-based space trading adventure (free and open-source).
 *   **Stardrift:** [Link to Stardrift adventure game](https://github.com/eryxgames/Stardrift) - Explore the cosmos in this text-based adventure (free and open-source, running on the [CLIo game engine](https://github.com/eryxgames/CLIo)).
 *   **Gordian:** [Link to Gordian latest version](https://github.com/eryxgames/Gordian) - Master the art of resource management in this text-based strategy game (free and open-source).

@@ -406,6 +406,7 @@ Life on Eryxia, particularly among the more complex organisms, is characterized 
 
 The Flux-Shift system is a defining feature of Eryxian biology, making its lifeforms remarkably adaptable, diverse, and often unpredictable. This system adds a layer of complexity and wonder to the exploration of this alien world.
 
+# Lifeforms
 
 ## Eryxian Fauna: A Glimpse into the Bizarre
 

@@ -5,6 +5,8 @@
     * [Geology](Eryxian-World#geology)
     * [Atmosphere](Eryxian-World#atmosphere)
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
+    * [Lifeforms](Eryxian-World#lifeforms)
+
 
 * [Eryxian Civilizations](Eryxian-Civilizations)
     * [The Aerav](Eryxian-Civilizations#the-aerav)

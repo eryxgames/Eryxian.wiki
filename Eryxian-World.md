@@ -183,6 +183,7 @@ Eryxia's plankton oceans are vast and vital to the planet's ecosystem. Their com
 *   **Storms and Radiation:** Be prepared for sudden and severe weather events, as well as fluctuations in radiation levels.
 
 
+# Geology
 
 ## Eryxia's Volcanism: Fire Beneath the Waves
 

@@ -67,7 +67,7 @@ From the surface of Eryxia, the sky is a breathtaking display:
 
 Eryxia is a world of constant change, a place where the familiar laws of planetary science are bent and broken. It is a challenging, but ultimately rewarding, environment for those brave enough to explore its mysteries. Good luck, researcher. You'll need it.
 
-
+# Atmosphere
 ## Eryxia's Atmosphere: A Layered Realm
 
 Eryxia's atmosphere is not a uniform blanket, but a complex, layered system, influenced by the planet's unique chemistry, biology, and the gravitational dance of its three suns. This creates distinct zones with varying conditions, posing both challenges and opportunities for life, including humans.

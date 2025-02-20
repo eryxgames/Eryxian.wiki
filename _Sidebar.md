@@ -1,5 +1,3 @@
-[Eryxian World](https://github.com/eryxgames/eryxian/wiki/Eryxian-World)
-
 * [Home](Home)
 
 * [Eryxian World](Eryxian-World)

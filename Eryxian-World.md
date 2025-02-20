@@ -1,7 +1,11 @@
+# Welcome to Eryxia: A World of Three Suns
 
-# Welcome to Eryxia: A World Bathed in Three Suns
+You stand on the surface of Eryxia, and the first thing that strikes you is the *light*. It's a shifting tapestry of white-blue, tinged with the crimson of a second sun, and punctuated by the distant, ominous orange of a third. The air is thick, heavy with the scent of unfamiliar blossoms and the musk of unseen creatures, a symphony of clicks, chirps, and roars rising from the dense jungle. Beneath your feet, the ground pulses with a subtle, alien energy. This is Eryxia, a world where the familiar laws of nature are twisted, where survival demands adaptability, and where breathtaking beauty masks constant, terrifying change.
 
-You stand on the surface of Eryxia, a vibrant jungle world unlike any other in the known galaxy. 
+*Excerpt from a Scout Researcher's Log:*
+> "Day 14 on Eryxia.  The initial awe is beginning to give way to a bone-deep understanding of just how alien this world truly is.  The light… it’s never constant.  Athe’s harsh glare, Nyx’s bloody sunsets, and always that unsettling orange glow of Khao on the horizon, a constant reminder of the coming storm.  I saw a creature today, a "Nightstinger" the local Ystai call it, shift its form before my eyes, melting into the jungle foliage like a phantom.  The scientists back home would call it "Flux-Shift," adaptation at its peak.  I call it terrifying.  We've lost two drones to the atmospheric turbulence, and comms with the orbiting station are intermittent at best.  But there's something here… something that calls to me, an always persistent undercurrent of ancient secrets and unimaginable possibilities, a pull towards the unknown. I have to push on."
+
+Eryxia, a jewel of the GW Orionis system, defies easy categorization. It's a living laboratory where life has *embraced* the flux of three suns, evolving along paths unimaginable on Earth. Vast jungles teem with creatures that shift their forms as readily as the clouds, and oceans pulse with bioluminescent radiotrophic life. From the breathable heights where the Aerav glide, to the crushing depths concealing ancient secrets, Eryxia challenges our understanding of biology, physics, and the very nature of existence. *This is not just a world to be observed, but a mystery to be unraveled.*
 
 ## The Athe System: A Symphony of Chaos
 

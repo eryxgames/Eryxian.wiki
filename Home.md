@@ -69,9 +69,10 @@ Explore the depths of the Eryxian universe through these key sections:
 *   **[Eryxian Civilizations](Eryxian-Civilizations):** Discover the diverse cultures, technologies, and societies of the Eryxian species, and their place within the broader galactic context and that of other civilizations across time and space.
 *   **[Eryxian Mythos](Eryxian-Mythos):** Unravel the myths, legends, and religions of the Eryxians, and explore the profound mysteries of Eryxia's past, including the legacy of its lost civilization.
 
+***
 ## Community
 
 Become part of the Eryxian community and help us build this unique world! Find out more on our [Get Involved](Get-Involved) page. 
-***
+
 
 ***

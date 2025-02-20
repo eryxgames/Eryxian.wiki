@@ -67,8 +67,6 @@ From the surface of Eryxia, the sky is a breathtaking display:
 
 Eryxia is a world of constant change, a place where the familiar laws of planetary science are bent and broken. It is a challenging, but ultimately rewarding, environment for those brave enough to explore its mysteries. Good luck, researcher. You'll need it.
 
-# Welcome to Eryxia: A World Bathed in Three Suns
-
 
 ## Eryxia's Atmosphere: A Layered Realm
 
@@ -185,8 +183,6 @@ Eryxia's plankton oceans are vast and vital to the planet's ecosystem. Their com
 *   **Storms and Radiation:** Be prepared for sudden and severe weather events, as well as fluctuations in radiation levels.
 
 
-# Welcome to Eryxia: A World Bathed in Three Suns
-
 
 ## Eryxia's Volcanism: Fire Beneath the Waves
 
@@ -270,8 +266,6 @@ Areas far from vents and with low radiation penetration may be relatively barren
 *   **Uncharted Territory:** Much of Eryxia's deep ocean remains unexplored, presenting both opportunities and dangers.
 
 
-# Welcome to Eryxia: A World Bathed in Three Suns
-
 
 ## Eryxia's Foundation of Life: The Producers
 
@@ -333,8 +327,6 @@ The ecosystems of Eryxia are built upon a foundation of "simpler" lifeforms – 
 * **Carnivorous Plants:** Be aware of them in every zone of the ground.
 
 This foundational life provides the energy and resources that support the more complex and diverse fauna of Eryxia, which we will explore next. The interactions between these organisms, and their adaptations to the planet's unique environment, create a truly alien and fascinating ecosystem.
-
-# Welcome to Eryxia: A World Bathed in Three Suns
 
 
 ## Eryxian Metamorphosis: The Flux-Shift System
@@ -412,8 +404,6 @@ Life on Eryxia, particularly among the more complex organisms, is characterized 
 *   **Complex Interactions:** The interplay between genetics, environment, and horizontal gene transfer creates a highly complex and dynamic system.
 
 The Flux-Shift system is a defining feature of Eryxian biology, making its lifeforms remarkably adaptable, diverse, and often unpredictable. This system adds a layer of complexity and wonder to the exploration of this alien world.
-
-# Welcome to Eryxia: A World Bathed in Three Suns
 
 
 ## Eryxian Fauna: A Glimpse into the Bizarre
@@ -509,8 +499,6 @@ Eryxia's unique environment has fostered the evolution of a diverse and often te
 *   **Unpredictability:** Eryxian ecosystems are dynamic and complex, with unpredictable interactions between species.
 
 This section provides a glimpse into the diversity and strangeness of Eryxian fauna, highlighting their adaptations to the planet's unique conditions and the dynamic nature of their life cycles. It reinforces the need for caution and careful observation when exploring this alien world. This prepares us well for adding even more detail and complexity to Eryxia's ecosystem.
-
-# Welcome to Eryxia: A World Bathed in Three Suns
 
 ## Eryxian Fauna: A Deeper Dive into the Bizarre
 
@@ -627,8 +615,6 @@ Continuing our exploration of Eryxia's remarkable fauna, we delve deeper into th
 *   **Scientific Notes:** Octogoth represents the peak of Eryxian adaptability, able to modify its morphology, physiology, and behavior to thrive in a wide range of environments.
 
 These detailed descriptions further establish the unique and often bizarre nature of Eryxian fauna, highlighting their adaptations to the planet's challenging conditions. The emphasis on scientific plausibility (within the context of a fictional world) adds to the sense of realism and wonder, making Eryxia a compelling setting for exploration and adventure.
-
-# Welcome to Eryxia: A World Bathed in Three Suns
 
 
 ## The Indigenous Eryxians: A Mosaic of Humanity

@@ -502,8 +502,6 @@ Eryxia's unique environment has fostered the evolution of a diverse and often te
 
 This section provides a glimpse into the diversity and strangeness of Eryxian fauna, highlighting their adaptations to the planet's unique conditions and the dynamic nature of their life cycles. It reinforces the need for caution and careful observation when exploring this alien world. This prepares us well for adding even more detail and complexity to Eryxia's ecosystem.
 
-## Eryxian Fauna: A Deeper Dive into the Bizarre
-
 Continuing our exploration of Eryxia's remarkable fauna, we delve deeper into the adaptations, life cycles, and ecological roles of some of its most notable creatures.
 
 **9. Alpha Ripper & Beta Ripper:**

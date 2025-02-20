@@ -20,6 +20,8 @@
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)
     * [The Chaos Cycle](Eryxian-Mythos#the-chaos-cycle)
 
+* [Get Involved](Get-Involved)
+
 * [Contributing](Contributing)
 * [Discussion](Discussion)
 

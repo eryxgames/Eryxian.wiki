@@ -65,7 +65,7 @@ These projects offer diverse perspectives and gameplay experiences within a shar
 
 Explore the depths of the Eryxian universe through these key sections:
 
-*   **[Eryxian World](Eryxian-World):** Delve into the scientific (and pseudo-scientific) foundations of Eryxia: its astronomy, geology, atmosphere, oceans, biomes, and the incredible adaptations of its flora and fauna.
+*   **[Eryxian World](Eryxian-World):** Delve into the scientific and speculative exobiology and astrophysics foundations of Eryxia: its unique astronomy, geology, atmosphere, oceans, biomes, and the incredible adaptations of its flora and fauna.
 *   **[Eryxian Civilizations](Eryxian-Civilizations):** Discover the diverse cultures, technologies, and societies of the Eryxian species, and their place within the broader galactic context and that of other civilizations across time and space.
 *   **[Eryxian Mythos](Eryxian-Mythos):** Unravel the myths, legends, and religions of the Eryxians, and explore the profound mysteries of Eryxia's past, including the legacy of its lost civilization.
 

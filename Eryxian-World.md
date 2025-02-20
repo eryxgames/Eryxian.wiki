@@ -1,0 +1,1 @@
+Eryxian World details

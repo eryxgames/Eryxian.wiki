@@ -1,4 +1,4 @@
-# Get Involved with the Eryxian Universe!
+# Join us in expanding the Eryxian universe!
 
 The Eryxian universe is an ever-expanding project, built on the principles of open access, community engagement, and a passion for exploring the intersection of science and imagination. At the heart of the Eryxian project is the belief that the best stories and the most engaging games are created collaboratively, and we invite you to join us on this journey!
 

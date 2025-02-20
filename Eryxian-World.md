@@ -266,6 +266,7 @@ Areas far from vents and with low radiation penetration may be relatively barren
 *   **Uncharted Territory:** Much of Eryxia's deep ocean remains unexplored, presenting both opportunities and dangers.
 
 
+# Flora and Fauna
 
 ## Eryxia's Foundation of Life: The Producers
 

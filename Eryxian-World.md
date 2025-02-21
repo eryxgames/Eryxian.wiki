@@ -11,11 +11,17 @@ Eryxia, a jewel of the GW Orionis system, defies easy categorization. It's a liv
 
 Eryxia orbits within the **GW Orionis** system, a young and dynamic trinary star system located in the constellation Orion. But don't expect a typical, orderly solar system. GW Orionis is a place of cosmic upheaval, where gravitational forces clash and planets are forged in the crucible of a warped protoplanetary disk.
 
+*Captain's Log, Transport Vessel *Stardust*, Entry 742:*
+> "Approaching the Eryxian system. The protoplanetary disk is even more complex than the simulations predicted. The three-star interaction creates resonance patterns we're only beginning to understand. The potential for rogue planetesimals is… significant. Dr. Chen is ecstatic – he's already talking about a dozen new research papers. I'm more concerned with the structural integrity of the hull. We're running radiation shielding at maximum, and I've ordered a full sensor sweep for any uncharted debris. This is either the most important scientific discovery of our generation, or the most spectacular suicide run. Perhaps both."
+
 **The Stars:**
 
 *   **Athe (GW Ori A):** Your primary sun, a G-type star similar to Earth's sun, but slightly larger and hotter. Athe provides the bulk of Eryxia's light and warmth, bathing the world in a slightly whiter daylight than you might be accustomed to.
 *   **Nyx (GW Ori B):** A red dwarf star (M4V), significantly smaller and cooler than Athe. Nyx orbits Athe in a moderately eccentric orbit, with a period of roughly 50-70 Earth years. This creates the **Nyx Season**, a period when Nyx appears larger and brighter in the sky, casting a reddish hue over Eryxia and bringing increased radiation.
 *   **Khao (GW Ori C):** A distant, eccentric K-type giant star (K5III). Khao orbits the Athe-Nyx pair at a vast distance, with an orbital period of thousands of years. Most of the time, Khao is a bright, orange-red point of light. However, during its perihelion approach (the **Chaos Cycle**), Khao becomes a dominant force, bathing Eryxia in intense orange light and heat, and triggering significant gravitational disturbances.
+
+*Captain's Log, Supply Vessel *Horizon*, Entry 285:*
+>"Another run to Eryxia. Another trip through the rings. Honestly, it's starting to feel routine. Set the autopilot, run the diagnostics, pray you don't hit a rock the size of a small moon. The view's still spectacular, though. You never quite get used to seeing those swirling colors, the way the light plays off the dust. It's like flying through a nebula, only… denser. And more dangerous. Still, the pay's good, and the colonists need their supplies. Just another day at the office, I guess. Just hoping the 'office' doesn't decide to redecorate itself while we're here."
 
 **The Rings of Creation (and Destruction):**
 
@@ -24,6 +30,9 @@ The defining feature of the Athe system is its **warped protoplanetary disk**. T
 *   **Inner Ring:** A volatile zone of intense radiation and heat.
 *   **Middle Ring:** Eryxia's home. This ring lies at a distance where, surprisingly, a habitable zone exists.
 *   **Outer Ring:** A colder region, potentially containing icy planetesimals.
+
+*Captain's Log, Freighter *Icarus*, Entry 47 (Final Entry?):*
+> "They call it the Athe system.  I call it the [INDECIPHERABLE] of [INDECIPHERABLE].  We entered the outer ring three days ago.  The sensors are screaming warnings, the hull is groaning, and the crew… they're starting to see things. [STATIC] Shadows in the dust clouds, whispers in the static.  The old-timers talk about the [INDECIPHERABLE] Cycle, about Khao's return.  They say these rings are the graveyard of stars, and that Eryxia itself is a cursed world.  I dismissed it as superstition… until now.  Something's out there. Something *big*. And I don't think it wants us here…" [STATIC]
 
 **Eryxia: The Improbable Planet**
 
@@ -75,6 +84,13 @@ Eryxia is a world of constant change, a place where the familiar laws of planeta
 ## Eryxia's Atmosphere: A Layered Realm
 
 Eryxia's atmosphere is not a uniform blanket, but a complex, layered system, influenced by the planet's unique chemistry, biology, and the gravitational dance of its three suns. This creates distinct zones with varying conditions, posing both challenges and opportunities for life, including humans.
+
+*Dr. Aris Thorne, Xenobiology Team - Eryxia Research Station - Day 42*
+> The aurora tonight… it was intense.  Greens and reds I've only ever seen in spectral layering visualizations before, but with this… violet undertone, almost silver in places.  The Eryxians call it the "Khao's Breath," a precursor to increased radiation.  We've been told to stay indoors during peak displays, but… I couldn't resist.  I had to see it.
+
+> The readings are off the charts.  Not just the usual solar wind particles, but heavier elements, too… things that shouldn't be there.  The atmospheric chemistry is shifting again.  It's like the planet is… exhaling.  And the smell… metallic, acrid, almost… electric.
+
+> The team is on edge.  We lost contact with Outpost Gamma for three hours during the peak.  They're okay, thankfully, but their sensors were fried.  Dr. Chen is muttering about "radiotrophic anomalies" and "Flux-storms."  I'm starting to think this breathable layer is less a haven and more a… a cage, suspended between the fire of the stars and the crushing depths below.  I keep telling myself it's just science, just data… but tonight, under that shimmering, toxic sky, I felt something else.  Fear.  And… awe.
 
 **Atmospheric Composition:**
 
@@ -154,6 +170,9 @@ Eryxia is prone to:
     *   Nyx Season: Reddish or orange hue.
     *   Khao Perihelion: Brilliant orange-red.
 *   **Stars:** Frequently obscured by rings and atmospheric conditions, although they can appear in desert regions.
+
+*Captain Eva Rostova, Transport Vessel Aurora, Eryxian Orbital Log - Cycle 12, Run 3*
+> This run, we had to divert course twice to avoid localized radiation storms.  Wasted fuel, added time… the bean counters back on Luna won't be happy.  But better that than frying the ship and everyone on board.  The Eryxians have legends about these auroras… spirits of the sky, warnings from the gods, that sort of thing.  I'm not superstitious, but… I'm starting to understand the sentiment.  This planet… it feels like it's testing us.  Pushing us to our limits.  And I'm not sure how much more we can take.  One more run, then I'm requesting a transfer.  Back to the Belt, maybe.  At least asteroids are predictable.
 
 **Auroras:**
 

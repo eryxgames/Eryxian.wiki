@@ -1,3 +1,5 @@
+# Premises of Eryxian Universe
+
 ## Universal Technology Levels
 
 The vast expanse of the Gordian and Eryxian universe is home to civilizations exhibiting a wide spectrum of technological prowess. To categorize these differences, a standardized scale (0-9) is employed, primarily based on a civilization's mastery of energy production and consumption. It is crucial to remember that this scale serves as a general guideline; variations often exist *within* a single civilization, and technological progress is not always linear. Civilizations may stagnate, regress, or even suffer catastrophic collapse, leading to the loss of previously attained knowledge.

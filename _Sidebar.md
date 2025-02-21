@@ -7,6 +7,10 @@
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
     * [Lifeforms](Eryxian-World#lifeforms)
 
+* [Eryxian Technology](Eryxian-Technology)
+    * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)
+    * [Interstellar and Intergalactic Travel](Eryxian-Interstellar-and-Intergalactic-Travel#travel-premises)
+    * [Questions and Explanations](Eryxian-Questions#questions)
 
 * [Eryxian Civilizations](Eryxian-Civilizations)
     * [The Aerav](Eryxian-Civilizations#the-aerav)
@@ -19,6 +23,12 @@
     * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)
     * [The Chaos Cycle](Eryxian-Mythos#the-chaos-cycle)
+
+* [Gordian Moon](Gordian)
+    * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian)
+    * [Astrobiology](Gordian-Astrobiology)
+    * [Lifeforms](Gordian-Lifeforms)
+
 
 * [Get Involved](Get-Involved)
 

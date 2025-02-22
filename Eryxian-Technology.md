@@ -129,7 +129,7 @@ What were once theorized as "black holes" in 21st-century Earth astrophysics are
     *   **Gravitational Lensing:** They still cause gravitational lensing, bending the light from objects located behind them. This effect can be used to detect their presence and estimate their mass.
     *   **Extreme Time Dilation:** Time dilation effects are still extreme in the vicinity of their event horizon, meaning time passes much slower for an observer near a Dark Star relative to an observer farther away.
 
-**Stellar Intelligence:**
+## **Stellar Intelligence:**
 
 This is one of the most profound and mind-bending concepts in the Eryxian universe – the idea that *stars themselves* can possess a form of intelligence.
 

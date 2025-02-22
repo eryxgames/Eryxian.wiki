@@ -18,7 +18,8 @@
 
 10. "Greed and simplicity are eternal. Not always do they lead to negative outcomes, since they can present themselves as curiosity."
 
-Okay, here's a two-paragraph summary of the core premises of the Eryxian world, designed to set player expectations and outline the guiding philosophy:
+
+***
 
 ## **The Setting and Core Concepts**
 

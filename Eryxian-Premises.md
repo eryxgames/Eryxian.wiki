@@ -1,4 +1,4 @@
-1.  "FTL (Faster Than Light) travel of matter is technically feasible in the Eryxian universe (though not all civilizations are using it, even if able to). FTL transfer of information is common."
+1.  "General relativity principles are valid, and time dilation influences space travel. However, FTL (faster-than-light) travel of matter is technically feasible in the Eryxian universe, though not all capable civilizations utilize it. FTL transfer of information is common."
 
 2.  "Intelligent life can have many forms, not limited by the type of structure of an organism, but only by the structure of complexity and entropy defiance of its sentient structures."
 
@@ -18,7 +18,17 @@
 
 10. "Greed and simplicity are eternal. Not always do they lead to negative outcomes, since they can present themselves as curiosity."
 
+***
 
+**Notes to technology applications in Eryxian:**
+
+1. Artificial gravity is a natural byproduct of spacecraft movement in the Eryxian universe. All spacecraft accelerate or decelerate to near-light speeds or warp jump points at rates approximating their builders' home planet gravity ('g'). Deep space stations and worldships utilize angular acceleration for artificial gravity, as do passenger liners in rotating centrifugal sections of their modules.
+
+2. Contrary to popular belief, sound does propagate through space, though with extreme attenuation due to the vacuum. In the Eryxian universe, while electromagnetic and quantum methods remain primary, specialized technologies allow for the detection and utilization of subtle sonic effects in scanning, communication, and research, particularly within higher-density regions of space.
+
+3. Eryxian 'magic' manifests as tangible effects on the environment and living beings, encompassing disciplines like Kinesis, Biomancy, Thermomancy, Spectramancy, and Cyber Enchanting. These abilities stem from the manipulation of magnetohydrodynamic flux by certain species (natively on Gordian moon or Eryxia). Some branches, such as Spectramancy, incorporate quantum principles, while Cyber Sorcery relies on cybernetic augmentation and distant control of neural systems.
+
+Other forms of 'magic' are more prevalent on planets with lower technological development. Technocultism and technoshamanism emerge on worlds where civilizations are either devolving or have reached a zenith of technology that has since been forgotten. These practices often revolve around the veneration of fragmented technologies or artifacts. Cargo cults, a phenomenon observed across planets of varying technological advancement, further demonstrate the diverse ways in which cultures interact with technology, knowledge—and the unknown.
 ***
 
 ## **The Setting and Core Concepts**

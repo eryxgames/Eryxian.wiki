@@ -100,7 +100,7 @@ These entities are based on scientific extrapolation and Gordian mythology, but 
 *   **Sentient Geysers, Storms:** Localized weather patterns or geological features that exhibit a form of rudimentary awareness or directed behavior. A sentient geyser might erupt in response to specific stimuli, while a sentient storm might target certain areas or individuals. This could be due to complex interactions between the MHD field, the Mycelial Network, and the planet's unique environment.
     *   **In-Lore Example:** Umbra legends about Ice Spirits.
 
-*   **The Unwritten-Name:** A creature whose true name cannot be spoken or written, only *experienced*. This suggests a being that exists beyond language and conventional understanding, perhaps interacting directly with consciousness. Its existence is more philosophical than concrete.
+*   **The Unwritten:** A creature whose true name cannot be spoken or written, only *experienced*. This suggests a being that exists beyond language and conventional understanding, perhaps interacting directly with consciousness. Its existence is more philosophical than concrete.
 
 *   **Chrono-Anomalies:** Not living beings, but rather localized distortions in time. These could be remnants of the Worldship's advanced technology or a consequence of the Cataclysm. They might manifest as areas where time flows differently (faster, slower, or even backwards), creating temporal echoes or paradoxes.
     * **In-Lore Example:** Used by a specific clan as source of visions.

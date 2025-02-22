@@ -22,6 +22,8 @@
     * [Other Civilizations](Eryxian-Civilizations#other-civilizations)
 
 * [Eryxian Mythos](Eryxian-Mythos)
+    * [Star Minds and Life Cycles](Star-Minds#star-talkers)
+    * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)
     * [The Chaos Cycle](Eryxian-Mythos#the-chaos-cycle)

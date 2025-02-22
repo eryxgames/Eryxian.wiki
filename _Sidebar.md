@@ -22,7 +22,7 @@
     * [Other Civilizations](Eryxian-Civilizations#other-civilizations)
 
 * [Eryxian Mythos](Eryxian-Mythos)
-    * [Star Minds and Life Cycles](Star-Minds#star-talkers)
+    * [Star Minds and Life Cycles](Star-Minds-and-Life-Cycles)
     * [Hyper Entities and Incorporeals](Entities-and-Incorporeals)
     * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)

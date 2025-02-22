@@ -4,7 +4,9 @@ Travel within the Eryxian and Gordian universe is achieved through a variety of 
 
 **Interplanetary Propulsion (Within a Solar System):**
 
-> **Note:** While maneuvering within stellar systems, all spacecraft or mobile platforms (regardless of propulsion type) are limited to a *safe* accelerating or decelerating speed by design. This limitation exists to prevent potentially fatal collisions with other objects (planets, moons, asteroids, space debris) and to avoid causing significant disruptions to the system's delicate gravitational balance. Classical gravity-assist maneuvers (slingshot effects) and tactical closing/detaching maneuvers are common practices, even when piloting the most advanced spacecraft. This creates a practical "speed limit" within star systems, encouraging strategic gameplay and realistic constraints.
+> **Note:** While maneuvering within stellar systems, all regular spacecraft or mobile platforms (regardless of propulsion type) are limited to a *safe* accelerating or decelerating speed by design (20-60 kilometers per second). This limitation exists to prevent potentially fatal collisions with other objects (planets, moons, asteroids, space debris) and to avoid causing significant disruptions to the system's delicate gravitational balance if using a considerable fraction of speed of light, or FTL launching maneuvers. Classical gravity-assist maneuvers (slingshot effects) and tactical closing/detaching maneuvers are common practices, even when piloting the most advanced spacecraft. This creates a practical "speed limit" within star systems, encouraging  realistic constraints for space traffic.
+
+**Propulsion Types:**
 
 *   **Chemical Rockets:** The oldest and most basic form of space propulsion. Chemical rockets rely on the combustion of chemical propellants, or precisely controlled molecular rearrangements, to generate thrust.
     *   **Gordian Application:** Generally impossible on Gordian due to the lack of free oxygen and the level of advanced chemical knowledge required. The *concept* of chemical propulsion might exist in ancient legends or be gleaned from encounters with crashed spacecraft.
@@ -26,7 +28,7 @@ Travel within the Eryxian and Gordian universe is achieved through a variety of 
     *   **Gordian Application:** Some Gordian factions, particularly the Ventus, have developed a rudimentary understanding of MHD propulsion principles and utilize them for atmospheric flight (e.g., airships powered by the interaction with Gord's magnetic field). This represents a "forgotten technology" with its roots in the Worldship's ancient systems.
     *   **Eryxian Application:** The most advanced plasma tankers, deterrent haulers, and cruisers utilize sophisticated MHD propulsion systems, often in conjunction with other propulsion methods, for maneuvering, attitude control, and as a primary drive in some cases.
 
-**Interstellar Propulsion (Between Stars):**
+# **Interstellar Propulsion (Between Stars):**
 
 > **Premise: Relativity and FTL Travel**
 >
@@ -44,10 +46,10 @@ Travel within the Eryxian and Gordian universe is achieved through a variety of 
 
 *   **Faster-Than-Light (FTL) Travel:**
 
-    The Eryxian universe incorporates several *theoretical* methods for circumventing the light-speed barrier, all of which rely on manipulating spacetime itself in some way:
+    The Eryxian universe incorporates several *original theoretical* methods for circumventing the light-speed barrier, all of which rely on manipulating spacetime itself in some way:
 
-    *   **Alcubierre Drive (Warp Drive - Theoretical):** This concept involves warping spacetime around a ship, creating a localized "bubble" within which the ship can effectively travel faster than light without exceeding *c* locally. Space is contracted in front of the ship and expanded behind it, allowing the bubble to move through spacetime at superluminal speeds.
-        *   **Requirements:** Requires the existence of exotic matter with negative mass-energy density (a hypothetical substance).
+    *   **Warp Inertia Drive** This concept involves warping spacetime around a ship during its reduced spacetime relative interactions while achieving a fraction of c-speed, creating a localized "topological warp bubble" within which the ship can effectively travel faster than light without exceeding *c* locally. Space is contracted in front of the ship and expanded behind it, allowing the bubble to move through spacetime at superluminal speeds.
+        *   **Requirements:** Requires the annihilation of exotic matter with negative mass-energy density (a hypothetical substance at some part of universe, however obtainable by experimental means at ancient hyperconstuctions).
         *   **Limitations:** Potentially requires catastrophic amounts of energy, raises the possibility of creating destructive Hawking radiation, and could potentially violate causality (leading to time travel paradoxes). *This technology is considered purely theoretical in the Eryxian universe and is not widely used or understood, if it exists at all.*
 
     *   **Wormholes (Einstein-Rosen Bridges - Highly Restricted and Dangerous):** These are theoretical tunnels through spacetime that connect two distant points, potentially allowing for instantaneous or near-instantaneous travel.

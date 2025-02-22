@@ -10,7 +10,7 @@
 * [Eryxian Technology](Eryxian-Technology)
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)
     * [Interstellar and Intergalactic Travel](Eryxian-Interstellar-and-Intergalactic-Travel#travel-premises)
-    * [Technosorcery](Technosorcery#eryxian-technosorcery)
+    * [Technosorcery and Cargo Cults](Technosorcery#eryxian-technosorcery)
     * [Off-World Trade](Eryxian-Off-World-Trade#eryxian-trade)
     * [Questions and Explanations](Eryxian-Questions#questions)
 

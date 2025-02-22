@@ -31,6 +31,7 @@
 * [Gordian Moon](Gordian)
     * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian)
     * [Astrobiology](Gordian-Astrobiology)
+    * [Star Talkers](Star-Talkers)
     * [Lifeforms](Gordian-Lifeforms)
 
 * [Cargo Haulers and Other Networks](Cargo)

@@ -75,7 +75,7 @@ Travel within the Eryxian and Gordian universe is achieved through a variety of 
             *   **MHD Interference:** Strong external magnetic fields (such as those surrounding planets, stars, or particularly Dark Stars) can disrupt the resonance field, making it dangerous or impossible to initiate or complete a jump near such celestial bodies. A "jump shadow" exists around these objects.
             *   **Gravitational Wave Emission:** The entire process – acceleration to near-c speed, the creation of the spacetime distortion, and the jump itself – generates powerful gravitational waves that ripple through spacetime (this is the source of the "Chirp Anomaly").
 
-**Intergalactic Propulsion (Between Galaxies):**
+# **Intergalactic Propulsion (Between Galaxies):**
 
 *   **Vacuum Fluctuation Drive (VFD):** A highly speculative propulsion system used for crossing the immense, largely empty distances between galaxies.
     *   **Mechanism:** The VFD theoretically extracts energy from the quantum vacuum fluctuations – the temporary appearance and disappearance of virtual particles that occur even in seemingly empty space due to quantum uncertainty. This might involve manipulating the Casimir effect (a force between two uncharged conductive plates due to vacuum fluctuations) or utilizing some form of quantum entanglement to create a net propulsive force.

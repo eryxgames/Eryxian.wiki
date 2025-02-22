@@ -10,7 +10,7 @@ The foundational principle of Eryxian astrobiology is the rejection of **carboce
 
 Water is an excellent solvent for life, but it’s not the only option. Other liquids can potentially serve as the basis for life in different environments:
 
-*   **Liquid Methane (CH₄):** On worlds like [Gordian Moon](Gordian-Moon-in-the-Eryxian-Universe), methane exists as a liquid in certain temperature and pressure ranges. Methane is non-polar (unlike water, which is polar), meaning it dissolves different types of molecules. Life based on liquid methane would have fundamentally different cell membranes and biochemical pathways.
+*   **Liquid Methane (CH₄):** On worlds like [Gordian Moon](Gordian), methane exists as a liquid in certain temperature and pressure ranges. Methane is non-polar (unlike water, which is polar), meaning it dissolves different types of molecules. Life based on liquid methane would have fundamentally different cell membranes and biochemical pathways.
     *   **Example:** The cell membranes of Gordian organisms are likely based on long-chain hydrocarbons, forming structures that are stable in liquid methane. Instead of water-soluble proteins, Gordian life would utilize methane-soluble compounds for catalysis and structure.
 
 *   **Liquid Ammonia (NH₃):** Ammonia is another potential solvent, remaining liquid at lower temperatures than water. It’s a polar molecule, like water, but its chemical properties differ significantly.

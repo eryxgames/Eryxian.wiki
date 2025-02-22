@@ -29,10 +29,12 @@
     * [The Chaos Cycle](Eryxian-Mythos#the-chaos-cycle)
 
 * [Gordian Moon](Gordian)
-    * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian)
+    * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe)
     * [Astrobiology](Gordian-Astrobiology)
     * [Star Talkers](Star-Talkers)
     * [Lifeforms](Gordian-Lifeforms)
+    * [Bestiary](Gordian-Bestiary)
+    * [Tech Eras](Gordian-Tech-Eras)
 
 * [Cargo Haulers and Other Networks](Cargo)
     * [Humans Exploring Universe](Humans-in-Universe)

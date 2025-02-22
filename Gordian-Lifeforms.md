@@ -32,6 +32,8 @@ The Eryxian universe is teeming with life, exhibiting a staggering diversity of 
 *(This section will link to individual bestiary entries as they are created)*
 
 ### Gordian Moon:
+
+### Eryxia:
    * **Vent-Palms:** Dominant "plants" in geothermal areas.
    * **Frost-Thorns:** Hardy organisms found in colder regions.
    * **Methane-Krakens:** Large, mobile organisms inhabiting methane lakes.
@@ -51,7 +53,6 @@ The Eryxian universe is teeming with life, exhibiting a staggering diversity of 
    * **Spawner:** Creature with rapid genetic encoding and spawning.
    * **Octogoth:** Top predator.
 
-### Eryxia:
 *(Examples would be listed here as they are developed, linking to their own bestiary entries)*
     *   **Radiotrophic Trees:** The dominant \"plant\" life of the hyperjungles.
     *   **Xeno-Primates:** Agile, multi-limbed herbivores/omnivores.

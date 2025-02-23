@@ -41,6 +41,12 @@
     * [Intergalactic Industry](Cargo-Industry)
     * [Human Enterprises](Human-Enterprises)
 
+* [The Games](The-Games)
+    * [Eryxian](Eryxian-Game)
+    * [Eryxian Civilizations](Eryxian-Civilizations-Game)
+    * [Cargo Saga](Cargo-Game)
+    * [Stardrift](Stardrift-Game)
+
 * [Get Involved](Get-Involved)
 
 * [Discussion](Discussion)

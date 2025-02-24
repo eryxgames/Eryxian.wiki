@@ -2,7 +2,7 @@ Welcome to the Eryxian Wiki!
 ![eryxian-world-logo-github-cb](https://github.com/user-attachments/assets/3ce5ba85-18e4-483d-94ff-c4a4d8eb7025)
 
 ***
-
+[Eryxian Science Talks on Telegram](https://t.me/+tiszM2PilHU3NmI0) | [eryxian.com](https://eryxian.com/)
 # Eryxian World: Where the Known Universe Ends and Imagination Begins
 
 Beyond the familiar laws of physics, beyond the charted stars, lies a realm where science and myth intertwine. Welcome to the **Eryxian universe**, a science fantasy setting born from the real chaos of the **GW Orionis** trinary star system (GW stands for *G*ould *W*indow, a region of the sky rich in young stars), yet expanding to encompass cosmic mysteries, ancient technologies, and the very nature of sentience itself. This wiki is your guide to exploring this boundless frontier, a frontier that extends to the furthest reaches of the cosmos and beyond.

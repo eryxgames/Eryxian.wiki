@@ -1,5 +1,13 @@
 Description of Civilizations
 
+# Human
+
+# Collective
+
+# Ancients
+
+# Gordian Tribes
+
 * [The Aerav](Eryxian-Civilizations#the-aerav)
 * [The Terrax](Eryxian-Civilizations#the-terrax)
 * [The Profundi](Eryxian-Civilizations#the-profundi)

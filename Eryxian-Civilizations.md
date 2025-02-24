@@ -4,6 +4,8 @@ Description of Civilizations
 
 # Collective
 
+# Eryxians
+
 # Ancients
 
 # Gordian Tribes

@@ -148,13 +148,13 @@ The solar plasma, a highly conductive ionized gas, exhibits a wide range of dyna
 
 $$\frac{\partial \mathbf{B}}{\partial t} = \nabla \times (\mathbf{v} \times \mathbf{B}) - \nabla \times (\eta \mathbf{J})$$
 
-    Where **B** is the magnetic field, **v** is the plasma velocity, η is the magnetic diffusivity, and **J** is the current density.
+Where **B** is the magnetic field, **v** is the plasma velocity, η is the magnetic diffusivity, and **J** is the current density.
 
 *   **Coronal Mass Ejections (CMEs):**  Large-scale eruptions of plasma and magnetic fields from the Sun's corona.  We propose an analogy to large-scale neuronal synchronization events, such as those observed during epileptic seizures or, more speculatively, during moments of intense cognitive activity.  The forces driving CMEs are described by the momentum equation:
 
 $$\rho \left( \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \nabla) \mathbf{v} \right) = -\nabla p + \mathbf{J} \times \mathbf{B} + \rho \mathbf{g}$$
 
-    Where ρ is density, p is pressure, and **g** is gravity. The  $\mathbf{J} \times \mathbf{B}$ (Lorentz force) term is particularly crucial in CME dynamics.
+Where ρ is density, p is pressure, and **g** is gravity. The  $\mathbf{J} \times \mathbf{B}$ (Lorentz force) term is particularly crucial in CME dynamics.
 
 *   **Solar Flares:**  Sudden, intense releases of energy in the solar atmosphere, often associated with magnetic reconnection. We draw a parallel to the rapid firing of neuronal action potentials.  The energy release in flares is related to Joule heating:
 
@@ -186,7 +186,7 @@ While a direct mathematical model of "stellar consciousness" is currently beyond
 
 $$H = -\sum_{i} p\_i \log\_2 p\_i$$
 
-    Where *p<sub>i</sub>* is the probability of a particular state of the system.  The Sun's entropy, and thus its potential information capacity, is vastly greater than that of the human brain, although the *rate* of information processing is likely much slower.
+Where $$p<sub>i</sub>$$ is the probability of a particular state of the system.  The Sun's entropy, and thus its potential information capacity, is vastly greater than that of the human brain, although the *rate* of information processing is likely much slower.
 
 *   **Complexity Measures:**  Various measures of complexity (e.g., Kolmogorov complexity, Lempel-Ziv complexity) could be applied to time series data of solar activity (e.g., sunspot numbers, magnetic field measurements) to quantify the level of organization and non-randomness.  High complexity would be suggestive of sophisticated information processing.
 

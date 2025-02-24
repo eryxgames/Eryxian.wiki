@@ -2,7 +2,7 @@ Description of Civilizations
 
 # Human
 
-Civilization 1.5: The Stellar Concord (of United Humanity)
+## Civilization 1.5: The Stellar Concord (of United Humanity)
 
 Core Concept: Benevolent Control. A technologically advanced human civilization that presents a façade of utopian harmony and cooperation, but maintains its power through subtle manipulation, economic dominance, and a rigid social hierarchy disguised as meritocracy.
 
@@ -75,9 +75,10 @@ Economic Control: The Concord controls the flow of resources and trade, making o
 Propaganda: Mass media.
 
 The Stellar Concord presents a compelling contrast to the more overtly chaotic or brutal human factions. They are a "benevolent" dictatorship, offering peace and prosperity at the cost of individual freedom and genuine self-expression. This makes them a more insidious and potentially more dangerous antagonist, forcing players to confront the ethical dilemmas of trading freedom for security. Their technological prowess and economic dominance make them a formidable power, but their internal contradictions and hidden flaws offer opportunities for rebellion and resistance. 
+
 ---
 
-**Civilization at Its Peak (Offworld Colonies): The Fractured Humanity Conglomerate**
+## **Civilization at Its Peak (Offworld Colonies): The Fractured Humanity Conglomerate**
 
 1.  **Core Concept:** *Resourceful Scavengers*. A diverse and fractured human civilization, driven by both noble aspirations and base desires, constantly pushing the boundaries of space exploration and exploitation.
 2.  **Visual Hook:** A patchwork fleet of ships, ranging from sleek, high-tech vessels to cobbled-together hulks, all bearing the faded insignia of various human factions.  A mix of pristine and dilapidated technology.

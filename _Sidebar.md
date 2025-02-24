@@ -15,6 +15,11 @@
     * [Questions and Explanations](Eryxian-Questions#questions)
 
 * [Eryxian Civilizations](Eryxian-Civilizations)
+    * [Species: Human](Eryxian-Civilizations#human)
+    * [Species: Collective](Eryxian-Civilizations#collective)
+    * [Species: Eryxians](Eryxian-Civilizations#eryxians)
+    * [Species: Gordian Tribes](Eryxian-Civilizations#gordian-tribes)
+    * [Species: Ancients](Eryxian-Civilizations#ancients)
     * [The Aerav](Eryxian-Civilizations#the-aerav)
     * [The Terrax](Eryxian-Civilizations#the-terrax)
     * [The Profundi](Eryxian-Civilizations#the-profundi)

@@ -80,7 +80,7 @@ The Stellar Concord presents a compelling contrast to the more overtly chaotic o
 
 Human faction centered around a powerful military-industrial complex and an elite class, operating within the Eryxian universe and specifically on/around Eryx realizing objectives of project which seek resources for the battered Earth. Extraterrestrial Reconnaissance & Yield Xenobiology (ERYX) project is found and sent to reestablish outposts, mining facilities and xenoarcheology sites on the planet . This faction will contrast with the Fractured Humanity Conglomerate (scavengers) and the Stellar Concord (utopian control), embodying a more ruthless, militaristic, and exploitative approach.
 
-**Civilization 1.75: The Terran Ascendancy Mandate (TAM)**
+## **Civilization 1.75: The Terran Ascendancy Mandate (TAM)**
 
 1.  **Core Concept:** *Militarized Exploitation*. A heavily armed and technologically advanced human faction driven by a belief in their right to dominate and exploit resources, regardless of the cost. They see themselves as the rightful inheritors of Earth's legacy and the vanguard of human expansion.
 2.  **Visual Hook:** Imposing, heavily armored soldiers with advanced weaponry and a distinct, almost brutalist aesthetic. Their vehicles and structures are functional and intimidating, prioritizing firepower and defense over aesthetics. Think dark grey, sharp angles, and glowing red optics.
@@ -113,20 +113,6 @@ Human faction centered around a powerful military-industrial complex and an elit
 12. **Gameplay Niche:** Aggressive Expansion, Powerful but Unstable Weaponry, Attrition Warfare.
 
 **Expanding on Existing Civilizations (briefly):**
-
-*   **Eryxians:**
-    *   **New Subfaction:** *The Labyrinth Keepers*. A secretive group of Eryxians who guard the entrances to the Ancient labyrinths and possess a deeper understanding of their purpose. They are more resistant to Flux Sorcery than other Eryxians, but also more susceptible to technological attacks.
-    *   **Lore Spark:** *The labyrinths are not just structures; they are *engines* of some kind.*
-
-*   **Ancients (Renamed: The Architects):**
-    *   **New Subfaction:** *The Remnants*. Fragments of the Architects' consciousness that still linger within their abandoned structures, capable of interacting with the physical world in limited ways. They may be benevolent, malevolent, or simply incomprehensible.
-    *   **Lore Spark:** *The Architects did not leave; they *transformed*.*
-    *    **New Concept:** Add a concept of "Architectural Disease": structures start to resonate, decay or transform with chaotic way.
-
-*   **Collective:**
-    *   **New Subfaction:** *The Logic Weavers*. A faction of the Collective that has developed a form of "organic computation," using captured biological brains as processing units. They are more adaptable and creative than other Collective units, but also more prone to instability and "madness."
-    *   **Lore Spark:** *The Collective is not evolving; it is *remembering*.*
-    *    **New Unit:** Drones with captured and attached brains.
 
 The Terran Ascendancy Mandate provides a strong, contrasting human faction, embodying a darker, more militaristic side of humanity's potential future. They are a direct threat to the Eryxians and a potential rival to the Stellar Concord, creating opportunities for complex conflicts and alliances within the game's lore. The expansions on the existing civilizations add new layers of mystery and gameplay possibilities.
 
@@ -191,6 +177,11 @@ The Terran Ascendancy Mandate provides a strong, contrasting human faction, embo
     *   **Game Hook:** Hacking enemy machines.
 12. **Gameplay Niche:** Technological Superiority, Ruthless Efficiency, Hacking.
 
+
+*   **Collective Expansion:**
+    *   **New Subfaction:** *The Logic Weavers*. A faction of the Collective that has developed a form of "organic computation," using captured biological brains as processing units. They are more adaptable and creative than other Collective units, but also more prone to instability and "madness."
+    *   **Lore Spark:** *The Collective is not evolving; it is *remembering*.*
+    *    **New Unit:** Drones with captured and attached brains.
 ---
 
 # Eryxians
@@ -222,6 +213,12 @@ The Terran Ascendancy Mandate provides a strong, contrasting human faction, embo
     *  **Game Hook:** EMP, mind control, unique units.
 12. **Gameplay Niche:** Anti-Technology, Guerrilla Warfare, Psychic Abilities.
 
+
+*   **Eryxians:**
+    *   **New Subfaction:** *The Labyrinth Keepers*. A secretive group of Eryxians who guard the entrances to the Ancient labyrinths and possess a deeper understanding of their purpose. They are more resistant to Flux Sorcery than other Eryxians, but also more susceptible to technological attacks.
+    *   **Lore Spark:** *The labyrinths are not just structures; they are *engines* of some kind.*
+
+
 ---
 
 # Ancients
@@ -252,6 +249,11 @@ The Terran Ascendancy Mandate provides a strong, contrasting human faction, embo
     *   **Diplomatic Stance:** Almost entirely incomprehensible to younger species. Their actions are often perceived as random or even destructive.
     * **Game Hook**: Time control.
 12. **Gameplay Niche:** God-like Powers, Slow but Inevitable, Spacetime Manipulation.
+
+*   **Ancients (aka: The Architects):**
+    *   **New Subfaction:** *The Remnants*. Fragments of the Architects' consciousness that still linger within their abandoned structures, capable of interacting with the physical world in limited ways. They may be benevolent, malevolent, or simply incomprehensible.
+    *   **Lore Spark:** *The Architects did not leave; they *transformed*.*
+    *    **New Concept:** Add a concept of "Architectural Disease": structures start to resonate, decay or transform with chaotic way.
 
 # Gordian Tribes
 

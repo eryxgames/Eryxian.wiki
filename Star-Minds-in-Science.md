@@ -160,7 +160,7 @@ Where ρ is density, p is pressure, and **g** is gravity. The  $\mathbf{J} \time
 
 $$Q\_{Joule} = \eta J^2 = \frac{\eta}{\mu\_0^2} (\nabla \times \mathbf{B})^2$$
 
-    This conversion of magnetic energy to thermal energy is analogous to the metabolic energy consumption associated with neuronal activity.
+This conversion of magnetic energy to thermal energy is analogous to the metabolic energy consumption associated with neuronal activity.
 
 *   **Solar Wind:**  The continuous outflow of plasma from the Sun. This can be likened to the constant flow of cerebrospinal fluid (CSF) within the CNS, which plays a role in waste removal and maintaining homeostasis.
 

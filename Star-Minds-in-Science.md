@@ -206,9 +206,9 @@ The fundamental limit on the speed of information transfer within any system is 
 
 $$v\_A = \frac{B}{\sqrt{\mu\_0 \rho}}$$
 
-    *   **Photosphere:**  Using typical values for the photosphere (B ≈ 0.1 T, ρ ≈ 10<sup>-4</sup> kg/m<sup>3</sup>), we get  $v\_A$ ≈ 8,920 m/s.
-    *   **Corona:**  With B ≈ 0.01 T and ρ ≈ 10<sup>-12</sup> kg/m<sup>3</sup>, we get $v\_A$ ≈ 2.8 x 10<sup>6</sup> m/s.
-    *   **Stellar Interior:** The speed inside a star is much more difficult to generalize. The magnetic field and, even more dramatically, the density vary enormously.  Near the core, densities can reach 150,000 kg/m<sup>3</sup>.  Even with a strong magnetic field (say, 1 Tesla, a significant overestimate for most of the interior), the Alfvén speed would be much lower, around 0.2 m/s.
+*   **Photosphere:**  Using typical values for the photosphere (B ≈ 0.1 T, ρ ≈ 10<sup>-4</sup> kg/m<sup>3</sup>), we get  $v\_A$ ≈ 8,920 m/s.
+*   **Corona:**  With B ≈ 0.01 T and ρ ≈ 10<sup>-12</sup> kg/m<sup>3</sup>, we get $v\_A$ ≈ 2.8 x 10<sup>6</sup> m/s.
+*   **Stellar Interior:** The speed inside a star is much more difficult to generalize. The magnetic field and, even more dramatically, the density vary enormously.  Near the core, densities can reach 150,000 kg/m<sup>3</sup>.  Even with a strong magnetic field (say, 1 Tesla, a significant overestimate for most of the interior), the Alfvén speed would be much lower, around 0.2 m/s.
 
 **5.2.  Characteristic Timescales**
 

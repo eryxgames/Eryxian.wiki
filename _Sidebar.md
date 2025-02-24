@@ -24,6 +24,7 @@
 
 * [Eryxian Mythos](Eryxian-Mythos)
     * [Star Minds and Life Cycles](Star-Minds-and-Life-Cycles)
+    * [Star Minds in Science](Star-Minds-in-Science)
     * [Hyper Entities and Incorporeals](Entities-and-Incorporeals)
     * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)

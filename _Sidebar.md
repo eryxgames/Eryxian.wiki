@@ -20,7 +20,7 @@
     * [Species: Eryxians](Eryxian-Civilizations#eryxians)
     * [Species: Gordian Tribes](Eryxian-Civilizations#gordian-tribes)
     * [Species: Ancients](Eryxian-Civilizations#ancients)
-    * [Other Civilizations](Eryxian-Civilizations#other-civilizations)
+    * [Other Civilizations](Other-Civilizations)
 
 * [Eryxian Mythos](Eryxian-Mythos)
     * [Star Minds and Life Cycles](Star-Minds-and-Life-Cycles)

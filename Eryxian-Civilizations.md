@@ -78,7 +78,7 @@ The Stellar Concord presents a compelling contrast to the more overtly chaotic o
 
 ---
 
-Human faction centered around a powerful military-industrial complex and an elite class, operating within the Eryxian universe and specifically on/around Eryx realizing objectives of ERYX project . This faction will contrast with the Fractured Humanity Conglomerate (scavengers) and the Stellar Concord (utopian control), embodying a more ruthless, militaristic, and exploitative approach.
+Human faction centered around a powerful military-industrial complex and an elite class, operating within the Eryxian universe and specifically on/around Eryx realizing objectives of project which seek resources for the battered Earth. Extraterrestrial Reconnaissance & Yield Xenobiology (ERYX) project is found and sent to reestablish outposts, mining facilities and xenoarcheology sites on the planet . This faction will contrast with the Fractured Humanity Conglomerate (scavengers) and the Stellar Concord (utopian control), embodying a more ruthless, militaristic, and exploitative approach.
 
 **Civilization 1.75: The Terran Ascendancy Mandate (TAM)**
 

@@ -20,10 +20,6 @@
     * [Species: Eryxians](Eryxian-Civilizations#eryxians)
     * [Species: Gordian Tribes](Eryxian-Civilizations#gordian-tribes)
     * [Species: Ancients](Eryxian-Civilizations#ancients)
-    * [The Aerav](Eryxian-Civilizations#the-aerav)
-    * [The Terrax](Eryxian-Civilizations#the-terrax)
-    * [The Profundi](Eryxian-Civilizations#the-profundi)
-    * [The Ystai](Eryxian-Civilizations#the-ystai)
     * [Other Civilizations](Eryxian-Civilizations#other-civilizations)
 
 * [Eryxian Mythos](Eryxian-Mythos)

@@ -51,7 +51,7 @@ $$Q\_{rad} = 4\pi \int\_0^\infty \kappa\_\nu (J\_\nu - B\_\nu(T)) d\nu$$
 
 $$\mathbf{F}\_{rad} = -\frac{4acT^3}{3\kappa\rho} \nabla T$$
 
-The energy equation then includes the divergence of this radiative flux: $ Q_{rad} = -\nabla \cdot \mathbf{F}_{rad} $. *No escaping needed here because subscripts are part of a variable name*.
+The energy equation then includes the divergence of this radiative flux: $Q_{rad} = -\nabla \cdot \mathbf{F}_{rad}$. *No escaping needed here*.
 
 *   **Thermal Conduction (Q<sub>cond</sub>):**
 

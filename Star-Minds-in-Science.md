@@ -141,7 +141,7 @@ $$Q\_{Joule} = \eta J^2 = \frac{\eta}{\mu\_0^2} (\nabla \times \mathbf{B})^2$$
 
 **Excerpt from: "Towards a Theory of Stellar Consciousness: Analogies Between Solar Magnetohydrodynamics and Human Neuromagnetic Activity"**
 
-**Authors:** [Prof. Icti Ath Nams, Obs. Prof. Lor Dieu]
+**Authors:** [Professor Dr. D. El Sandt, Prof. Icti Ath Nams, Obs. Prof. Lor Dieu]
 
 **Affiliation:** [Institute of Astro-Neurophysics]
 ***

@@ -12,7 +12,7 @@ Beyond the familiar laws of physics, beyond the charted stars, lies a realm wher
 
 ## A Universe Forged in Stellar Fire
 
-The Eryxian universe is not a place of gentle starlight and predictable orbits. Its heart is **Eryxia**, a planet orbiting within the tumultuous GW Orionis system, a *real* stellar nursery in the constellation Orion. Here, three stars – **Athe**, **Nyx**, and **Khao** – engage in a gravitational dance that has sculpted a world unlike any other:
+The Eryxian universe is not a place of gentle starlight and predictable orbits. Take this system for instance: **Eryxia**, a planet orbiting within the tumultuous GW Orionis system, a *real* stellar nursery in the constellation Orion. Here, three stars – **Athe**, **Nyx**, and **Khao** – engage in a gravitational dance that has sculpted a world unlike any other:
 
 *   **Athe:** The primary, sun-like star, providing the foundation of life.
 *   **Nyx:** A red dwarf, its eccentric orbit bringing the crimson-tinged **Nyx Season** and surges of radiation.

@@ -39,7 +39,7 @@ The expansion of civilization beyond a single planet, and eventually beyond a si
 
 ### 2.  The Stellar Forge (Expanding on the Stellar Harvester Concept)
 
-**Concept:**  A more advanced version of the Stellar Harvester, capable of not only extracting stellar material but also precisely controlling stellar nucleosynthesis.
+**Concept:**  A more advanced version of the [Stellar Harvester](Hyperstructures-and-Extragalactic-Archaeology#stellar-harvester), capable of not only extracting stellar material but also precisely controlling stellar nucleosynthesis.
 
 **Components:**
 

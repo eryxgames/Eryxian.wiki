@@ -2,6 +2,7 @@
 
 This section details several unusual physical, chemical, and biological phenomena, and explores their potential implications for advanced technology and the understanding of sentient life across the galaxy.
 We describe a real scientific phenomenon and extrapolate it to its logical (even if unusual or unexpected!) extreme, considering the potential implications for technology and society in Eryxian universe (consisting of habitable known stellar systems). By grounding these speculations in real science, even the most fantastical ideas can have plausible and thought-provoking context of a in the well-crafted sci-fi universe.
+
 ---
 
 ### 1. Schlieren Imaging and Quantum Strangeness Visualization

@@ -4,7 +4,7 @@ Welcome to the Eryxian Wiki!
 ***
 [Eryxian Science Talks on Telegram](https://t.me/+tiszM2PilHU3NmI0) | [eryxian.com](https://eryxian.com/)
 
-> Note: The terms "Eryxian Universe" or "Eryxian World" are used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia star system itself or Eryxian card game and RPG storyline
+> Note: The terms "Eryxian Universe" is used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia star system itself or Eryxian card game and RPG storyline
 
 # Eryxian World: Where the Known Universe Ends and Imagination Begins
 

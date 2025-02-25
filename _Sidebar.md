@@ -11,6 +11,7 @@
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)
     * [Interstellar and Intergalactic Travel](Eryxian-Interstellar-and-Intergalactic-Travel#travel-premises)
     * [Research and Extrapolations](Research-and-Extrapolations)
+    * [Devices and Applications](Devices-and-Applications)
     * [Hyperstructures and Extragalactic Archaeology](Hyperstructures-and-Extragalactic-Archaeology)
     * [Technosorcery and Cargo Cults](Technosorcery#eryxian-technosorcery)
     * [Off-World Trade](Eryxian-Off-World-Trade#eryxian-trade)

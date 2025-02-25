@@ -33,6 +33,8 @@ Other forms of 'magic' are more prevalent on planets with lower technological de
 
 ## **The Setting and Core Concepts**
 
+> The term "Eryxian Universe" is used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia system itself or Eryxian card game and RPG storyline
+
 Eryxia is a science-fantasy world orbiting within the real trinary star system GW Orionis, a chaotic environment where three stars – Athe, Nyx, and Khao – exert powerful gravitational and radiative forces. This unique stellar orbits has shaped Eryxia into a planet unlike any other: a world of vibrant, hyper-evolved life dominated by lush morphing jungles and vast plankton oceans.  Life on Eryxia is fundamentally different, with many organisms exhibiting *radiotrophic metabolism*, directly harnessing stellar energy.  Furthermore, Eryxian creatures, having a unique lifecycles from the get go, often undergo *Flux-Shift*, a dynamic form of metamorphosis triggered by environmental cues, resulting in a constantly changing and unpredictable ecosystem.  A dense, layered atmosphere creates a "breathable zone" at specific altitudes, influencing the distribution of life and the development of Eryxian civilizations.  The planet's history is shrouded in mystery, marked by the rise and fall of an ancient, technologically advanced civilization, and the recurring, cataclysmic *Chaos Cycle* caused by Khao's distant, eccentric orbit. Eryxian universe outspan many star systems and using many civilization types and diverse species to tell its interactive storylines.
 
 ## **The Guiding Philosophy and Player Experience**

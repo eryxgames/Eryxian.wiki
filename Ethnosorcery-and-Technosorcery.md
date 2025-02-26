@@ -1,4 +1,4 @@
-## Ethnosorcery and Technosorcery: Two Sides of Mystical Interactions
+## Two Sides of Mystical Interactions and Practical Spellcasting
 
 > **Ethnosorcery** and **Technosorcery** (being almost an anagrams of themselves) represent the two fundamental approaches to manipulating the complex forces and neural fabrics, the network of interconnected energy fields that permeates the Eryxian universe.  While seemingly opposed, they are intrinsically linked, often interacting in complex and unpredictable ways, mirroring and often counteracting each other's effects.  They represent a core duality in the setting: the natural versus the artificial, the organic versus the synthetic, intuition versus calculation.
 

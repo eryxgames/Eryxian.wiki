@@ -41,3 +41,20 @@
 **Q10: Will there be "hero" characters in the Eryxian stories?**
 
 **A**: While many of the stories will feature anti-heroes or morally ambiguous characters, there is absolutely room for heroism, even within flawed individuals. The definition of "hero" might be different in the Eryxian context, often involving difficult choices and sacrifices. We will explore the concept of accidental or moral heroism across all factions, showing that even within groups driven by questionable goals, individuals can rise above their circumstances and make a difference. 
+
+**Q11: What is the significance of the GW Orionis trinary star system? Does its unique nature play a role in the events on Eryxia?**
+
+A11: "The GW Orionis system, with its three suns and complex gravitational interactions, is more than just a backdrop. Its unique energies and celestial mechanics contribute to Eryxia's unusual atmospheric conditions, the prevalence of strange energy phenomena, and even the evolution of life on the planet. The trinary system plays a significant role in the mysteries and mythos of Eryxia.
+
+**Q12: What is therelationship of other inhabited planets or systems within the Eryxian universe with Eryxia and the factions present there?**
+
+A12: "While Eryxia is the current focal point, the universe is vast. There are many other inhabited systems, some known to the factions present on Eryxia, others completely unexplored. The relationships between these systems and Eryxia are complex and varied, ranging from trade and diplomacy to outright conflict. The discovery of new worlds and the potential for interstellar alliances or wars is a constant possibility."
+
+**Q13: What is the "Gordian Moon" mentioned in relation to the Ancients?**
+
+A13: "The Gordian Moon (the location of Gordian game) is a concept explored in works by author Daniel Sandner, further expanding the Eryxian universe. It unveils (or suggests) another story of the Ancients and their influence, suggesting that they exist in a state of cyclical slumber and awakening, with potentially galaxy-altering consequences. While not a direct part of every Eryxian game or story, the Gordian Moon inhabitants and technologies affect some storylines and characters on Eryxia."
+
+**Q14: What does it mean, that Eryxians perform "ethnosorcery"?**
+
+A14: "Ethnosorcery is a complex, nature and tribalism- bound set of skills, not specific to, but mastered by Eryxians. Some of these abilities and spells can be explained by science, using careful observations of nature, while others still remain unexplained, as some kind of subtle energy manipulation, unique to Eryxians.
+

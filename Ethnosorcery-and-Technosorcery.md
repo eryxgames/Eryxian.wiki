@@ -258,3 +258,230 @@ This constant interplay creates a dynamic and strategically rich environment, wh
     *   **Practitioners:** Machine Ascendancy.
     *   **Focus:** Control machines and droids with implants.
     * **Example Spells:** Similar to Beast Calling, but adapted for machines. Replace "bio-energy" with "processing power" and "creature" with "machine/droid/robot."
+
+***
+
+# Spell List
+
+***
+
+This list provides a comprehensive overview of known spells within the Ethnosorcery and Technosorcery traditions, organized by Discipline and Tier.
+
+## Ethnosorcery
+
+### Stellar Arts (Electromagnetic Manipulation)
+
+*   **Tier 1:**
+    *   **Magnetic Pulse:** Briefly push/pull metallic objects and enemies. (Knockback, minor damage)
+    *   **Plasma Spark:** Create a small, arcing spark. (Minor fire damage over time)
+    *   **Electromagnetic Sense:** (Passive) Sense electromagnetic fields, hidden metals, and living beings.
+    *   **Conductive Touch:** (New) Channel electricity through touch, delivering a minor shock.
+
+*   **Tier 2:**
+    *   **Magnetic Shield:** Create a temporary magnetic field to deflect projectiles and absorb energy attacks.
+    *   **Plasma Bolt:** Fire a concentrated bolt of superheated plasma. (Moderate fire damage, piercing)
+    *   **Electromagnetic Grapple:** Use magnetic force to pull a target or yourself towards a metallic object.
+    *   **Electric Arc:** (New) Chain lightning between multiple targets.
+
+*   **Tier 3:**
+    *   **Railgun Shot:** (Focus: Metallic Slug) Accelerate a projectile to incredible speeds. (High piercing damage, long range)
+    *   **Plasma Confinement:** Create a magnetic field to trap and contain plasma. (Area denial, delayed explosion)
+    *   **Electromagnetic Storm:** (Ritual: Chanting) Create a swirling vortex of electromagnetic energy. (Area damage, disruption, forced movement)
+    *   **Magnetic Levitation:** (New) Lift and manipulate heavy objects (including oneself) using magnetic fields.
+
+*   **Tier 4:**
+    *   **Stellar Flare:** (Focus: Conductive Crystal, Ritual: Complex Manipulation) Unleash a massive electromagnetic surge. (Fire/radiation damage, EMP)
+    * **Gravitic Singularity** (New, Focus: Exotic Matter) Create a small, localized gravitational distortion.
+
+### Biosonance (Biological Manipulation)
+
+*   **Tier 1:**
+    *   **Accelerated Healing:** Speed up natural healing.
+    *   **Toxin Purge:** Neutralize poisons and toxins.
+    *   **Bio-Scan:** (Passive) Sense health and basic biological characteristics.
+    *   **Pheromone Emission:** (New) Release pheromones to influence the emotions or behavior of others (subtle).
+
+*   **Tier 2:**
+    *   **Minor Mutation:** Induce small, temporary physical changes (e.g., enhanced strength, camouflage).
+    *   **Disease Induction:** Inflict a targeted disease.
+    *   **Flesh Shaping:** Minor alterations to bone and tissue (cosmetic, wound closure).
+    *   **Bio-Electric Burst:** (New) Release a surge of bio-electricity to stun or damage opponents.
+
+*   **Tier 3:**
+    *   **Major Mutation:** (Risk: Uncontrolled Mutations) Induce significant, potentially permanent changes (e.g., extra limbs, new senses).
+    *   **Plague Weaver:** Create and spread customized diseases.
+    *   **Biomass Manipulation:** Control growth and movement of organic matter (e.g., living walls, animating corpses).
+    *   **Genetic Rewrite:** (New, Focus: Genetic Sample) Alter the genetic code of a target organism (slow, precise).
+
+*   **Tier 4:**
+    *   **Genesis Engine:** (Focus: Rare Materials) Create new life forms from raw organic matter.
+    *   **Symbiotic Merge:** (New, Risk: Loss of Self) Permanently merge with another organism, gaining its abilities.
+
+### Chronocraft (Temporal Manipulation)
+
+*   **Tier 1:**
+    *   **Temporal Sense:** (Passive) Perceive subtle fluctuations in the flow of time.
+    *   **Minor Time Dilation:** Slightly speed up or slow down personal perception of time.
+    *  **Temporal Echo:** Fragmented glimpses of recent past / near future.
+    *   **Precognitive Dodge:** (New) Briefly anticipate incoming attacks.
+
+*   **Tier 2:**
+    *   **Time Stop (Localized):** Briefly freeze time in a small area.
+    *   **Temporal Acceleration:** Speed up personal actions and movement.
+    *   **Temporal Rewind (Minor):** Rewind time a few seconds to undo a mistake.
+    *   **Temporal Stutter:** (New) Cause a target to briefly flicker in and out of the present.
+
+*   **Tier 3:**
+    *   **Temporal Displacement:** Teleport a short distance through time and space.
+    *   **Age Manipulation:** Accelerate or reverse aging of an organism.
+    *   **Paradox Prevention:** (Passive) Minimize risk of creating temporal paradoxes.
+    *   **Temporal Barrier:** (New) Create a barrier that slows or deflects incoming projectiles and attacks.
+
+*   **Tier 4:**
+    *   **Time Loop:** (Risk: Catastrophic Paradox) Create a self-contained temporal loop.
+    * **Causal Reversal** (New, Risk: Reality Unraveling) Attempt to reverse a cause-and-effect chain.
+
+### Webweaving (Astrological Influence / Star Talk)
+
+*   **Tier 1:**
+    *   **Celestial Bearing:** (Observation) Determine astrological influences on a location/individual.
+    *   **Whisper of Fortune:** (Ritual: Starlang Phrase) Slightly increase probability of a desired outcome.
+    *   **Starlang Lexicon:** (Passive) Basic comprehension of Starlang patterns.
+    *   **Lunar Phase Attunement:** (New, Passive) Gain minor benefits based on the current lunar phase.
+
+*   **Tier 2:**
+    *   **Starlight Guidance:** (Ritual: Starlang Chant) Create a faint path of light guiding to a location/object.
+    *   **Celestial Ward:** (Ritual: Starlang Prayer) Slightly reduce probability of harm.
+    *   **Starlang Syntax:** Ability to create simple Starlang phrases to influence probability.
+    *   **Astrological Divination:** (New) Attempt to predict future events based on celestial alignments.
+
+*   **Tier 3:**
+    *   **Confluence of Stars:** (Preparation, Risk: Unintended Consequences) Influence a larger-scale event.
+    *   **Celestial Omen:** (Ritual: Starlang Invocation) Create a minor celestial phenomenon (sign/warning).
+    *   **Starlang Semantics:** Deep Starlang understanding, complex resonant pattern manipulation.
+    *   **Fate Weaving:** (New) Attempt to subtly alter the destiny of a target.
+
+*   **Tier 4:**
+    *   **Grand Conjunction:** (Focus: Unique Artifact, Ritual: Complex Ceremony) Attempt to alter the course of destiny for a large region/population.
+     *   **Stellar Severance** (New, Focus: Observatory, Risk: Cosmic Backlash) Attempt to disrupt the astrological influence of a specific celestial body.
+### Beast Calling (Animal/Creature Control)
+
+*   **Tier 1:**
+    *   **Empathic Link:** Sense emotions and basic needs of a creature.
+    *   **Minor Command:** Issue simple commands (e.g., "follow," "stay").
+    *   **Animal Speech:** (Passive) Basic comprehension of animal sounds and body language.
+    *   **Beast Sense:** (New, Passive) Heightened awareness of nearby animals.
+
+*   **Tier 2:**
+    *   **Mental Domination:** Take full control of a creature's actions.
+    *   **Pack Link:** Establish a mental link with multiple creatures of the same species.
+    *   **Enhanced Senses (Borrowed):** Borrow the senses of a controlled creature.
+    *   **Animal Mimicry:** (New) Mimic animal sounds and behaviors to blend in or influence creatures.
+
+*   **Tier 3:**
+    *   **Hybrid Form:** Temporarily merge consciousness with a creature, gaining its abilities.
+    *   **Swarm Control:** Control a large number of creatures simultaneously.
+    *   **Bio-Enhancement (Beast):** Enhance the physical abilities of a controlled creature.
+    *   **Primal Fury:** (New) Induce a state of heightened aggression and strength in a controlled creature.
+
+*   **Tier 4:**
+    *   **Chimera Creation:** (Focus: Rare Biological Samples) Combine genetic material of different creatures to create a new species.
+    *   **Hive Mind Link:** (New) Establish a permanent mental link with a large group of creatures, creating a collective consciousness.
+
+### Particle Weaving (Atomic/Subatomic Manipulation)
+
+*   **Tier 1:**
+    *   **Atomic Resonance:** (Passive) Sense the composition and structure of matter.
+    *   **Minor Transmutation:** Alter properties of small amounts of matter (color/texture).
+    *   **Static Discharge:** (Voltage Branch) Release a small burst of static electricity.
+    *   **Radiation Sense:** (New, Passive) Detect and identify different types of radiation.
+
+*   **Tier 2:**
+    *   **Particle Beam:** Fire a concentrated beam of subatomic particles.
+    *   **Matter Deconstruction:** Break down matter into its constituent particles.
+    *   **Lightning Bolt:** (Voltage Branch) Call down a bolt of lightning.
+    *   **Material Hardening:** (New) Temporarily increase the density and durability of an object.
+
+*   **Tier 3:**
+    *   **Exotic Matter Creation:** (Focus: Rare Materials) Create small amounts of exotic matter with unusual properties.
+    *   **Nuclear Fusion/Fission:** Induce controlled nuclear reactions (extremely dangerous).
+    *   **EMP Burst:** (Voltage Branch) Generate a powerful electromagnetic pulse that disables electronics.
+    *   **Force Field Generation:** (New) Create a barrier of manipulated particles to block attacks.
+
+*   **Tier 4:**
+    *   **Reality Anchor:** (Focus: Incredibly Rare Materials) Stabilize the local fabric of spacetime, preventing temporal or dimensional distortions.
+    * **Atomic Reconstruction** (New, Focus: Complex Device) Reassemble matter at the atomic level, creating new objects.
+
+## Technosorcery
+
+### Infocraft (Information and Network Manipulation)
+
+*   **Tier 1:**
+    *   **Data Stream:** Access and interpret data streams from nearby networks.
+    *   **Technological Bypass:** Bypass simple security measures on electronic devices.
+    *   **Code Weave:** (Passive) Ability to write simple programs and scripts.
+    *   **Digital Camouflage:** (New) Alter digital footprint to avoid detection.
+
+*   **Tier 2:**
+    *   **Remote Control:** Remotely control a single electronic device or machine.
+    *   **System Intrusion:** Infiltrate a computer system and access protected data.
+    *   **Cyberweave Construct:** Create simple AI constructs to perform specific tasks.
+    *   **Data Encryption/Decryption:** (New) Securely encrypt or decrypt digital information.
+
+*   **Tier 3:**
+    *   **Machine Spirit:** (Ritual: Complex Code Commands) Temporarily imbue a machine with rudimentary sentience.
+    *   **Network Overload:** Overload a targeted network or device, causing it to malfunction or shut down.
+    * **Cyberweave Swarm:** (Cost: High Processing Power). The ability to create and control a large number of simple AI constructs simultaneously.
+    *   **Virtual Reality Manipulation:** (New) Create and manipulate immersive virtual environments.
+
+*   **Tier 4:**
+    *   **God in the Machine:** (Ritual: Complete Digitization) Transfer consciousness into a digital network.
+     * **Data Embodiment** (New) Project a physical avatar from pure data.
+### Cybernetic Arts (Cybernetic Enhancement and Control)
+
+*   **Tier 1:**
+    *   **System Diagnostics:** (Passive) Monitor the status and functionality of own cybernetics.
+    *   **Neural Interface:** Direct mental control over linked devices.
+    *   **Biometric Override:** Bypass biometric security with own implants.
+    *   **Cybernetic Reflexes:** (New, Passive) Enhanced reflexes due to cybernetic augmentation.
+
+*   **Tier 2:**
+    *   **Overclock:** (Risk: System Damage) Temporarily boost the performance of cybernetics.
+    *   **Cybernetic Shield:** Generate a protective energy field from implants.
+    *   **Sensory Enhancement:** Amplify senses through cybernetic augmentation.
+    *   **Cybernetic Stealth:** (New) Minimize the detectable signals emitted by cybernetics.
+
+*   **Tier 3:**
+    *   **Cybernetic Weaponry:** Activate and control weapons integrated into cybernetics.
+    *   **Neural Network Link:** Establish a direct mental link with other cybernetically enhanced individuals.
+    *   **Adaptive Camouflage:** Cybernetically alter appearance for stealth or deception.
+    *  **Cybernetic Repair** (New) Initiate self-repair sequences in damaged implants.
+
+*   **Tier 4:**
+    *   **Cybernetic Symbiosis:** (Risk: Loss of Self) Achieve a complete and seamless integration between mind and cybernetics.
+    * **Cybernetic Transcendance** (New) Shed physical form and exist as a hybrid of organic and cybernetic consciousness.
+
+### Machine Mastery (Technological Beast Mastery)
+* **Tier 1**
+    * **Machine Empathy:** (Passive) Sense the operational status and "mood" of nearby machines.
+    * **Basic Command:** Issue simple commands to a machine (e.g., "start," "stop," "move").
+    * **Machine Language:** (Passive) Understand basic machine communication protocols.
+    * **Diagnostic Scan:** (New) Quickly assess a machine's condition and identify malfunctions.
+
+* **Tier 2**
+
+    * **Machine Domination:** Take full control of a machine's functions.
+    * **Networked Control:** Control multiple machines simultaneously through a network connection.
+    * **Borrowed Sensors:** Access and utilize the sensory input of a controlled machine.
+    * **Machine Override:** (New) Bypass a machine's safety protocols and push it beyond its normal operating limits (risky).
+
+* **Tier 3**
+    * **Machine Fusion:** Temporarily merge consciousness with a machine, gaining full control and access to its capabilities.
+    * **Swarm Coordination:** Control a large number of machines in a coordinated manner.
+    * **Machine Enhancement:** Temporarily improve a machine's performance (speed, power, efficiency).
+    * **Automated Tasking:** (New) Program a machine to perform complex tasks autonomously.
+
+* **Tier 4**
+
+     * **Machine Awakening:** Permanently imbue a machine with a form of sentience (rare and unpredictable).
+     * **Network Consciousness:** (New, Risk: Loss of Control) Create a collective consciousness among a network of machines.

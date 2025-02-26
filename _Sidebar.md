@@ -13,7 +13,8 @@
     * [Research and Extrapolations](Research-and-Extrapolations)
     * [Devices and Applications](Devices-and-Applications)
     * [Hyperstructures and Extragalactic Archaeology](Hyperstructures-and-Extragalactic-Archaeology)
-    * [Technosorcery and Cargo Cults](Technosorcery#eryxian-technosorcery)
+    * [Ethnosorcery and Technosorcery](Ethnosorcery-and-Technosorcery)
+    * [Technoshamans and Cargo Cults](Technoshamans-and-Cargo-Cults)
     * [Off-World Trade](Eryxian-Off-World-Trade#eryxian-trade)
     * [Questions and Explanations](Eryxian-Questions#questions)
 

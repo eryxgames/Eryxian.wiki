@@ -72,7 +72,7 @@ This constant interplay creates a dynamic and strategically rich environment, wh
 
 # Ethnosorcery and Technosorcery: Schools of Resonant Manipulation
 
-## Ethnosorcery Examples
+# Ethnosorcery Examples
 
 **Ethnosorcery** is the art of manipulating the *natural* Resonant Web, drawing upon the inherent energies and forces of the physical universe. It is deeply intertwined with culture, ritual, and a profound understanding of the natural world.
 
@@ -185,25 +185,26 @@ This constant interplay creates a dynamic and strategically rich environment, wh
         *   **Voltage Branch (Specialization):** Focus on high-voltage electrical effects.
     *   **Focus:**  Direct manipulation of strong/weak nuclear forces and fundamental particles.
     *   **Example Spells:**
+
     * **Tier 1:**
                 *   **Atomic Resonance:** (Cost: Low Energy) *Senses the composition and structure of matter.*
                 *   **Minor Transmutation:** (Cost: Low Energy) *Alters properties of small amounts of matter (color/texture).*
                 *   **(Voltage) Static Discharge:** (Cost: Low Energy) *Releases a small burst of static electricity.*
 
-            *   **Tier 2:**
+    *   **Tier 2:**
                 *   **Particle Beam:** (Cost: Medium Energy) *Fires a concentrated beam of subatomic particles.*
                 *   **Matter Deconstruction:** (Cost: Medium Energy) *Breaks down matter into its constituent particles.*
                 *   **(Voltage) Lightning Bolt:** (Cost: Medium Energy) *Calls down a bolt of lightning.*
 
-            *   **Tier 3:**
+    *   **Tier 3:**
                 *   **Exotic Matter Creation:** (Cost: High Energy, *Focus:* Rare Materials) *Creates small amounts of exotic matter.*
                 *   **Nuclear Fusion/Fission:** (Cost: High Energy) *Induces controlled nuclear reactions.*
                 *   **(Voltage) EMP Burst:** (Cost: High Energy) *Generates a powerful electromagnetic pulse.*
 
-            *  **Tier 4:**
+    *  **Tier 4:**
                 * **Reality Anchor:** (Cost: Extreme Energy, *Focus:* Rare materials) *Stabilizes spacetime, prevents distortions.*
 
-## Technosorcery Examples
+# Technosorcery Examples
 
 **Technosorcery** is the art of manipulating the *artificial* Resonant Web through technology, interacting with networks, computer systems, and cybernetic implants.
 

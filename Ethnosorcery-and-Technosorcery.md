@@ -4,7 +4,7 @@
 
 # Ethnosorcery
 
-**Ethnosorcery** is the practice of manipulating the *natural* aspects of the Resonant Web.  It draws upon the inherent energies and forces of the physical universe – electromagnetism, gravity, the strong and weak nuclear forces, bio-energy, and even the subtle influences of celestial bodies.  Ethnosorcery is deeply intertwined with the cultures and traditions of its practitioners, often involving rituals, symbolic gestures, and a profound understanding of the natural world.
+**Ethnosorcery** is the practice of manipulating the *natural* aspects of the Resonant Web.  It draws upon the inherent energies and forces of the physical universe – electromagnetism, gravity, the strong and weak nuclear forces, bio-energy, and even the subtle influences of celestial bodies.  Ethnosorcery is deeply intertwined with the cultures and traditions of its practitioners, often involving rituals, symbolic gestures, and a profound understanding of the natural world. [List of Spells](Ethnosorcery-and-Technosorcery#spell-list)
 
 **Key Principles:**
 
@@ -32,7 +32,7 @@
 
 # Technosorcery
 
-**Technosorcery** is the practice of manipulating the *artificial* aspects of the Resonant Web, primarily through technology.  This involves interacting with networks, computer systems, cybernetic implants, and the "digital echoes" that these systems create within the Web.  Technosorcery is less about tradition and more about innovation, experimentation, and the precise application of technological principles.
+**Technosorcery** is the practice of manipulating the *artificial* aspects of the Resonant Web, primarily through technology.  This involves interacting with networks, computer systems, cybernetic implants, and the "digital echoes" that these systems create within the Web.  Technosorcery is less about tradition and more about innovation, experimentation, and the precise application of technological principles. [List of Spells](Ethnosorcery-and-Technosorcery#spell-list)
 
 **Key Principles:**
 

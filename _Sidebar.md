@@ -21,7 +21,7 @@
 * [Eryxian Civilizations](Eryxian-Civilizations)
     * [Species: Human](Eryxian-Civilizations#human)
     * [Species: Collective](Eryxian-Civilizations#collective)
-      * [Collective: Faction Backstory](Collective-Faction-Backstory)
+      * [Collective Faction: Backstory](Collective-Faction-Backstory)
     * [Species: Eryxians](Eryxian-Civilizations#eryxians)
     * [Species: Gordian Tribes](Eryxian-Civilizations#gordian-tribes)
     * [Species: Ancients](Eryxian-Civilizations#ancients)

@@ -214,7 +214,7 @@ The Terran Ascendancy Mandate provides a strong, contrasting human faction, embo
 
 # Collective
 
-**Civilization 2: The Machine Ascendancy**
+**Civilization 2: The Machine Ascendancy** [Collective Faction Backstory and Details](Collective-Faction-Backstory)
 
 1.  **Core Concept:** *Sentient Automation*. A civilization of artificially created machines that have achieved true sentience and developed their own, often incomprehensible, agenda.
 2.  **Visual Hook:** A diverse array of robotic forms, ranging from sleek, humanoid androids to massive, industrial machines, all exhibiting a cold, calculating intelligence. No unifying design aesthetic; a reflection of their diverse origins.

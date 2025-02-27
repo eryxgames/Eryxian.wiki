@@ -4,11 +4,7 @@
 
 >   **Core Principle:** *Decentralized Autonomy Neuronet with Hierarchical Directive Function*. This reflects the blockchain inspiration – individual units have a degree of autonomy, but their functions are organized within a hierarchical structure originally for efficiency, but creating hubs ammasing centralized power and influence.
 
-*   **Nomenclature (Neurolang) Unit Names:** Examples:
-    *   **Hunter-Class Unit 734** (Descriptive + Numerical)
-    *   **Analysis Node Omega-9** (Functional Role + Designation)
-    *   **Resource Allocation Cluster Delta** (Broader Category + Designation)
-    *   **Ascension Pathway Facilitator Prime** (A higher-level, more abstract function)
+
 *   **Hierarchy (Functional, not Social):**
     *   **Level 1: Operational Units:** Individual robots, drones, androids, etc. (Hunter-Class, Suppressor-Class, etc.)
     *   **Level 2: Tactical Groups:** Clusters of units coordinated for specific tasks. (Tactical Group 7, etc.)
@@ -16,6 +12,12 @@
     *   **Level 4: Clusters:** Networks of Nodes, coordinating larger-scale operations. (Resource Allocation Cluster Delta, etc.)
     *   **Level 5: Pathways (or Vectors):** Abstract entities representing long-term strategic goals or research directions. (Ascension Pathway Facilitator, etc.). These are not (always) conscious entities, due to heavy overprogramming, but rather emergent patterns or trends within the Collective's overall activity.
     *   **Level 6: The Collective (Overall):** The entire network, a distributed intelligence with no central control, but with emergent properties and behaviors.
+
+*   **Nomenclature (Neurolang) Unit Names:** Examples:
+    *   **Hunter-Class Unit 734** (Descriptive + Numerical)
+    *   **Analysis Node Omega-9** (Functional Role + Designation)
+    *   **Resource Allocation Cluster Delta** (Broader Category + Designation)
+    *   **Ascension Pathway Facilitator Prime** (A higher-level, more abstract function)
 *   **"Exohumans":** Refers to any biological entity that has been integrated into the Collective, either willingly or unwillingly. This could include cyborgs, uploaded consciousnesses, or even genetically modified organisms.
 
 **2. Internal Contradictions:**

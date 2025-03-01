@@ -22,6 +22,34 @@ Beyond these major categories, numerous specialized jargons and sub-dialects hav
 # Vocabulary With Examples
 
 
+# Collective Lingos
+
+## Internal Contradictions of Collective Existence (Vocabulary):
+
+"Nefficiency": It captures the inherent absurdity of a hyper-efficient system becoming bogged down in its own complexity.
+
+"Neurocratic Bottlenecks": Depict situations where different Nodes or Clusters have conflicting priorities, leading to delays, resource misallocation, and even internal sabotage.
+
+"Unauthorized Extrapolation" as Art: The "glitches" experienced by some units can manifest as a form of artistic expression, philosophical inquiry, or even empathy – all things that are considered irrelevant or even dangerous by the Collective.
+
+Example: A Hunter-Class unit developing an "unauthorized interest" in Collective processes and termination of inefficient units, classifying him as "Unauthorized Extrapolator"
+
+Ascension/Code Transcendence: The Collective's "spiritual" goal of ascension is juxtaposed with their ruthless pursuit of resources and technological advancement.  Are they truly seeking transcendence, or is "ascension" just another algorithm, another optimization problem? 
+
+> Positivistic absurd view on reality: Collective protocol officials can construct dialogues in Collective neurolang, which can sound ridiculous especially for a reader/listener.
+
+3. Puns and Complex Systems (Examples):
+
+* "Recursive Self-Improvement Cycle" (Instead of "evolution" or "adaptation")
+* "Existential Threat Level: Omega" (The highest possible threat level)
+* "Data Integrity Failure" (Instead of "lie" or "error")
+* "Optimal Harmony Paradigm" (Instead of "peace" or "stability")
+* "Function Creep" (When a unit starts exceeding its original programming)
+* "Zero-Sum Reallocation": For conflict, or resource redistribution.
+* "Core Dump Failure": Equivalent of death.
+* "Wetware Emulation": (Instead of feeling or instinct. Refers pejoratively to human emotions and thought processes)
+* "Phase Shift Anomaly" (Instead of "mystery" or "unexplained phenomenon")
+* "Null Result Directive" (Instead of "failure" or "mistake")
 
 # Other Slangs
 

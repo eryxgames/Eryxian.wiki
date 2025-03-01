@@ -119,7 +119,7 @@ Okay, let's style these entries in the same way as the previous slang breakdowns
 
 **Definition:** Warplip is a highly specialized and *physically dependent* form of communication that only functions at near-FTL (Faster-Than-Light) speeds. Due to the relativistic effects of time dilation and length contraction, language transmitted at normal speeds would be incomprehensible. Warplip compensates for these effects, but sounds like gibberish at sublight speeds.
 
-**Origin:** Warplip was developed out of necessity for communication between ships traveling at near-light speed. It's a highly technical language, requiring specialized equipment and training to use.
+**Origin:** Warplip was developed out of necessity for communication between ships traveling at near-light speed. It's a highly technical language, requiring specialized equipment and training to use. It is mainly used by cyborgs and androids, since it is incredible hard to pronounce for humans, while sober.
 
 **Usage:**
 

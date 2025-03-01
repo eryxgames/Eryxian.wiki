@@ -47,6 +47,7 @@
     * [Humans Exploring Universe](Humans-in-Universe)
     * [Intergalactic Industry](Cargo-Industry)
     * [Human Enterprises](Human-Enterprises)
+    * [Linguistics and Vernacular](Eryxian-Linguistics-and-Vernacular)
 
 * [The Games](The-Games)
     * [Eryxian](Eryxian-Game)

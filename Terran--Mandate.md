@@ -64,5 +64,6 @@ The TAM views other factions as either threats or resources. They are openly hos
 ### Conclusion
 
 The Terran Ascendancy Mandate represents a powerful and dangerous force in the Eryxian universe. Their relentless pursuit of resources, their advanced military technology, and their unwavering belief in human dominance make them a formidable adversary. However, their internal conflicts, their reckless exploitation of alien technology, and their brutal methods may ultimately prove to be their undoing.
+
 ---
 

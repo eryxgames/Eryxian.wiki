@@ -6,6 +6,7 @@
     * [Atmosphere](Eryxian-World#atmosphere)
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
     * [Lifeforms](Eryxian-World#lifeforms)
+    * [Labyrinths](Eryxian-Labyrinths)
 
 * [Eryxian Technology](Eryxian-Technology)
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)

@@ -84,7 +84,7 @@ There are planetary, interplanetary, interstellar, intergallactic forces of huma
     *   **Structure:** Large, self-sufficient fleets with a wide range of capabilities, including troop transports, heavy warships, and orbital bombardment platforms. Emphasis on overwhelming force.
     *   **Special Units:**
         *   **Void Stalkers:** Elite units specializing in stealth and infiltration.
-        *   **Planet Crackers:** Units specializing in planetary assault and occupation.
+        *   **Cookie Crackers:** Units specializing in planetary assault and occupation.
         *   **Xeno-Hunters:** Units trained to combat and capture alien lifeforms.
 *   **Utopians/Stellar Concord:**
     *   **Official Name:** Concordant Stellar Outreach (CSO), Stellar Concord Expeditionary Corps.

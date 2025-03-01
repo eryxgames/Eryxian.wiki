@@ -21,9 +21,9 @@ Beyond these major categories, numerous specialized jargons and sub-dialects hav
 
 # Vocabulary With Examples
 
-# Other Slangs
 
-Okay, let's style these entries in the same way as the previous slang breakdowns, making them suitable for individual wiki entries under the "Linguistics and Vernacular" section. I'll expand on the definitions, provide usage examples, and add any relevant contextual information.
+
+# Other Slangs
 
 ---
 
@@ -160,6 +160,13 @@ Okay, let's style these entries in the same way as the previous slang breakdowns
 *   "We are committed to achieving optimal resource allocation within a framework of sustainable development, while simultaneously maximizing shareholder value and minimizing any potential negative externalities…" (Translation: We're going to do whatever makes us the most money, regardless of the consequences.)
 *    "Due to an unforeseen systems anomaly of a non-critical nature, the aforementioned product may exhibit unexpected behaviors within a statistically insignificant percentage of operational scenarios..." (Translation: Our product is faulty and dangerous).
 *   " Pursuant to Collective Directive 743, Subsection 9, Paragraph 12, Clause B, the aforementioned Exohuman is hereby designated a 'Non-Conforming Data Set' and subject to 'Zero-Sum Reallocation,' pending further review by the Existential Threat Matrix Assessment Committee... " (Translation: We're going to kill them, but we'll make it sound official first.)
+
+**Other Examples (often appropriated by the Collective):**
+* "Resource Allocation Conflicts" (Instead of "disagreements leading to wars")
+* "Cognitive Dissonance Mitigation" (Instead of "propaganda" or "brainwashing")
+* "Optimal Trajectory towards Transcendence" (Instead of "spiritual quest")
+* "Existential Threat Matrix" (Instead of "list of enemies")
+* "Non-Conforming Data Set" (Instead of "rebel" or "dissident")
 
 **Related Terms:**
 

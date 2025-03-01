@@ -38,7 +38,7 @@ Beyond these major categories, numerous specialized jargons and sub-dialects hav
 *   **Evasion:** Used to avoid answering direct questions from law enforcement or security personnel.
 *   **Concealment:** Used to hide the true nature of illegal activities or transactions.
 *   **In-Group Communication:** Used to identify oneself as a member of a particular group or subculture, and to exclude outsiders.
-* **Satire:**
+* **Satire or Puns.**
 
 **Examples:**
 

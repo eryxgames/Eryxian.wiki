@@ -2,6 +2,7 @@
 *   [**The Stellar Concord:**](Human-Stellar-Concord) Represents a chillingly plausible "benevolent" dystopia, focusing on control and manipulation.
 *   [**The Terran Ascendancy Mandate (TAM):**](Terran--Mandate) Embodies a ruthless, militaristic approach to expansion and exploitation, with a dark twist of weaponized xenotech.  Excellent name, by the way.
 *   [**The Fractured Humanity Conglomerate:**](Humanity-Conglomerate) Captures the chaotic, adaptable, and morally ambiguous nature of a scattered, post-Earth humanity.
+*   [**United Earth Space Command and Solarians:**](United-Earth-Space-Command) They are a reminder of what humanity could have been, but also a testament to the enduring human capacity for cooperation. Solarians often represent a moral subversion and can appear on Eryxia as a part of [project ERYX](Project-ERYX).
 
 > The contrasts between these factions, their ideologies, their technologies, and their approaches to Eryxia and the wider universe are very strong. The biological twists, timelines and history, locations, technological manifestations, cultural imprints, motives, and subfactions all add depth and complexity of human interstellar conquest.
 

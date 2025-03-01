@@ -11,7 +11,7 @@
 *   **Biological Twist:**  There is a subtle, *negative* side effect to their genetic engineering/neural conditioning.  Reduced capacity for empathy, creativity, or independent thought, presented as "emotional stability." 
 *   **Technological Manifestation:**  Mastery of *information control*.  They have a sophisticated propaganda system that constantly reinforces their ideology and suppresses dissenting voices.
 
-**Terran Ascendancy Mandate (TAM):**
+**Terran Ascendancy Mandate (TAM): [Terran Mandate](Terran--Mandate)**
 
 *   **Visual Hook:**  Emphasizes the *worn* and *battle-hardened* aspect of their equipment, in contrast to the sleek Utopians.  Think "functional brutality" –  scratched armor, exposed wiring, visible repairs.
 *   **Location & Context:** Their presence on Eryxia is relatively *recent* and *aggressive*, further contrasting them with the longer-established (though manipulative) Utopians.

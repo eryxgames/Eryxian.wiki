@@ -13,7 +13,7 @@
    *   **Mobility:** Perhaps the most unsettling aspect of the Labyrinths is their apparent ability to *move*, *appear*, and *disappear*. While the mechanisms behind this phenomenon are unknown, it is clear that they are not fixed, static structures. Some have been observed to slowly shift position over time, while others have seemingly vanished overnight, only to reappear in a different location.
   *   **Ancient Origin:** All evidence points to the Labyrinths being creations of the Ancients, or a similar precursor race.
 
-The initial reaction to the Labyrinth discovery was one of intense scientific curiosity, particularly among Utopian researchers. However, [**The Stellar Concord:**](Human-Stellar-Concord) via its subordinate [**Terran Ascendancy Mandate (TAM)**](Terran--Mandate), recognizing the potential strategic implications (and dangers) of these structures, quickly classified much of the research and restricted access to the Labyrinths.
+The initial reaction to the Labyrinth discovery was one of intense scientific curiosity, particularly among Utopian researchers. However, [**The Stellar Concord**](Human-Stellar-Concord) via its subordinate [**Terran Ascendancy Mandate (TAM)**](Terran--Mandate), recognizing the potential strategic implications (and dangers) of these structures, quickly classified much of the research and restricted access to the Labyrinths.
 
 > Currently, there are several competing theories regarding the nature and purpose of the Eryxian Labyrinths, including:
 >

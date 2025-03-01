@@ -8,6 +8,8 @@
 
 ## **Stellar Concord:**
 
+Although Stellar Concord should be an overaching human faction, it often pusuits its own goals as an independent faction.
+
 *   **Biological Twist:**  There is a subtle, *negative* side effect to their genetic engineering/neural conditioning.  Reduced capacity for empathy, creativity, or independent thought, presented as "emotional stability." 
 *   **Technological Manifestation:**  Mastery of *information control*.  They have a sophisticated propaganda system that constantly reinforces their ideology and suppresses dissenting voices.
 

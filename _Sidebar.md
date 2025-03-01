@@ -20,6 +20,7 @@
 
 * [Eryxian Civilizations](Eryxian-Civilizations)
     * [Species: Human](Eryxian-Civilizations#human)
+      * [Human Faction: Backstory](Human-Faction-Backstory)
     * [Species: Collective](Eryxian-Civilizations#collective)
       * [Collective Faction: Backstory](Collective-Faction-Backstory)
     * [Species: Eryxians](Eryxian-Civilizations#eryxians)

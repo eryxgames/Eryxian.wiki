@@ -22,6 +22,137 @@ Beyond these major categories, numerous specialized jargons and sub-dialects hav
 # Vocabulary With Examples
 
 
+
+---
+
+# Military Slang
+
+Military slang, specifically for marines, fire squads, commandos, and military engineers. This slang reflect:
+
+*   **Discipline and Hierarchy:** Acknowledging the chain of command and military protocols.
+*   **Danger and Violence:** Reflecting the harsh realities of combat and the constant threat of death.
+*   **Camaraderie and Brotherhood:** The strong bonds formed between soldiers in life-or-death situations.
+*   **Gallows Humor:** Dark humor used to cope with stress and fear.
+*   **Technical Jargon:** Blending military terminology with slang and adapted terms.
+*   **Faction-Specific Variations:** Human exosolar military slang will differ from, say, a band of Scavenger mercenaries who might have adopted some military practices.
+
+Here's a breakdown of military slang, categorized for easier use:
+
+**1. General Military Slang (Cross-Faction, with Variations):**
+
+*   **Boots:** (n.) New recruits, inexperienced soldiers.
+*   **Brass:** (n.) High-ranking officers.
+*   **Breach:** (v./n.) To break through a defense, an opening in a defense.
+*   **Charlie Foxtrot:** (n.) A chaotic situation, a major screw-up (from the phonetic alphabet: CF = Cluster Fuck).
+*   **Contact:** (n.) Enemy engagement. "We have contact!"
+*   **Dirt-side:** (adj./adv.) On a planet's surface (as opposed to in space).
+*   **EVA:** (Extra-Vehicular Activity) - Spacewalk, or any activity outside a ship or station.
+*   **Fire in the hole!:** (Warning of imminent explosion/weapon activation).
+*   **Frag:** (v./n.) To kill with a fragmentation grenade, a fragmentation grenade. "Frag 'em!"
+*   **Gear:** (n.) Equipment, weapons, supplies.
+*   **Go-juice:** (n.) (Already established, but also used for stimulants or performance-enhancing drugs)
+*   **Green:** (adj.) Inexperienced, new.
+*   **Hard-target:** (n.) A well-defended enemy or position.
+*   **Hot:** (adj.) Dangerous, under fire, radioactive.
+*   **Klick:** (n.) A kilometer.
+*   **LZ:** (Landing Zone).
+*   **MIA:** (Missing In Action).
+*   **No-go:** (n./adj.) A failure, something that won't work, a canceled mission.
+*   **Oscar Mike:** (On the Move).
+*   **Rack:** (n.) Bed, bunk.
+*   **Redline:** (v./n.) (Already established) To push something to its limit, a critical limit.
+*   **Sitrep:** (Situation Report).
+*   **Tango:** (n.) Enemy, target (from the phonetic alphabet: T = Target).
+*   **Unpack:** Settle in.
+*  **Zeroed:** (adj.) (Already established) Eliminated, killed.
+*  **Zoomie:** Pilot
+
+**2. Dominion Military Slang:**
+
+*   **Ironclad:** (adj.) (Already established) Strong, reliable, unwavering.
+*   **Grid:** (n.) (Already established) The Dominion's control network, any structured system. "Stay on the grid" = follow orders.
+*   **Reg:** (n.) (Already established) Short for "regulation."
+*   **Black Iron:** (n.) (Already established) A secret, a taboo, a forbidden action.
+*   **Hammer:** (n.) Heavy weapon, artillery. "Bring down the hammer!"
+*   **Anvil:** (n.) A defensive position, a fortified location.
+*   **Forge:** (v.) To advance aggressively, to push forward.
+*   **Steel Rain:** (n.) A heavy barrage of fire.
+*   **Shatter-Order**: (n.) command to break formation
+* **Iron Will:**
+
+**3. Utopian Military/Security Slang (Less common, more focused on control and technology):**
+
+*   **Flowstate:** (n.) (Already established) A state of optimal performance.
+*   **Harmonic:** (adj.) (Already established) Balanced, efficient, controlled.
+*   **Dissonant:** (adj.) (Already established) Disruptive, chaotic, undesirable.
+*   **Vector:** (n.) (Already established) A direction, a plan, a course of action.
+*   **Nexus:** (n.) A central point, a connection, a control hub.
+*   **Observer:** (n.) A surveillance unit, a spy.
+*   **Pacifier:** (n.) (Already established) A non-lethal weapon, a crowd control device.
+*   **Quarantine:** (v./n.) To isolate, to contain, a containment zone.
+
+**4. Scavenger Mercenary Slang (Blends military, pirate, and retro slang):**
+
+*   **Dust-up:** (n.) (Already established) A fight, a conflict.
+*   **Iron:** (n.) (Already established) Weapons.
+*   **Juice:** (n.) (Already established) Power, influence, energy. Also, performance enhancers.
+*   **Moxie:** (n.) (Already established) Nerve, courage, spirit.
+*   **Scratch:** (n.) (Already established) Money, credits.
+*   **Trigger:** (n.) (Already established) An armed person, a shooter.
+*   **Burner:** (n.) disposable weapon.
+*    **Ghost:** (v.) (Already established) To disappear.
+*   **Free Agent:** Mercenary.
+*  **"Playing possum"**
+
+**5. Military Engineering Slang:**
+
+*   **Blueprints:** (n.) Plans, designs, schematics (can also refer to metaphorical plans).
+*   **Boneyard:** (n.) A place where old equipment is stored or scrapped.
+*   **Cold Forge:** (n.) A facility for fabricating or repairing equipment without using heat (e.g., using advanced nanotechnology).
+*   **Hardpoint:** (n.) A reinforced location on a vehicle or structure where weapons or equipment can be mounted.
+*   **Jury-rig:** (v.) To improvise a repair, to fix something with whatever materials are available.
+*   **Kitbash:** (v.) To create something new by combining parts from different sources.
+*   **Overclock:** (v.) To push a piece of equipment beyond its normal operating limits.
+*   **Redline:** (v./n.) (Already established) To push something to its limit, a critical limit.
+*   **Retrofit:** (v.) To modify or upgrade existing equipment.
+*   **Scrap Code:** (n.) Useless or malfunctioning software.
+*   **Spanner Monkey:** (n.) A derogatory term for a mechanic or engineer (similar to "grease monkey").
+*  **Tech Priest:**
+
+**6. Comet/Asteroid Base Slang:**
+
+*   **Rock-bound:** (adj.) Confined to an asteroid base, feeling trapped.
+*   **Spin-sick:** (adj.) Experiencing disorientation due to artificial gravity or rotation.
+*   **Tunnel Rat:** (n.) Someone who works in the confined spaces of an asteroid base.
+*   **Void-walk:** (n./v.) An EVA on an asteroid or comet.
+* **Ice-miner:**
+
+**Example Dialogue:**
+
+**Dominion Squad:**
+
+"Sitrep, Kaito!"
+"Contact! Multiple tangos, bearing two-seven-zero. They're hard-targets, packing heavy iron. Get ready to bring down the steel rain!"
+"Roger that, Sergeant. Boots on the ground, moving to Anvil Point. Oscar Mike."
+"Hammer down, people. Let's forge a path through this charlie foxtrot!"
+
+**Utopian Security Team:**
+
+"Observer units report dissonant activity in Sector Gamma. Initiate quarantine protocols."
+"Maintain flowstate, people. We need to contain this situation and restore harmonic balance."
+"The nexus is under threat. Deploy pacifiers and prepare for a potential redline scenario."
+
+**Scavenger Mercenaries:**
+
+"We're going in hot, boys! This is gonna be a dust-up, so keep your triggers close and your moxie high. We hit 'em hard, grab the glimmer, and ghost out of here."
+"Watch out for any Dominion bears trying to spoil the party. If they show up, we go loud and make 'em eat slag."
+
+**Collective Units:**
+
+"Threat assessment: Elevated. Initiating suppression protocols. Zero-sum reallocation imminent."
+"Divergent behavior detected. Subject is exhibiting unauthorized extrapolation. Prepare for assimilation or core dump failure."
+
+
 # Collective Lingos
 
 ## Internal Contradictions of Collective Existence (Vocabulary):

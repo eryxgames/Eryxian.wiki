@@ -1,5 +1,5 @@
 
-*   [**The Stellar Concord:**](Stellar-Concord) Represents a chillingly plausible "benevolent" dystopia, focusing on control and manipulation.
+*   [**The Stellar Concord:**](Human-Stellar-Concord) Represents a chillingly plausible "benevolent" dystopia, focusing on control and manipulation.
 *   [**The Terran Ascendancy Mandate (TAM):**](Terran--Mandate) Embodies a ruthless, militaristic approach to expansion and exploitation, with a dark twist of weaponized xenotech.  Excellent name, by the way.
 *   [**The Fractured Humanity Conglomerate:**](Humanity-Conglomerate) Captures the chaotic, adaptable, and morally ambiguous nature of a scattered, post-Earth humanity.
 

@@ -6,7 +6,7 @@
 > The contrasts between these factions, their ideologies, their technologies, and their approaches to Eryxia and the wider universe are very strong. The biological twists, timelines and history, locations, technological manifestations, cultural imprints, motives, and subfactions all add depth and complexity of human interstellar conquest.
 
 
-**Stellar Concord:**
+## **Stellar Concord:**
 
 *   **Biological Twist:**  There is a subtle, *negative* side effect to their genetic engineering/neural conditioning.  Reduced capacity for empathy, creativity, or independent thought, presented as "emotional stability." 
 *   **Technological Manifestation:**  Mastery of *information control*.  They have a sophisticated propaganda system that constantly reinforces their ideology and suppresses dissenting voices.

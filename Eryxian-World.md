@@ -505,7 +505,7 @@ Eryxia's unique environment has fostered the evolution of a diverse and often te
     *   **Terminal Form:** Large, heavily armored, with powerful sonic capabilities.
 *   **Ecological Role:** Apex predator in its niche.
 
-**3. Living Labyrinth:**
+**3. Living Labyrinth ([see also Eryxian Labyrinths](Eryxian-Labyrinths):**)
 
 *   **Description:** Sessile ambush predator that blends seamlessly with its surroundings.
 *   **Flux-Shift:**

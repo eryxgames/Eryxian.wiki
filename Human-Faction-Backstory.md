@@ -17,7 +17,7 @@
 *   **Location & Context:** Their presence on Eryxia is relatively *recent* and *aggressive*, further contrasting them with the longer-established (though manipulative) Utopians.
 *   **Cultural Imprint:** A ritual or tradition that emphasizes *sacrifice* for the greater good (of the Mandate, of course). This could be a "remembrance ceremony" for fallen soldiers that is actually a propaganda tool to reinforce loyalty and obedience.
 *   **Black Ops Division:**  Specifically mention experiments on *Eryxians* and attempts to control/weaponize their ethnosorcery.
-* **Techno-Fantasy Element:** Be a little more detailed, i.e. flux-based magnetohydrodynamic energy field manipulation.
+* **Techno-Fantasy Element:**  i.e. basic flux-based magnetohydrodynamic energy field manipulation.
 
 **Fractured Humanity Conglomerate:**
 

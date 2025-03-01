@@ -28,7 +28,7 @@ The initial reaction to the Labyrinth discovery was one of intense scientific cu
 
 The discovery of the Eryxian Labyrinths has added another layer of complexity and danger to the already challenging environment of Eryxia, raising profound questions about the planet's history, its future, and the true nature of the Ancients' legacy.
 
-**New Questions Based on Labyrinth Research:**
+## **New Questions Based on Labyrinth Research:**
 
 1.  **TAM Suppression:** The Mandate tried to "push the discovery under the carpet." *Why*? What specific aspect of the Labyrinths are they trying to conceal? Is it:
     *   **Danger:** The Labyrinths are inherently dangerous, and the TAM wants to avoid public panic or interference.

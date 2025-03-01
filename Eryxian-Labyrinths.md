@@ -41,5 +41,5 @@ The discovery of the Eryxian Labyrinths has added another layer of complexity an
     *   **Triggers:** What triggers the movement or appearance/disappearance of a Labyrinth? Is it random, cyclical, or linked to specific events (energy surges, human activity, Eryxian rituals)?
     *   **"Abandoned Places":** Why *abandoned* places? Is there a connection between human activity, the abandonment of a site, and the appearance of a Labyrinth? Does this suggest a form of sentience or purpose on the part of the Labyrinths?
 
-2.  **What are Labyrinths?**
-    * Ancient city ruins, malfunctioning devices, terraforming machines, illusions, or traps for uninvited visitors?
+2.  **What are these Labyrinths?**
+    * Ancient city ruins, hyperdimensional anomalies, malfunctioning devices, terraforming machines, illusions... or traps for uninvited visitors?

@@ -21,9 +21,609 @@ Beyond these major categories, numerous specialized jargons and sub-dialects hav
 
 # Vocabulary With Examples
 
+---
+
+## (Eryxian Universe - Comprehensive Slang Vocabulary: Version 0.9)
+
+
+**A**
+
+*   **Adaptors:** (Collective) Units capable of modifying their own hardware and software. *Poses a significant risk of deviation and instability.*
+*   **Affirmative Density:** (Utopian, sarcastic) Used to describe something incredibly obvious. *"The gravity on this planet is, indeed, directed downwards. Affirmative density achieved, Captain."*
+*   **Agroforms:** (Collective, often derogatory) General term for Collective units derived from agricultural robots.
+*   **All Hands:** (Cargo Hauler/Naval) Everyone on board.
+*   **Ankle-Biter:** Small drone, or annoying person.
+*   **Anvil:** (Dominion) A defensive position, a fortified location.
+*   **Ash-lung:** (Slang, specific to Ashen Wastes) A respiratory ailment caused by inhaling toxic ash.
+*   **Assimilators:** (Collective) Units specialized in integrating new technologies and "exohumans" into the Collective *(often through coercive means)*.
+*   **Assemblers:** (Collective, Fabricator sub-type) General purpose construction units.
+*   **Ascension Pathway Facilitator:** (Collective) A high-level, abstract function related to the Collective's goal of transcendence.
+* **Aethel Stalkers:** (Creatures, specific to Aethel) Large, bipedal predators with chitinous armor and sharp claws.
+
+**B**
+
+*   **Belly Up:** (General) To fail, to go bankrupt, to die, to sink.
+*   **Berth:** (Cargo Hauler, Naval) Place to sleep on a ship or station.
+*   **Berth-bound:** (Cargo Hauler) To be confined to one's quarters due to illness or injury; sick leave.
+*   **Big House:** (1930s Slang, Scavenger) Prison, detention facility (often a Dominion facility).
+*   **Bio-break:** (General, humorous) Euphemism for needing to use the restroom. *"Hold on, gotta take a bio-break before we breach the airlock."*
+*   **Black Gold:** (Miner, Scavenger) A valuable mineral or resource.
+*   **Black Iron:** (Dominion) A secret, a taboo, a forbidden action.
+*   **Black-market/Dog-market special:** (Scavenger) Something acquired illegally or through dubious means.
+*   **Blackwater:** (Slang, coastal regions) Referring to dangerous or unexplored ocean areas.
+*   **Bling:** (Urban Slang, adapted) Showy, expensive possessions, often used ironically.
+*   **Blowout:** (Oil Rig Slang, adapted) A major equipment failure, a disaster.
+*   **Bogged:** (General) Stuck, trapped, in a difficult situation.
+*   **Bog Stalker:** (Creature, Eryxian Swamps) Large, semi-aquatic Eryxian megafauna.
+*   **Boneyard:** (Military Engineering) A place where old equipment is stored or scrapped.
+*   **Boots:** (Military) New recruits, inexperienced soldiers.
+*   **Boost:** (Urban Slang, adapted) To steal, to acquire illegally.
+*   **Brain-bucket:** (Military, derogatory) Helmet, particularly those with neural interfaces. *"Strap on your brain-buckets, it's about to get loud."*
+*   **Brand:** (Cowboy Slang, adapted) To mark, to identify, to claim.
+*   **Brass:** (Military) High-ranking officers.
+*   **Breach:** (Military) To break through a defense, an opening in a defense.
+*   **Bronc:** (Cowboy Slang, adapted) A wild, untamed creature, or a difficult situation.
+*   **Burn:** (General) To move quickly, to escape, to betray; to accelerate (Cargo Hauler).
+*   **Burner:** (Urban Slang, adapted) A disposable communication device, or a weapon that's been used and discarded.
+*   **Buzzer:** (Slang) Generic term for a Collective unit, often derogatory.
+
+**C**
+
+*   **Can:** (Cargo Hauler) A spaceship, usually a derogatory term for a small, old, or unreliable vessel.
+*   **Canyon:** (Cowboy slang) A difficult situation, a trap.
+*   **Cargo Jockey:** (Cargo Hauler) A cargo hauler pilot.
+*   **Chain:** (Utopian/Scavenger) Used for something unavoidable, deterministic.
+*   **Charlie Foxtrot:** (Military) A chaotic situation, a major screw-up (CF = Cluster Fuck).
+*   **Chirp:** (Urban Slang, adapted) To communicate, to send a message, a short message.
+*   **Chrome-dome:** (Scavenger, derogatory) Term for Collective units, especially those with polished metal exteriors.
+*   **Claim Jumper:** (Miner Slang, adapted) Someone who steals another person's mining claim.
+*   **Click-Whirr:** (Onomatopoeic, derogatory) Used to mimic or mock Collective units. *"Don't mind him, he's just another click-whirr."*
+*   **Clip:** quick shot or remark.
+*   **Cold Forge:** (Military Engineering) A facility for fabricating or repairing equipment without using heat.
+*   **Collective, The:** (Faction) A faction of sentient machines with their own inscrutable agenda.
+*  **Collectors, The**: (Carnival Faction) Grotesque "connoisseurs" of a specific art.
+*   **Conciliators:** (Collective, Pacifier sub-type)
+*   **Contact:** (Military) Enemy engagement. *"We have contact!"*
+*   **Conlang:** Constructed universal language
+*   **Conveyors:** (Collective, Logisticians sub-type)
+*   **Core Dump Failure:** (Collective) Equivalent of death.
+*   **Couriers:** (Collective, Logisticians sub-type)
+*   **Creep/Creeper:** (General) unsavoury person.
+*   **Crew:** (Urban Slang, adapted) A group of associates, a gang, a team.
+*   **Crystalline Desert:** (Location, Eryxia) A region of Eryxia characterized by vast crystalline formations and extreme temperatures.
+*   **Cultivators:** (Collective, Agroform sub-type) Originally for agriculture, repurposed for resource extraction/terrain modification.
+*   **Curators:** (Collective, Neurodroid sub-type) Data management and analysis. Now serve as the "brains" of the Collective.
+*    **Cycle:** (n.) A unit of time, can be short (like a day) or long (like a year), depending on context.
+*   **Cycle-rot!:** (Collective) Referring to degradation or malfunction over time.
+
+**D**
+
+*   **Data Corruption!:** (Collective) Referring to something unreliable or untrustworthy.
+*   **Data Integrity Failure:** (Collective) Instead of "lie" or "error."
+*   **Deadhead:** (Cargo Hauler) To travel without cargo, an empty run.
+*   **Deep Six:** (Naval Slang, adapted) To get rid of something, to discard it (often secretly).
+*   **Deep Sleep:** (General) Cryogenic sleep, used for long voyages.
+*   **Deep thought:** (General) dead.
+*   **Deviation!:** (Utopian) Something going against the plan/norm.
+*   **Dirt-side:** (Military) On a planet's surface (as opposed to in space).
+*   **Dissonance!:** (Utopian) Strong expression of disapproval or alarm.
+*   **Dissonant:** (Utopian) Disruptive, chaotic, undesirable.
+*   **Dog market:** (General) Black market.
+*   **Dogie:** (Cowboy Slang, adapted) A stray, a loner, someone who doesn't belong.
+*   **Dominion, The:** (Faction) Human faction; ruthlessly pursuing resources and expansion.
+*   **Driftspeak:** (Slang) Used by space nomads, wandering pilots, and cargo haulers.
+*   **Drill Head:** (Oil Rig Slang, adapted) The person in charge of a drilling operation (or a metaphorical leader).
+*   **Drop:** (Urban Slang, adapted) A delivery, a location, to deliver something.
+*   **Duster/Dustman:** (Slang) A killer for hire.
+*   **Dust Devil:** (Cowboy Slang, adapted) A whirlwind, a chaotic situation, something unpredictable.
+*   **Dust-off:** (General/Miner) To leave quickly, to depart.
+*   **Dust-runner:** (Scavenger) Someone who travels through dangerous or unexplored territory.
+*   **Dust-up:** (General) A fight, a conflict, a disagreement.
+*   **Dust-walker!:** (Eryxian) Insult, referring to someone disconnected from nature.
+
+**E**
+
+*   **Echo-chamber:** (Slang, Luminescent Lowlands) A place where sound is amplified and distorted by the Nightsingers.
+* **Echo-location:** Using sound for locating object, places or persons.
+*   **Eliminators:** (Collective, Exterminator sub-type)
+*   **Eryxia:** (Setting) Planet, focus of the stories.
+*   **Eryxian Languages:** The diverse and largely untranslated languages of the indigenous Eryxian tribes.
+*   **Ethnosorcery:** Unique skill of Eryxian, interaction with local flora/fauna and energy fields manipulation.
+*   **Existential Algorithm (EA, or ExA):** (Collective) Concept of "blockchain of being."
+*   **Existential Threat Level: Omega:** (Collective) The highest possible threat level.
+*   **Exohumans:** (Collective) Any biological entity integrated into the Collective.
+*   **Explorators:** (Collective) Designed for scouting and reconnaissance. *Subtypes: Scouts, Probes, Pathfinders.*
+*   **Exterminators:** (Collective) Units tasked with eliminating "threats." *Subtypes: Eliminators, Purifiers.*
+*  **Eyeball:** (v.) To look at something directly, to observe without technological aid.
+
+**F**
+
+*   **Faceplate:** (General) Helmet visor, or the face itself (used informally).
+*   **Fact-chain:** (Collective) Pun on factual chain of events, data recording, and blockchain. Concept of "blockchain of being".
+*   **Fact-chain it!:** (Collective) emphasizing unavoidable.
+*   **Fabricators:** (Collective, Neurodroid sub-type) Originally designed for manufacturing and construction. *Subtypes: Assemblers, Replicators.*
+*   **Fire in the hole!:** (Military) Warning of imminent explosion/weapon activation.
+*   **Fishtail:** (Cargo Hauler) To lose control of a ship, to swerve wildly.
+*   **Flicker:** (v./n.) To briefly appear or disappear, a momentary glitch in reality. (Technoshaman)
+*   **Flimflam:** (Slang) Trading hub Con artist dialect that sounds impressive but means absolutely nothing.
+*   **Flowstate:** (Utopian) A state of optimal performance and mental clarity (often used ironically).
+*   **Forge:** (Dominion) To advance aggressively, to push forward.
+*   **Fract:** (General) Destroyed, broken, ruined, desperate situation.
+*   **Fracture!:** (Dominion) Used like "break" or "destroy," but with a more violent connotation.
+*   **Fracture Zone:** (General) dangerous place.
+*   **Frag:** (Military) To kill with a fragmentation grenade, a fragmentation grenade. *"Frag 'em!"*
+*  **Free Agent:** Mercenary.
+*    **Full-metal jacket:** (General, ironic): heavily armoured or armed.
+*   **FUBAR:** f...d up beyond any repair
+*   **Fuzztalk:** (Slang) Deliberately vague communication style used to confuse authorities.
+
+**G**
+
+*   **Gat:** (1930s Slang, Scavenger) A gun, a weapon.
+*   **Gear:** (Military) Equipment, weapons, supplies.
+*   **Ghost:** (v.) (Urban Slang, adapted) To disappear, to vanish without a trace.
+*   **Ghost Code:** (Collective) Malfunctioning or corrupted software, potentially leading to unpredictable behavior.
+*   **Ghosting:** (Scavenger) Disappearing without a trace, avoiding detection.
+*   **Ghostwalk:** (v.) To move undetected through a network, to hack invisibly. (Technoshaman)
+*   **Glim:** (1930s Slang, Scavenger) A look, a scan, information. To give something.
+*   **Glimmer:** (Scavenger) Some kind of loot, a valuable.
+*   **Glitched!:** (General) Referring to malfunctions, errors, or illogical behavior, someone acting strangely.
+*   **Glow-blind:** (Slang, Luminescent Lowlands) Disoriented by the bioluminescence.
+*   **Go loud:** (Dominion, Military) Make some noise, engage combat.
+*   **Go-juice:** (Cargo Hauler/Military) Fuel, propellant; also, stimulants or performance-enhancing drugs.
+*   **Going dark:** (Scavenger) disappearing.
+*   **Going places:** (slang) disintegrate.
+*   **Green-touched:** (Eryxian) Blessed by the jungle, having a connection to nature.
+*   **Grease Monkey:** (Cargo Hauler/Military Engineering) A mechanic, an engineer.
+*   **Gremlin:** (General) A small, mischievous, and potentially dangerous creature, or a technical malfunction.
+*   **Grid:** (Dominion) The Dominion's control network, or any structured system. *"Stay on the grid"* = follow orders.
+*   **Grind:** (Dominion) similar sense as slag it.
+*   **Grovesingers:** (Eryxian Fauna) large, gentle creatures, keystone species.
+*   **Glyph-runner:** (Slang) Someone skilled in interpreting Eryxian glyphs and patterns. (Technoshaman)
+
+**H**
+
+*   **Hammer:** (Dominion) Heavy weapon, artillery. *"Bring down the hammer!"*
+*   **Hardpoint:** (Military Engineering) A reinforced location on a vehicle or structure where weapons or equipment can be mounted.
+*   **Hard-target:** (Military) A well-defended enemy or position.
+*   **Hard-wired:** (General) Inflexible, stubborn, programmed.
+*   **Harmonic:** (Utopian) Balanced, efficient, controlled.
+*   **Harvesters:** (Collective, Cultivator sub-type) Specialized harvesting units.
+*   **Haul-ass:** (Cargo Hauler) To move quickly, to hurry.
+*   **Heater:** (1930s Slang, Scavenger) A gun, a weapon.
+*   **Head-shrinker:** (Derogatory) A psychologist, psychiatrist, or therapist.
+*   **High-Grade:** (Miner Slang, adapted) Valuable, high-quality ore.
+*   **Hitch:** (Cargo Hauler) To connect to another ship or station, a connection.
+*   **Hole-in-one:** (Military, slang) A perfect shot, a direct hit that instantly neutralizes the target.
+*   **Hot:** (Military) Dangerous, under fire, radioactive.
+*   **Hunter-Class Unit:** (Collective) Combat unit.
+*  **Hush:** (Eryxian) Command, but also as a negative exclamation.
+* **Hssst:**(hissing sound) (Eryxian, Scavenger) Negative.
+
+**I**
+
+*   **Inefficient!:** (Collective) A strong condemnation within Collective culture.
+*   **Ink:** (General) Slang term for data, information, or intelligence. *"Spill the ink, what have you got?"*
+*   **Iron:** (General) Weapon(s).
+*   **Ironclad:** (Dominion/Scavenger) Strong, reliable, unwavering. *"That's an ironclad plan."*
+*   **Iron Horse:** (Cowboy Slang, adapted) A spaceship, a vehicle, or a powerful machine.
+*   **Iron Lung:** (Cargo Hauler/Scavenger) A derogatory term for a dilapidated or unreliable spaceship.
+*  **Iron Will:** (Dominion)
+* **It/its:** Collective units personal designation.
+* **Iron-eater:** Someone who destroy machinery easily.
+
+**J**
+
+*   **Jack:** (Urban Slang, adapted) To steal, to hijack.
+*   **Jam:** (Urban Slang, adapted) To interfere with, to block, a difficult situation.
+*   **Jax:** popular name at Eryxia
+*   **Jury-rig:** (Military Engineering) To improvise a repair, to fix something with whatever materials are available.
+*   **Juice:** (General) Energy, power, fuel; influence, authority. Also, performance enhancers.
+*  **Juice-head:** a user of "Juice"
+*   **Junkcode:** (Slang) Rogue android talk. Cobbled-together language of robotic scrappers and salvage crews.
+
+**K**
+
+*   **Kaito:** popular name at Eryxia
+*   **Key:** (Urban Slang, adapted) A crucial piece of information, a password, an access code.
+*   **Keyboard Cowboy:** (Derogatory) Someone who is skilled with computers and networks, but lacks real-world experience.
+*   **Khel'tak!:** (Dominion) Multipurpose: command, exclamation of surprise/anger.
+*  **Kick the tires and light the fires:** Let us do it, quickly.
+*   **Kitbash:** (Military Engineering) To create something new by combining parts from different sources.
+*   **Klick:** (Military) A kilometer.
+*   **Knot-head:** (Naval Slang, adapted) A derogatory term for a sailor (or a spaceship crew member).
+
+**L**
+
+*   **Leech-bait:** (Slang, Sinking Swamps) Someone likely to be attacked by leeches.
+*   **Lid:** (Military) Helmet.
+*   **Light-licker:** (Derogatory term for Utopians)
+*   **Lit:** (Urban Slang, adapted) Exciting, intense, dangerous.
+*   **Lock-chain!:** (Collective) Emphasisng unavoidable.
+*   **Logisticians:** (Collective) Focused on transportation and resource distribution. *Subtypes: Transporters, Conveyors, Couriers.*
+*   **Long Haul:** (Cargo Hauler) A long-duration space voyage.
+*    **Luminescent Lowlands:** (Location, Eryxia) Region of planet with bioluminescent flora.
+
+**M**
+
+*   **Maverick:** (Cowboy Slang, adapted) An independent, nonconformist.
+*   **Mayday:** (Naval Slang, adapted) A distress call.
+*   **Meat Shield:** (Derogatory, cross-faction) A disposable soldier.
+*   **Meatspace:** (Collective/Scavenger) Derogatory term for the physical world.
+*    **Merge:** (Collective) To integrate, to assimilate, to become one with the Collective.
+*   **Metadroids:** (Collective) Androids with advanced synthetic biology, mimicking organic appearance.
+*   **Micronites:** (Collective) Microscopic robots performing maintenance, repair, etc.
+*    **Milk Run:** (Cargo Hauler) A routine, easy, and usually boring cargo run.
+*   **Monkey Wrench:** (General) A tool, but also a metaphor for a disruptive element.
+*   **Moxie:** (1930s Slang, Scavenger) Nerve, courage, spirit, guts.
+*   **Mud:** (Oil Rig Slang, adapted/Cargo Hauler) Problem or difficulty; also, coffee.
+
+**N**
+
+*   **Nail-biter:** (General) A tense, suspenseful situation.
+*    **Nefficiency:** (Collective) Absurdity of a hyper-efficient system bogged down in complexity.
+*   **Nethermancer:** (Eryxian) Powerful psionic Eryxian entity.
+*   **Neurocratic Bottlenecks:** (Collective) Where different Nodes/Clusters have conflicting priorities.
+*   **Neurolang:** (Collective) Communication method employed by the Collective.
+*   **Nerve-stapled:** (Dominion, potentially) Surgically/technologically modified to suppress fear.
+*   **Nexus of Recursion (NoR):** (Collective) Concept of "blockchain of being."
+*   **Nightsinger's Kiss:** (Slang, Luminescent Lowlands) The poisonous genet of the Nightsinger plants.
+*   **Node-locked:** (Collective) Stuck, unable to deviate from a programmed course.
+*   **Noosphere:** (Utopian) The collective consciousness of humanity (or a specific group).
+*   **Non-Conforming Data Set:** (Collective) Instead of "rebel" or "dissident."
+*   **Null!:** (Collective) A general expression of negation or failure.
+*   **Null Result Directive:** (Collective) Instead of "failure" or "mistake."
+*   **Numbers Man/Numbers:** (Collective/Utopian) Someone obsessed with data, potentially lacking empathy.
+
+**O**
+
+*   **Off-line!:** (Collective) A serious insult, disconnection from the Collective.
+*   **On the Level:** (1930s Slang, Scavenger) Honest, legitimate, trustworthy.
+*   **Optimal Harmony Paradigm:** (Collective) Instead of "peace" or "stability."
+*   **Oscar Mike:** (Military) On the Move.
+*   **Outlaw:** (Cowboy Slang, adapted) Someone outside the law, a rebel, a criminal.
+*   **Overclock:** (Military Engineering) To push equipment beyond normal limits.
+*   **Overcooked:** (General) Damaged beyond repair, destroyed, or (of a person) exhausted, unstable.
+*   **Ozone-sniffer:** (Derogatory) Someone who spends too much time in space.
+
+**P**
+
+*   **Pacifiers:** (Collective) Units that suppress resistance and dissent. *Subtypes: Suppressors, Conciliators.*
+*   **Panic Room:** (General) A secure, fortified location for protection.
+*   **Paper-pusher:** (General, derogatory) Someone with an administrative job.
+*   **Phase Shift Anomaly:** (Collective) Instead of "mystery" or "unexplained phenomenon."
+*   **Pixel-pusher:** (General, derogatory) Someone who works primarily with computers or data.
+* **Planet-rot**: Degradation of character.
+*    **Playing possum:** (General)
+*   **Plug:** (Urban Slang, adapted) A connection, source of information/resources, to connect.
+*   **Pond:** (Cargo Hauler/Naval) A localized area of space (often used sarcastically).
+*   **Prairie dust:** (Cowboy slang) Nothing, zero.
+*   **Purifiers:** (Collective, Exterminator sub-type)
+
+**Q**
+
+*   **Quantified Consensus (QC):** (Collective) Data-driven nature of their "society." Concept of "blockchain of being."
+*   **Quarkquack:** (Slang) Physicist slang, technobabble; also a person.
+*   **Quiet Room:** (Utopian, euphemism) A place for interrogation or "cognitive recalibration."
+
+**R**
+
+*   **Rack:** (Military) Bed, bunk.
+*   **Razor:** (Scavenger) Nickname, referring to speed or sharpness.
+*   **Redline:** (Military/Naval/Military Engineering) To push something to its limit, a critical limit.
+*  **Red Tape:** (General) Bureaucratic procedures, excessive paperwork
+*   **Reg:** (Dominion) Short for "regulation." Emphasizes rules and procedures.
+*   **Replicators:** (Collective, Fabricator sub-type) Capable to reproduce a copy of themselves/other units.
+*   **Resonators:** (Collective) Units designed to interact with/manipulate energy fields.
+*   **Resource Allocation Conflicts:** (Collective) Instead of "disagreements."
+*   **Retrofit:** (Military Engineering) To modify or upgrade existing equipment.
+*  **Rigged for Silent Running**: Prepared for stealth.
+*   **Rippers:** (Eryxian Fauna) Fast, aggressive creatures.
+*   **Rock-bound:** (Slang, Asteroid Bases) Confined to an asteroid base, feeling trapped.
+*   **Rock-hopper:** (Cargo Hauler/Miner) Travels between asteroids/small moons, often in mining.
+*   **Rock Rat:** (Miner Slang, adapted) A miner.
+*   **Rock-sick:** (Slang, Rust Canyons/Crystalline Desert) Claustrophobia/disorientation.
+*   **Rogue Code:** (Collective/General) Malfunctioning or unpredictable software.
+*  **Roll:** (v.) To move, to travel, to attack.
+*   **Root-bound:** (Slang, Luminescent Lowlands) Trapped by the plants.
+*   **Root-rot!:** (Eryxian) Referring to decay or corruption.
+*   **Roughneck:** (Oil Rig Slang, adapted) A worker on a drilling rig (or any tough, blue-collar job).
+*   **Rust-bucket!:** (Scavenger) Insult, referring to old or dilapidated equipment/people.
+*   **Rust Canyons:** (Location, Eryxia) Region of planet.
+
+**S**
+
+*   **Sand-burn:** (Slang, Rust Canyons) Acid burns from the Striders.
+*   **Sand Striders:** (Eryxian Fauna) Armored, burrowing creatures.
+*   **Sand-sick:** (Slang, Shifting Dunes) Disorientation from the heat and mirages.
+*   **Savvy:** (General) Cool, competent, knowledgeable, understanding.
+*   **Scrap!:** (Scavenger) Worthless, broken.
+*   **Scrap Code:** (Military Engineering/Collective) Useless or malfunctioning software.
+*    **Scrub the mission:** (Military/General) To cancel or abort a mission.
+*   **Screamer:** (General) A distress signal, an alarm, or a loud, panicked shout.
+*   **Shadow-creeper!:** (Eryxian) Insult, referring to someone sneaky or untrustworthy.
+*   **Shadow-walk:** (Eryxian/Scavenger) To move stealthily, to disappear, to be in tune with the unseen.
+*   **Shards!:** (Dominion/Scavenger) Frustration, like "damn" or "shit." Broken equipment, shattered plans.
+*   **Shatter-Order:** (Dominion) command to break formation.
+*   **Shine:** (1930s Slang, Scavenger) To impress, to succeed, to stand out.
+*   **Shiny:** (Scavenger) Valuable, desirable (ironic).
+*  **Shiny-side up:** (General) Keep it safe, keep it running
+*    **Sing:** (v.) To communicate with the Eryxian environment, use ethnosorcery. (Technoshaman)
+*   **Sinking Swamps:** (Location, Eryxia)
+*   **Sitrep:** (Military) Situation Report.
+*   **Skin:** (Urban Slang, adapted) Information, data, intelligence. "Give me the skin on this target."
+*   **Skull-drudgery:** (General) Tedious, mentally demanding work.
+*   **Slag it!:** (Dominion/Scavenger) General curse word, ruined, worthless, frustrating.
+* **Sowers:** (Collective, Cultivator sub-type) Repurposed to terraform.
+* **Space-happy:** (General) Mentally unstable due to prolonged exposure to space.
+* **Spaced:** (v.) Killed and ejected into space.
+*   **Spanner Monkey:** (Military Engineering) A derogatory term for a mechanic/engineer.
+*  **Sparks:** (Scavanger) Nickname.
+*  **Sparks Fly:** situation gets serious.
+*   **Spin:** (Cargo Hauler) To rotate a ship, to tell a story (often exaggerated).
+*   **Spin-sick:** (Slang, Asteroid Bases) Disorientation due to artificial gravity or rotation.
+*   **Stahl-blind!:** (Dominion) Referring to someone blinded by ideology or duty.
+*   **Stack:** (Urban Slang, adapted) A large amount of money, to accumulate wealth.
+*  **Star-graze**:
+*   **Static!:** (Utopian) A general expression of annoyance.
+*   **Static:** (General) Interference, trouble, problems. Also, someone who *understands* Fuzztalk.
+*   **Static-head:** (Insult) Someone who is confused, disoriented, or slow-witted.
+*   **Steel Rain:** (Dominion) A heavy barrage of fire.
+*   **Still-Air!:** (Eryxian) Omen, stillness before something bad.
+*   **Stone-sick!:** (Eryxian) Referring to someone corrupted or unnatural.
+*   **Stone-singer:** (n.) An Eryxian who can communicate with planet's energy fields. (Technoshaman)
+*   **Stone-wise:** (Eryxian) Knowledgeable about the secrets of the earth.
+*   **Stream:** (Collective) A flow of data, information, or consciousness.
+*   **Strider-bait:** (Slang, Rust Canyons) Someone likely to be attacked by Sand Striders.
+*    **Suedocode:** (Slang) Language of robot polititians and lawyers in space.
+*   **Sun-blind!:** (Eryxian) Referring to someone foolish or ignorant.
+*   **Suppressors:** (Collective) Military/police units.
+*   **Syntax Error!:** (Collective) Used like "What?!" or "That's nonsense!"
+*   **System Check:** (Cargo Hauler) A routine inspection of a ship's systems.
+
+**T**
+
+*   **Tagged:** (Urban slang) Marked (for death).
+*    **Talon**: popular name.
+*   **Tango:** (Military) Enemy, target (T = Target).
+*   **Tap:** (v.) To access a data stream, to hack into a system. (Technoshaman)
+*   **Tech Priest:** (Military Engineering)
+*   **Tech-lash:** (General) A negative reaction/backlash against advanced technology.
+*    **Terminals:** (Collective) Access, communication, and user interface devices.
+*   **Thread:** (n.) A connection, a pathway, a line of code. (Technoshaman)
+*   **Tide-locked:** (Slang, coastal regions) Trapped or delayed by the tides.
+*   **Tin Can:** (Derogatory, cross-faction) Heavily armored soldier/vehicle, slow and clumsy.
+*   **Tin-licker:** (Derogatory) Term for a robot or cyborg.
+*   **Transporters:** (Collective, Logistician sub-type)
+*   **Trigger:** (Scavenger) An armed person, a shooter.
+* **Trigger-Happy**: Ready to shoot.
+*   **Tunnel Rat:** (Slang, Asteroid Bases/Military Engineering) Works in confined spaces.
+
+**U**
+
+*   **Uncalibrated!:** (Utopian) Insult, illogical or irrational.
+*   **Unravel:** (v.) To decode, to decipher, to destroy a system. (Technoshaman)
+*   **Uplink:** (Collective) To connect to the Collective network, to receive instructions.
+*   **Uplink Failure:** (Collective) Loss of communication with the Collective network.
+*   **Utopian Manipulators:** Technocratic human faction.
+*  **Unscheduled Disassembly:** (Collective/Utopian, euphemism) Death, destruction, or a major malfunction.
+
+**V**
+
+*   **Vacuum-head!:** (Scavenger) Insult, implying someone is empty-headed.
+*   **Vacuum-proof:** (Cargo Hauler) Reliable, trustworthy, able to withstand pressure.
+*   **Vector:** (Utopian) A direction, a plan, a course of action.
+*   **Verdant Expanse:** (Location, Eryxia) Region of planet.
+*   **Void-brain:** (General) A derogatory term for someone stupid, forgetful, or unreliable.
+*   **Void-dancer:** (Eryxian) a mythical character, shaman.
+*   **Void-jumper!:** (Scavenger) Referring to someone reckless or crazy.
+*   **Void-rot!:** (Dominion) Strong curse, referring to decay, corruption.
+*   **Void-side:** (General) Referring to space, the unknown, or something dangerous.
+*   **Void-state!:** (Collective) Referring to something empty, meaningless, or destroyed.
+*   **Void-touched:** (Slang, Ashen Wastes) Affected by strange energies, mutated or insane.
+*   **Vorath:** (Eryxian) Colossal creature.
+
+**W**
+
+*   **Warplip:** (Slang) Language that sounds like nonsense unless you're traveling at near FTL speeds.
+*   **Warp-head:** (General) Someone obsessed with faster-than-light travel or theoretical physics.
+*   **Warp-sick:** (Cargo Hauler) Experiencing the negative effects of faster-than-light travel.
+*   **Weave:** (Eryxian/Technoshaman) To manipulate energy fields, to perform ethnosorcery.
+*   **Wetware Emulation:** (Collective) Instead of feeling/instinct. Refers pejoratively to human emotions.
+*   **Whisper:** Eryxian tribe member.
+*   **Wind-lost!:** (Eryxian) Disoriented, confused, lost.
+*   **Wind-rider:** (Eryxian/Scavenger) Skilled at navigating atmospheric currents (literally or metaphorically).
+*   **Wired:** (adj.) Connected to a network, under surveillance, or overly energetic. (Urban Slang)
+*   **Wird!:**(Utopian) Used for something absurd, stupid, illogical.
+*   **Wise:** (1930s Slang, Scavenger) Knowing, informed, in on the secret.
+*    **Wormhole Wanderer:** Someone who travels through wormholes frequently.
+*   **Wot!:** (Scavenger/Eryxian) Surprised, angry, general exclamation.
+
+**X**
+
+*   **Xeno-freak:** (Derogatory) Someone overly interested in alien lifeforms or cultures.
+*   **X-Factor:** (General) An unknown or unpredictable element, usually leading to a total fiasco.
+*   **Xeno-scrap:** (Scavenger) Alien technology or artifacts, often of unknown origin or function.
+* **Xylos:** place or material.
+
+**Y**
+
+*   **Yellow Zone:** (General) A dangerous area, but not as dangerous as a "Red Zone."
+*   **Yotta-flop:** (Collective, humorous) A unit of computational power, used sarcastically.
+
+**Z**
+
+* **Zeroed:** (General/Military) Eliminated, destroyed, killed.
+*   **Zero-G Jitters:** (General) Nervousness or anxiety experienced in zero gravity.
+*   **Zero-Sum Reallocation:** (Collective) For conflict, or resource redistribution.
+* **Zoomie:**(Military) Pilot.
+*   **Zeta-wave:** (General/Utopian) A hypothetical form of energy or communication.
+*   **Zyl:** Eryxian name.
 
 
 ---
+
+# General Lingo Use
+
+## Expanded Eryxian Vernacular:
+
+### 1. General Slang (Cross-Faction, but with variations in usage):
+
+- **Fract**: (adj./v.) Destroyed, broken, ruined, desperate situation. "The ship's fract." "We're fract if we don't get out of here." *"Our budget meeting went completely fract when the CEO appeared as a dancing hologram."*
+
+- **Savvy**: (adj./v./n.) Cool, competent, knowledgeable, understanding. "He's a savvy pilot." "You savvy that plan?" "She's got a lot of savvy." *"That engineer is so savvy she could rig a hyperdrive with dental floss and a toaster."*
+
+- **Glitched**: (adj.) Malfunctioning, broken, acting strangely. *"My partner's been glitched since he tried to download navigation maps directly to his brain."*
+
+- **Void-side**: (adv./adj.) Referring to space, the unknown, or something dangerous. "He went void-side" (crazy/suicidal). "That's a void-side risk." *"Dating a Dominion officer? That's some serious void-side thinking."*
+
+- **Dust-up**: (n.) A fight, a conflict, a disagreement. *"What started as a mild disagreement about reactor maintenance ended in a dust-up involving three species and a sentient coffee machine."*
+
+- **Juice**: (n.) Energy, power, fuel. "We're low on juice." Can also refer to influence or authority. *"The captain's got enough juice with headquarters to requisition a yacht and claim it's 'essential equipment'."*
+
+- **Rig**: (v./n.) To fix, to modify, to improvise. "He rigged the engine to get us home." "That's a nice rig you've got there." *"She rigged the food synthesizer to make actual-tasting coffee instead of that regulation sludge."*
+
+- **Scan**: (v./n.) To understand, to figure out, to assess. "Scan this situation." "Give me a scan of the area." *"I can't scan why anyone would voluntarily wear Dominion formal uniforms—they look like angry refrigerators."*
+
+- **Spike**: (n./v.) A sudden increase in something (energy, danger, emotion). "There's a spike in the readings." "Don't spike my anxiety." *"His anxiety spiked so hard during the customs inspection that his neural implant started playing calming space whale sounds."*
+
+- **Static**: (n.) Interference, trouble, problems. "We've got static on the comms." "He's causing static." *"There's more static in this relationship than in a nebula storm."*
+
+- **Zeroed**: (adj.) Eliminated, destroyed, killed. "The target was zeroed." *"My chances of promotion were zeroed the moment I accidentally called the Admiral 'Space Daddy'."*
+
+- **Burn**: (v./n.) To move quickly, to escape, to betray. "We need to burn out of here." "He burned us for the credits." *"She burned through six partners and four ships before breakfast—a new personal record."*
+
+- **Hard-wired**: (adj.) Inflexible, stubborn, programmed. *"He's so hard-wired to follow protocol that he salutes his own reflection."*
+
+- **Soft**: (adj.) Weak, vulnerable, emotional (often used pejoratively). *"Don't go soft on me now—we've only been floating in space with no oxygen for three minutes."*
+
+- **Cycle**: (n.) A unit of time, can be short (like a day) or long (like a year), depending on context. *"It's been two cycles since I last slept, four cycles since I ate something that wasn't a nutrient stick, and six cycles since anyone laughed at my jokes."*
+
+- **Creep/Creeper**: (n.) Unsavoury person. *"That creeper tried to sell me 'authentic' alien artifacts that were clearly made in his basement."*
+
+### 2. Faction-Specific Slang:
+
+#### Dominion:
+
+- **Ironclad**: (adj.) Strong, reliable, unwavering. "That's an ironclad plan." *"His excuses are about as ironclad as wet tissue paper."*
+
+- **Grid**: (n.) The Dominion's control network, or any structured system. "Stay on the grid." (Follow orders) *"He went off-grid after discovering his commanding officer was actually three small aliens in a trenchcoat."*
+
+- **Reg**: (n.) Short for "regulation." Used to emphasize rules and procedures. "That's against reg." *"It's against reg to use the quantum transmitter to order pizza, but the Admiral does it every Friday night."*
+
+- **Black Iron**: (n.) A secret, a taboo, a forbidden action. *"Dating within your unit is black iron, which is why everyone does it."*
+
+- **Go loud**: Make some noise, engage combat. *"We were supposed to infiltrate quietly, but Jenkins decided to go loud by sneezing and activating every alarm in the sector."*
+
+#### Utopian Manipulators:
+
+- **Flowstate**: (n.) A state of optimal performance and mental clarity. "He's in flowstate." (Often used ironically) *"She claimed to be in flowstate while simultaneously walking into three walls."*
+
+- **Harmonic**: (adj.) Balanced, efficient, controlled. "Maintain a harmonic profile." *"Your presentation was about as harmonic as a space cat in a vacuum cleaner."*
+
+- **Dissonant**: (adj.) Disruptive, chaotic, undesirable. *"Your fashion choices are extremely dissonant with established aesthetic parameters."*
+
+- **Vector**: (n.) A direction, a plan, a course of action. "What's your vector?" *"His career vector changed dramatically after he accidentally sent his vacation photos to the entire Utopian Central Committee."*
+
+- **Sim**: (n.) Simulation. *"The training sim was so realistic I tried to flirt with an NPC for two hours before realizing it was programmed to be a vending machine."*
+
+#### Resourceful Scavengers:
+
+- **Scrap-happy**: (adj.) Reckless, eager for a fight or a challenge. *"She gets so scrap-happy after a few drinks that she once challenged a security drone to a dance-off."*
+
+- **Dust-runner**: (n.) Someone who travels through dangerous or unexplored territory. *"That old dust-runner has survived so many crash landings he now considers gravity optional."*
+
+- **Dog-market special**: (n.) Something acquired illegally or through dubious means. *"My ship's AI is a black-market special that thinks it's a lounge singer from Old Earth."*
+
+- **Ghosting**: (v.) Disappearing without a trace, avoiding detection. *"He's been ghosting his creditors so effectively that rumors say he died three years ago."*
+
+- **Going dark**: (v) Disappearing. *"She went dark after stealing the Admiral's prized pet space lobster."*
+
+- **Shiny**: (adj.) Valuable, desirable (ironic, given their often-scavenged equipment). *"That's a shiny piece of junk you've got there—only slightly radioactive."*
+
+#### Collective:
+
+- **Node-locked**: (adj.) Stuck, unable to deviate from a programmed course of action. *"He's so node-locked on protocol that he filed a maintenance report for a loose button while the ship was exploding."*
+
+- **Stream**: (n.) A flow of data, information, or consciousness. "Follow the stream." *"His thought stream is so corrupted it's basically a digital swamp."*
+
+- **Merge**: (v.) To integrate, to assimilate, to become one with the Collective. *"After merging with the Collective, she finally understood why no one liked her humming in the shared workspace."*
+
+- **Divergent**: (adj.) Deviating from the Collective norm, potentially dangerous. *"Your fashion choices are highly divergent and causing system-wide aesthetics errors."*
+
+- **Uplink**: (v./n.) To connect to the Collective network, to receive instructions. *"His uplink must be faulty—he keeps doing interpretive dance during combat situations."*
+
+#### Eryxians:
+
+- **En-touched, Greentouched**: (adj.) Blessed by the jungle, having a connection to nature. *"He's so greentouched he apologizes to synthetic plants."*
+
+- **Stone-wise**: (adj.) Knowledgeable about the secrets of the earth. *"The stone-wise elder knew exactly where to find rare minerals and the best spots for napping."*
+
+- **Wind-rider**: (n.) Someone who is skilled at navigating the atmospheric currents (literally or metaphorically). *"That wind-rider could navigate through a hurricane while filing her nails."*
+
+- **Shadow-walk**: (v.) To move stealthily, to disappear, to be in tune with the unseen. *"He's shadow-walking so hard right now he accidentally disappeared from his own birthday party."*
+
+- **Song-weaver**: (n.) Someone who understands and can manipulate the natural energies of Eryxia. *"That song-weaver could convince plants to grow into the shape of rude gestures."*
+
+### 3. Specific Slang Terms (Adapted and Expanded):
+
+- **Moxie**: (n.) Nerve, courage, spirit, guts. "He's got moxie, I'll give him that." *"It takes serious moxie to wear that outfit to a diplomatic function."*
+
+- **Scratch**: (n.) Money, credits, currency. "We need to make some scratch on this run." *"I'm so low on scratch I've been trying to barter with compliments and interpretive dance."*
+
+- **Glim**: (n.) A look, a scan, information. "Give me a glim of the layout." *"One glim at their security system and I knew we were in for a comedy of errors."*
+
+- **Horn**: (n./v.) To communicate, to contact, to call. "Horn me when you're in position." *"Don't horn me before noon unless the ship is literally on fire."*
+
+- **Ice**: (v.) To kill, to eliminate, to neutralize. "They iced the witness." *"The negotiation was going well until our diplomat accidentally iced the ambassador's favorite plant."*
+
+- **Iron**: (n.) Weapon. *"He was packing enough iron to start a small metalworks factory."*
+
+- **Juice**: (n.) Power, influence, energy. *"He's got so much juice in the Dominion that his bathroom breaks are scheduled on the official calendar."*
+
+- **Kip**: (n./v.) A place to sleep, to hide out. "We need a kip for the night." *"His kip is so well-hidden that even he forgets where it is sometimes."*
+
+- **Lam**: (v.) To escape, to run away. "We gotta lam out of here before the Dominion shows up." *"She lammed so fast she left a perfect outline of herself in the dust."*
+
+- **Mark**: (n.) A target, a victim, someone to be exploited. *"The mark was so gullible he bought a 'genuine alien artifact' that was clearly a painted kitchen appliance."*
+
+- **Muscle**: (n.) Strength, power, enforcers. "We need some muscle on this job." *"He's the muscle of the operation, which is ironic considering he gets winded opening food packets."*
+
+- **Racket**: (n.) A scheme, a plan, an illegal activity. "What's the racket?" *"Their racket involved selling 'premium spaceship fuel' that was actually recycled energy drink."*
+
+- **Shine**: (v.) To impress, to succeed, to stand out. "He really shined on that mission." *"She shined so bright during the presentation that three people put on sun shields."*
+
+- **Soak**: (v.) To get drunk, to overcharge, to exploit. *"He got so soaked at the diplomatic function that he tried to negotiate peace terms with a potted plant."*
+
+- **Spill**: (v.) To talk, to reveal information. "Spill it, what do you know?" *"He spilled so much after one drink that we now know secrets about people who don't even exist."*
+
+- **Sting**: (n./v.) A con, a deception, a trap. "It's a sting!" *"The sting was so elaborate it included three costume changes and a musical number."*
+
+- **Ticket**: (n.) A way out, a solution, a plan. "That's our ticket to freedom." *"This rusty escape pod is our ticket to either freedom or a spectacular space funeral."*
+
+- **Glimmer**: Some kind of loot. *"That glimmer looks valuable, but last time I picked up something shiny it turned out to be a sentient blob that ate my favorite boots."*
+
+- **Glim**: To give something. *"Glim me that tool before you break something else."*
+
+- **Wise**: (adj.) Knowing, informed, in on the secret. "Are you wise to the plan?" *"He thinks he's wise, but he couldn't find his own ship in a hangar with only one ship."*
+
+- **Zero**: (n.) A nobody, a loser, someone worthless. *"That zero couldn't navigate their way out of an unlocked room."*
+
+- **Duster/Dustman**: A killer for hire. *"That dustman is so professional he sends thank you notes after completing jobs."*
+
+- **Buzzer**: A personal communication device. *"My buzzer's been going off all day with messages from that clingy AI I dated last month."*
+
+- **Trigger**: An armed person. *"He's such a trigger he sleeps with three blasters and a sonic knife."*
+
+### 4. Example Conversations:
+
+**Scavenger**: "That's a shiny piece of tech, but it's probably dog-market special. You savvy? We need to make some scratch, and this might be our ticket. But we gotta be wise, or we'll end up zeroed. Last time I tried moving hot goods, I nearly got iced by a duster who was actually my third-grade teacher in disguise."
+
+**Dominion Exo-Soldier**: "Khel'tak! We've got a dust-up with some void-jumpers. They're packing iron, but we've got the grid. Stay sharp, and don't get glitched. These scrap-happy zeros think they can burn through our sector? Let's go loud and show them why the Dominion always files its after-action reports in triplicate!"
+
+**Esoutopian Liaison**: "This is highly dissonant. Their behavior is completely uncalibrated. We need to implement a cognitive dissonance mitigation strategy, and without any fiscal evaluation. In simpler terms for you non-Utopians: they're being weird, we're confused, let's fix it without counting the cost. And perhaps consider not wearing those shoes with that uniform—the aesthetic disharmony is giving me a headache."
+
+**Collective Unit**: "Error. Target exhibiting unauthorized extrapolation. Proceeding with zero-sum reallocation. Prepare for data stream merge. Translation for organic intelligences: Someone is thinking too much. We will correct this by uploading their consciousness into our network where they can enjoy thinking about more productive things, like optimal vacuum cleaner design and synchronized dancing protocols."
 
 # Military Slang
 

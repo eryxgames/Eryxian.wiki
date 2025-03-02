@@ -1,6 +1,6 @@
 # Scorched Cycles of Eryxia
 
-The **Scorched Cycles** are a defining characteristic of Eryxia's climate and ecology, particularly in specific regions of the planet. These cycles are characterized by dramatic, periodic shifts between periods of **lush growth and extreme aridity**, driven by the complex gravitational and radiative interactions of the GW Orionis trinary star system. They are *not* planet-wide; they affect specific regions based on latitude, topography, and local magnetic field variations.
+The **Scorched Cycles** are a defining characteristic of Eryxia's climate and ecology, particularly in specific regions of the planet. These cycles are characterized by dramatic, periodic shifts between seasons of **lush growth and extreme aridity**, driven by the complex gravitational and radiative interactions of the GW Orionis trinary star system. They are *not* planet-wide; they affect specific regions based on latitude, topography, and local magnetic field variations.
 
 ## **Effects on Eryxia:**
 

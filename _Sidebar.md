@@ -4,6 +4,7 @@
     * [Astronomy](Eryxian-World#astronomy)
     * [Geology](Eryxian-World#geology)
     * [Atmosphere](Eryxian-World#atmosphere)
+    * [Scorched Cycles](Scorched-Cycles)
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
     * [Lifeforms](Eryxian-World#lifeforms)
     * [Labyrinths](Eryxian-Labyrinths)

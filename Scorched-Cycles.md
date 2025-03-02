@@ -1,5 +1,3 @@
-**(Wiki Entry: Scorched Cycles of Eryxia)**
-
 # Scorched Cycles of Eryxia
 
 The **Scorched Cycles** are a defining characteristic of Eryxia's climate and ecology, particularly in specific regions of the planet. These cycles are characterized by dramatic, periodic shifts between periods of lush growth and extreme aridity, driven by the complex gravitational and radiative interactions of the GW Orionis trinary star system. They are *not* planet-wide; they affect specific regions based on latitude, topography, and local magnetic field variations.
@@ -60,29 +58,16 @@ The specific duration and sequence of these periods vary depending on the time o
 
 The constant changes in the landscape, particularly in the jungle and coastal regions, make accurate mapping of Eryxia a significant challenge. Even seemingly permanent landmarks can be altered or obscured by rapid vegetation growth, shifting sand dunes, or receding coastlines. This contributes to the sense of Eryxia as a dynamic, unpredictable, and largely untamed world.
 
-## Refining the Equation:**
+## Refining the Equation:
 
-Instead of a single, monolithic equation (which would be incredibly complex), we can present a *system* of equations, each representing a different contributing factor. This is more realistic and allows for a modular approach – we can "zoom in" on specific aspects as needed in different stories.
+Instead of a single, monolithic equation (which would be incredibly complex), we can present a *system* of equations, each representing a different contributing factor. This is more realistic and allows for a modular approach – we can "zoom in" on specific aspects as needed in different locations.
 
 
 **(a) Combined Gravitational Force:**
 
-This equation would represent the *net* gravitational force acting on a specific point on Eryxia's surface.
+Gravitational equations would represent the *net* gravitational force acting on a specific point on Eryxia's surface.
 
 > "The exact dynamics of the Scorched Cycles are incredibly complex, involving chaotic orbital mechanics, stellar astrophysics, and planetary science. The following equations provide a *conceptual framework* for understanding the contributing factors, but they are not intended for precise prediction. The actual calculations would require computational power far exceeding that available to most factions within the Eryxian universe (with the possible exception of the Collective)."
-
-
-$$\vec{F}_{net} = G \left( \frac{M_A m_E}{r_{AE}^2}\hat{r}_{AE} + \frac{M_B m_E}{r_{BE}^2}\hat{r}_{BE} + \frac{M_C m_E}{r_{CE}^2}\hat{r}_{CE} \right)$$
-
-
-Where:
-
-*   `$\vec{F}_{net}$` is the net gravitational force vector.
-*   `$G$` is the gravitational constant.
-*   `$M_A$`, `$M_B$`, `$M_C$` are the masses of the three stars.
-*   `$m_E$` is the mass of a test particle on Eryxia's surface.
-*   `$r_{AE}$`, `$r_{BE}$`, `$r_{CE}$` are the distances between the test particle and each star.
-*   $`\hat{r}_{AE}$`, `$\hat{r}_{BE}$`, `$\hat{r}_{CE}$` are unit vectors pointing from the test particle towards each star.
 
 **(b) Atmospheric Tides (Simplified):**
 
@@ -92,10 +77,10 @@ $$\Delta P = k \cdot |\vec{F}_{net}| \cdot \cos(\theta)$$
 
 Where:
 
-*   `$\Delta P$` is the change in atmospheric pressure at a given point.
-*   `$k$` is a proportionality constant that depends on Eryxia's atmospheric properties.
-*   `$|\vec{F}_{net}|$` is the magnitude of the net gravitational force.
-*   `$\theta$` is the angle between the net gravitational force vector and the local vertical.
+*   $\Delta P$ is the change in atmospheric pressure at a given point.
+*   $k$ is a proportionality constant that depends on Eryxia's atmospheric properties.
+*   $|\vec{F}_{net}|$ is the magnitude of the net gravitational force.
+*   $\theta$ is the angle between the net gravitational force vector and the local vertical.
 
 **(c) Radiative Flux (Simplified):**
 
@@ -105,41 +90,31 @@ $$I_{total} = I_A + I_B + I_C + I_{lens}$$
 
 Where:
 
-*   `$I_{total}$` is the total radiative flux.
-*   `$I_A$`, `$I_B$`, `$I_C$` are the radiative fluxes from each star, which would depend on their luminosity and distance (we can simplify this to just be "high," "medium," or "low" in the lore).
-*   `$I_{lens}$` is the additional flux due to gravitational lensing (this would be a complex term to calculate realistically, but we can treat it as a variable that spikes during certain alignments). We can say `I_{lens} = 0` for most of time, but rarely (during Scorched Cycles) it spikes to high values.
+*   $I_{total}$ is the total radiative flux.
+*   $I_A$, $I_B$, $I_C$ are the radiative fluxes from each star, which would depend on their luminosity and distance (we can simplify this to just be "high," "medium," or "low" in the lore).
+*   $I_{lens}$ is the additional flux due to gravitational lensing (this would be a complex term to calculate realistically, but we can treat it as a variable that spikes during certain alignments). We can say $I_{lens} = 0$ for most of time, but rarely (during Scorched Cycles) it spikes to high values.
 
 **(d) Scorched Cycle Trigger (Conceptual):**
 
 This isn't a precise equation, but a *condition*:
 
-$Scorched Cycle Triggered IF:  (I_total > I_threshold) AND (|ΔP| > P_threshold)$
+$$\text{Scorched Cycle Triggered IF:  }(I_{total} > I_{threshold}) \text{ AND } (|\Delta P| > P_{threshold})$$
 
 Where:
 
-*   `I_threshold` is a critical radiation level.
-*   `P_threshold` is a critical atmospheric pressure change.
+*   $I_{threshold}$ is a critical radiation level.
+*   $P_{threshold}$ is a critical atmospheric pressure change.
 
 
-Gravitational force equation:
-
-$$\vec{F}_{net} = G \left( \frac{M_A m_E}{r_{AE}^2}\hat{r}_{AE} + \frac{M_B m_E}{r_{BE}^2}\hat{r}_{BE} + \frac{M_C m_E}{r_{CE}^2}\hat{r}_{CE} \right)$$
-
-
-2.  **Periodic Stellar Alignment:** At specific points within this complex orbital dance, the stars align in such a way that their combined gravitational and radiative effects on Eryxia are maximized. This could manifest as:
+**(e) Periodic Stellar Alignment:** At specific points within this complex orbital dance, the stars align in such a way that their combined gravitational and radiative effects on Eryxia are maximized. This could manifest as:
     *   **Gravitational Lensing:** One star passing in front of another (from Eryxia's perspective) can briefly amplify the more distant star's radiation, creating a "solar surge."
     *   **Combined Tidal Forces:** The alignment creates extreme atmospheric and subterranean "tides," drawing water away from certain regions and causing increased volcanic activity.
     *   **Periastron Alignment:** Two or three stars reaching their closest approach *to Eryxia* at roughly the same time.
 
-3.  **Eryxia's Magnetic Field:** Eryxia possesses a strong, but *irregular*, magnetic field. This field interacts with the solar wind and radiation from the three stars, channeling the increased energy towards specific regions of the planet. This creates "hot spots" that are particularly vulnerable to the Scorched Cycles.
+**(f) Eryxia's Magnetic Field:** Eryxia possesses a strong, but *irregular*, magnetic field. This field interacts with the solar wind and radiation from the three stars, channeling the increased energy towards specific regions of the planet. This creates "hot spots" that are particularly vulnerable to the Scorched Cycles.
 
-4.  **Atmospheric Tides:** The gravitational pull of the three stars at their closest alignment points cause distortions on atmosphere, exposing parts of the planet to direct stellar radiation.
-
-
+**(g) Atmospheric Tides:** The gravitational pull of the three stars at their closest alignment points cause distortions on atmosphere, exposing parts of the planet to direct stellar radiation.
 
 **Conclusion:**
 
 The Scorched Cycles are a defining feature of Eryxia, shaping its environment, its lifeforms, and the challenges faced by those who seek to explore or exploit it. They are a constant reminder of the power of the cosmos and the delicate balance of life in a dynamic and often hostile universe.
-
----
-

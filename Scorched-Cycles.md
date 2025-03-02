@@ -2,18 +2,6 @@
 
 The **Scorched Cycles** are a defining characteristic of Eryxia's climate and ecology, particularly in specific regions of the planet. These cycles are characterized by dramatic, periodic shifts between periods of **lush growth and extreme aridity**, driven by the complex gravitational and radiative interactions of the GW Orionis trinary star system. They are *not* planet-wide; they affect specific regions based on latitude, topography, and local magnetic field variations.
 
-## Scientific Explanation
-
-Eryxia's Scorched Cycles are a result of a combination of factors, all stemming from its position within a trinary star system:
-
-**Orbital Resonance, Combined Gravitational Force, Atmospheric Tides, Radiative Flux:** The three stars of GW Orionis (let's designate them A, B, and C for simplicity) are not in a stable, hierarchical orbit. Instead, they exhibit a complex, quasi-periodic orbital resonance. This means their relative positions change over time in a predictable, but non-repeating, pattern, affecting conditions on Eryxia.
-
-Models:
-*   **Tidal Forces:** This is the most direct real-world analogue, as tidal forces are caused by gravitational interactions between celestial bodies.
-*   **Orbital Mechanics (Three-Body Problem):** This is notoriously complex, but we can use simplified versions or approximations to suggest the chaotic nature of the system.
-*   **Stellar Astrophysics:** Concepts like stellar flares, radiation flux, and gravitational lensing are incorporated.
-*   **Planetology**: Geological effects may affect a Scorched Cycle
-
 ## **Effects on Eryxia:**
 
 The Scorched Cycles manifest differently depending on the region:
@@ -57,6 +45,18 @@ The specific duration and sequence of these periods vary depending on the time o
 ## **Mapping Difficulties:**
 
 The constant changes in the landscape, particularly in the jungle and coastal regions, make accurate mapping of Eryxia a significant challenge. Even seemingly permanent landmarks can be altered or obscured by rapid vegetation growth, shifting sand dunes, or receding coastlines. This contributes to the sense of Eryxia as a dynamic, unpredictable, and largely untamed world.
+
+# Scientific Explanation
+
+Eryxia's Scorched Cycles are a result of a combination of factors, all stemming from its position within a trinary star system:
+
+**Orbital Resonance, Combined Gravitational Force, Atmospheric Tides, Radiative Flux:** The three stars of GW Orionis (let's designate them A, B, and C for simplicity) are not in a stable, hierarchical orbit. Instead, they exhibit a complex, quasi-periodic orbital resonance. This means their relative positions change over time in a predictable, but non-repeating, pattern, affecting conditions on Eryxia.
+
+Models:
+*   **Tidal Forces:** This is the most direct real-world analogue, as tidal forces are caused by gravitational interactions between celestial bodies.
+*   **Orbital Mechanics (Three-Body Problem):** This is notoriously complex, but we can use simplified versions or approximations to suggest the chaotic nature of the system.
+*   **Stellar Astrophysics:** Concepts like stellar flares, radiation flux, and gravitational lensing are incorporated.
+*   **Planetology**: Geological effects may affect a Scorched Cycle
 
 ## Refining the Equation:
 

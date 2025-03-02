@@ -6,7 +6,7 @@ The **Scorched Cycles** are a defining characteristic of Eryxia's climate and ec
 
 Eryxia's Scorched Cycles are a result of a combination of factors, all stemming from its position within a trinary star system:
 
-1.  **Orbital Resonance:** The three stars of GW Orionis (let's designate them A, B, and C for simplicity) are not in a stable, hierarchical orbit. Instead, they exhibit a complex, quasi-periodic orbital resonance. This means their relative positions change over time in a predictable, but non-repeating, pattern.
+**Orbital Resonance, Combined Gravitational Force, Atmospheric Tides, Radiative Flux:** The three stars of GW Orionis (let's designate them A, B, and C for simplicity) are not in a stable, hierarchical orbit. Instead, they exhibit a complex, quasi-periodic orbital resonance. This means their relative positions change over time in a predictable, but non-repeating, pattern, affecting conditions on Eryxia.
 
 Models:
 *   **Tidal Forces:** This is the most direct real-world analogue, as tidal forces are caused by gravitational interactions between celestial bodies.

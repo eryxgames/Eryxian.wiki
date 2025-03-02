@@ -115,6 +115,6 @@ Where:
 
 **(g) Atmospheric Tides:** The gravitational pull of the three stars at their closest alignment points cause distortions on atmosphere, exposing parts of the planet to direct stellar radiation.
 
-**Conclusion:**
+## **Conclusion:**
 
 The Scorched Cycles are a defining feature of Eryxia, shaping its environment, its lifeforms, and the challenges faced by those who seek to explore or exploit it. They are a constant reminder of the power of the cosmos and the delicate balance of life in a dynamic and often hostile universe.

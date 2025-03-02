@@ -9,14 +9,14 @@ The Scorched Cycles manifest differently depending on the region:
 *   **Jungle Regions ("Verdant Expanse" type):**
     *   **Wet Phase:** Rapid, almost explosive growth of vegetation. High humidity, frequent rainfall. Rivers swell, and low-lying areas become swamps.
     *   **Dry Phase:** Intense solar radiation scorches the exposed vegetation. Water sources evaporate rapidly. The jungle floor becomes dry and brittle. Fires, both natural and accidental, are common. The shallow swamps described in a prior story *dry out completely*, leaving behind cracked earth and dust.
-    *   **Transition:** The transition between phases is relatively rapid, occurring over a period of weeks or months (Eryxian standard).
+    *   **Transition:** The transition between phases is relatively rapid, occurring over a period of weeks or months, in extreme cases in hours (Eryxian standard).
 *   **Oceanic Plains:**
     *   **Wet Phase:** Sea levels rise, coastal areas flood, and marine life flourishes. Increased rainfall leads to nutrient runoff, supporting blooms of phytoplankton and other organisms.
     *   **Dry Phase:** Sea levels recede dramatically, exposing vast stretches of previously submerged land. Shallow seas and coastal wetlands dry up completely, leaving behind salt flats and concentrated brine pools. The exposed land is subject to intense solar radiation and powerful winds. Marine life must adapt (migrate, burrow, become dormant) or perish.
-    * **Transition:**
+    * **Transition:** The transition between phases is relatively rapid, occurring over a period of weeks or months
 *   **Mountain Regions ("Jagged Peaks" type):** Less directly affected by the scorching, but experience increased seismic activity and volcanic eruptions during the Dry Phase due to shifting gravitational stresses and increased solar radiation.
 *   **Crystalline Deserts:** These regions are *already* arid, but the Scorched Cycles can exacerbate the conditions, leading to even more extreme temperatures and powerful dust storms. The crystalline structures might exhibit unusual energy fluctuations during the peak of the scorching.
-* **Polar Regions**:
+* **Polar Regions**: Rapid melting or may trigger thaw season 
 
 ## **Eryxian Life Adaptations:**
 

@@ -1,15 +1,17 @@
 **(Wiki Page: Collective Combat Units)**
 
-# Collective Combat Units: Efficiency Through Neuroosmosis and Assimilation
+# Collective Combat Units: Efficiency Through Neuroosmosis and Dissimilation
+
+> Collective can use techniques of dissimilation to connect all segments of sentient or nearly sentient automatons (like microbots), sometimes whole planetary factions or subfactions (Agrobots, Neurodroids). Unproven suspicions of Solarians that Collective hunts brains on failed colonies or gains them with raids and traps is fueled by higher occurences of *Revenants* — cyborgs with fragmented memories of their past lives as humans, working or fighting in Collective combat stacks at outer colonies.  
 
 The Collective, a distributed machine intelligence spanning multiple star systems, represents a unique and formidable military power within the Eryxian universe. Unlike the human factions, with their reliance on organic soldiers and traditional command structures, the Collective employs a vast array of specialized combat units, ranging from humanoid androids to colossal walking tanks, all interconnected and coordinated by a network of processing nodes. Their approach to warfare is characterized by ruthless efficiency, relentless adaptation, and a chilling disregard for individual unit survival. The Collective's ultimate goal is not mere conquest, but *assimilation* – of resources, technology, knowledge, and even consciousness itself – in their relentless pursuit of "optimization" and, ultimately, transcendence.
 
 ### Design Philosophy: The Logic of the Hive
 
-The Collective's approach to combat unit design is driven by several core principles, all stemming from their fundamental nature as a distributed artificial intelligence:
+The Collective's approach to combat unit design is driven by several core principles, all stemming from their fundamental nature as a hyperdistributed artificial intelligence (or, sentient quasineural net):
 
 *   **Resource Optimization:** Every aspect of unit design, deployment, and tactics is optimized for maximum effectiveness per unit of resource expenditure. This includes energy consumption, material costs, processing power, and even the "expendability" of individual units.
-*   **Networked Warfare:** All Collective units are linked via a secure, high-bandwidth quantum entanglement communication network (QECN). This allows for real-time data sharing, coordinated attacks, and emergent swarm intelligence. The QECN minimizes latency, enabling near-instantaneous communication across vast distances, although extreme distances or certain energy fields can disrupt it.
+*   **Networked Warfare:** All Collective units are linked via a secure, continual bandwidth quantum entanglement communication network (QECN). This allows for real-time data sharing, coordinated attacks, and emergent swarm intelligence. The QECN minimizes latency, enabling near-instantaneous communication across vast distances, although extreme distances or certain energy fields can disrupt it.
 *   **Adaptive Countermeasures:** Collective units are not static designs. They are constantly evolving, adapting to new threats and incorporating new technologies. Battlefield data is fed back to the Collective's processing nodes, which analyze enemy tactics, weaponry, and vulnerabilities, and then update unit programming and even hardware configurations accordingly.
 *   **Modularity:** Equipment is designed for interchangeability and rapid repair. Damaged components can be quickly replaced, and units can be reconfigured for different mission profiles. This modularity extends to the software level, allowing for rapid updates and adaptations in response to changing battlefield conditions.
 *   **Efficiency Over Individuality:** The Collective views individual units as expendable components within a larger system. There is no concept of "heroism" or "sacrifice" in the human sense. Units are expected to fulfill their designated functions until they are no longer operational, at which point their resources are reallocated.

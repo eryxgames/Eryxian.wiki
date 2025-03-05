@@ -26,6 +26,7 @@
       * [Human Faction: Equipment](Human-Faction-Equipment)
     * [Species: Collective](Eryxian-Civilizations#collective)
       * [Collective Faction: Backstory](Collective-Faction-Backstory)
+      * [Collective Faction: Equipment](Collective-Faction-Equipment)
     * [Species: Eryxians](Eryxian-Civilizations#eryxians)
     * [Species: Gordian Tribes](Eryxian-Civilizations#gordian-tribes)
     * [Species: Ancients](Eryxian-Civilizations#ancients)

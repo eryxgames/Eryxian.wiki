@@ -48,6 +48,8 @@ This part will detail Synths and Augments, emphasizing the body horror elements 
 
 Synths represent the Collective's attempt to bridge the gap between machine efficiency and human adaptability. They are humanoid androids, designed to mimic human form and movement, but optimized for combat and infiltration. While superficially resembling humans (or other organic species, depending on the intended deployment zone), Synths are fundamentally *machines*, a fact that is often unsettlingly apparent upon closer inspection.
 
+> Synths often have humanoid form factor, but this is more a common perception in human colonies. Their bodies may have any form which is needed for Collective operations (the same applies for the cyborgs).
+
 **Design and Functionality:**
 
 *   **Bio-Mimetic Polymer Actuators (BMPAs):** Instead of traditional hydraulics or servos, Synths utilize a network of electroactive polymers that contract and expand, mimicking the function of organic muscles. This provides exceptional strength, speed, and agility, while also being remarkably quiet. The BMPAs are arranged in layers, mimicking the complex musculature of organic beings, allowing for a wide range of motion and fine motor control.

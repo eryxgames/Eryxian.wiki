@@ -1,0 +1,1 @@
+Strategic RPG from [Eryxian World](Eryxian-World). Trade resources and finish the game in the evolving rpg-adventure story.

@@ -1,0 +1,1 @@
+Card strategic Game for multiple players. Takes place in [Eryxian World](Eryxian-World).

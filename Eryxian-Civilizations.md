@@ -323,7 +323,7 @@ The Terran Ascendancy Mandate provides a strong, contrasting human faction, embo
 # Gordian Tribes
 
 Tribes living on [Gordian Moon](Gordian-Moon), a place where an advanced technology fails, present mainly in Eryxian Civilizations (not on Eryxia, could be added as characters in the future).
-Read more at [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe). 
+Read more at [Cultures of Gordian](Gordian-Moon#cultures-of-gordian),  [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe). 
 
 * [The Aerav](Eryxian-Civilizations#the-aerav)
 * [The Terrax](Eryxian-Civilizations#the-terrax)

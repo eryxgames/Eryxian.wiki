@@ -1,1 +1,1 @@
-Duel card based strategic Game. Takes place in Eryxian World.
+Duel card based strategic Game. Takes place in [Eryxian World](Eryxian-World).

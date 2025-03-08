@@ -1,0 +1,1 @@
+Text adventure game, satirical story from [Eryxian World](Eryxian-World).

@@ -77,5 +77,13 @@ Explore the depths of the Eryxian universe through these key sections:
 
 Become part of the Eryxian community and help us build this unique world! Find out more on our [Get Involved](Get-Involved) page. 
 
-
 ***
+
+## License:
+
+Copyright Daniel Sandner © 2024-25. This Eryxian Game Lore Wiki is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+This wiki aims to provide a strong foundation for Eryxian Game Masters to forge their unique stories and campaigns within the Eryxian universe.
+Moreover, to serve as a developing and centralized resource for unified information and lore concerning the Eryxian Universe, ensuring consistency and depth for all contributors and players.
+
+

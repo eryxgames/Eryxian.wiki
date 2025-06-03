@@ -228,7 +228,7 @@ _(Based on `Other-Civilizations.md`)_
 
 ## Hero Characters (Previews)
 
-This section introduces unique, named characters. *(Initial hero previews from previous response can be inserted here and expanded, ensuring "Origin" and "Era" are noted.)*
+This section introduces unique, named characters. *(You may see extended preview on [Eryxian-Characters-Heros](Eryxian-Characters-Heros)*
 
 *   **Name:** Commander Vrius "Val" Kostra
     *   **Faction:** Terran Ascendancy Mandate (Ex-Officer, Dissenter)

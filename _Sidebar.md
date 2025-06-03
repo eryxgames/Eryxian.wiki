@@ -32,6 +32,13 @@
     * [Species: Ancients](Eryxian-Civilizations#ancients)
     * [Other Civilizations](Other-Civilizations)
 
+* [Eryxian Eras and Epochs](Eryxian-Eras-and-Epochs)
+    * [The Epoch of the Architects](#epoch-of-the-architects-the-primordial-age)
+    * [The Epoch of Silence & Emergence](#epoch-of-silence--emergence-the-long-quiet-and-the-first-stirrings)
+    * [The Epoch of Expansion & Upheaval](#epoch-of-expansion--upheaval-the-galactic-diaspora-and-new-orders)
+    * [The Current Epoch: The Entangled Age](#the-current-epoch-the-entangled-age)
+    * [Future Epochs (Speculative)](#future-epochs-speculative)
+
 * [Eryxian Mythos](Eryxian-Mythos)
     * [Star Minds and Life Cycles](Star-Minds-and-Life-Cycles)
     * [Star Minds in Science](Star-Minds-in-Science)
@@ -39,6 +46,15 @@
     * [Creation Myths](Eryxian-Mythos#creation-myths)
     * [The Ancient Civilization](Eryxian-Mythos#the-ancient-civilization)
     * [The Chaos Cycle](Eryxian-Mythos#the-chaos-cycle)
+
+* [Eryxian Characters](Eryxian-Characters)
+    * [Character Archetypes](Eryxian-Characters#character-archetypes)
+        * [Human Faction Archetypes](Eryxian-Characters#human-faction-archetypes)
+        * [Collective Archetypes](Eryxian-Characters#collective-archetypes)
+        * [Eryxian & Gordian Native Archetypes](Eryxian-Characters#eryxian--gordian-native-archetypes)
+        * [Spacefarer & Cargo Hauler Archetypes](Eryxian-Characters#spacefarer--cargo-hauler-archetypes)
+        * [Other Civilization Archetypes](Eryxian-Characters#other-civilization-archetypes)
+    * [Hero Characters (Previews)](Eryxian-Characters#hero-characters-previews)
 
 * [Gordian Moon](Gordian)
     * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe)

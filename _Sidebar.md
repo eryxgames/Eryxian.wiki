@@ -1,13 +1,19 @@
 * [Home](Home)
 
 * [Eryxian World](Eryxian-World)
-    * [Astronomy](Eryxian-World#astronomy)
+    * [Astronomy](Eryxian-World#The-Athe-System-of-Muted-Chaos)
     * [Geology](Eryxian-World#geology)
     * [Atmosphere](Eryxian-World#atmosphere)
     * [Scorched Cycles](Scorched-Cycles)
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
     * [Lifeforms](Eryxian-World#lifeforms)
     * [Labyrinths](Eryxian-Labyrinths)
+
+* [Eryxian Astronomy](Astronomy)
+    * [Cosmic Framework & Navigation](#cosmic-framework--navigation)
+    * [Flagship Systems of the Eryxian Universe](#flagship-systems-of-the-eryxian-universe)
+    * [Notable Galactic Phenomena](#notable-galactic-phenomena)
+    * [The Uncharted Void & Deep Time](#the-uncharted-void--deep-time)
 
 * [Eryxian Technology](Eryxian-Technology)
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)

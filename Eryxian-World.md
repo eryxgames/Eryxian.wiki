@@ -7,7 +7,7 @@ You stand on the surface of Eryxia, and the first thing that strikes you is the 
 
 Eryxia, a jewel of the GW Orionis system, defies easy categorization. It's a living laboratory where life has *embraced* the flux of three suns, evolving along paths unimaginable on Earth. Vast jungles teem with creatures that shift their forms as readily as the clouds, and oceans pulse with bioluminescent radiotrophic life. From the breathable heights where the Aerav glide, to the crushing depths concealing ancient secrets, Eryxia challenges our understanding of biology, physics, and the very nature of existence. *This is not just a world to be observed, but a mystery to be unraveled.*
 
-## The Athe System: Muted Symphony of Chaos
+## The Athe System of Muted Chaos
 
 Eryxia orbits within the **GW Orionis** system, a young and dynamic trinary star system located in the constellation Orion. But don't expect a typical, orderly solar system. GW Orionis is a place of cosmic upheaval, where gravitational forces clash and planets are forged in the crucible of a warped protoplanetary disk.
 

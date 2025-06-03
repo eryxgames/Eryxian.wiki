@@ -64,10 +64,11 @@
     * [Bestiary](Gordian-Bestiary)
     * [Tech Eras](Gordian-Tech-Eras)
 
-* [Cargo Haulers and Other Networks](Cargo)
+* [Cargo Haulers and Other Networks](Cargo-Haulers-Networks)
     * [Humans Exploring Universe](Humans-in-Universe)
     * [Intergalactic Industry](Cargo-Industry)
     * [Human Enterprises](Human-Enterprises)
+    * [Cargo Haulers of Other Factions](Cargo-Haulers-Factions)
     * [Linguistics and Vernacular](Eryxian-Linguistics-and-Vernacular)
 
 * [The Games](The-Games)

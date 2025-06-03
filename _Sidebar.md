@@ -54,7 +54,7 @@
         * [Eryxian & Gordian Native Archetypes](Eryxian-Characters#eryxian--gordian-native-archetypes)
         * [Spacefarer & Cargo Hauler Archetypes](Eryxian-Characters#spacefarer--cargo-hauler-archetypes)
         * [Other Civilization Archetypes](Eryxian-Characters#other-civilization-archetypes)
-    * [Hero Characters (Previews)](Eryxian-Characters#hero-characters-previews)
+    * [Hero Characters (Previews)](Eryxian-Characters-Heros)
 
 * [Gordian Moon](Gordian)
     * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe)

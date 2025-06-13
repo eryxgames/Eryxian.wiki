@@ -10,10 +10,10 @@
     * [Labyrinths](Eryxian-Labyrinths)
 
 * [Eryxian Astronomy](Astronomy)
-    * [Cosmic Framework & Navigation](#cosmic-framework--navigation)
-    * [Flagship Systems of the Eryxian Universe](#flagship-systems-of-the-eryxian-universe)
-    * [Notable Galactic Phenomena](#notable-galactic-phenomena)
-    * [The Uncharted Void & Deep Time](#the-uncharted-void--deep-time)
+    * [Cosmic Framework & Navigation](Astronomy#cosmic-framework--navigation)
+    * [Flagship Systems of the Eryxian Universe](Astronomy#flagship-systems-of-the-eryxian-universe)
+    * [Notable Galactic Phenomena](Astronomy#notable-galactic-phenomena)
+    * [The Uncharted Void & Deep Time](Astronomy#the-uncharted-void--deep-time)
 
 * [Eryxian Technology](Eryxian-Technology)
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)

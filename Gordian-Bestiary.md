@@ -1,4 +1,4 @@
-Okay, here's the corrected and expanded *Gordian Bestiary* article, incorporating your structure and examples, with additional creatures to flesh out the diversity:
+Corrected and expanded *Gordian Bestiary* article, incorporating examples, with additional creatures:
 
 # The Gordian Bestiary: A Compendium of Xenolife
 

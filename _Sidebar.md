@@ -14,6 +14,7 @@
     * [Flagship Systems of the Eryxian Universe](Astronomy#flagship-systems-of-the-eryxian-universe)
     * [Notable Galactic Phenomena](Astronomy#notable-galactic-phenomena)
     * [The Uncharted Void & Deep Time](Astronomy#the-uncharted-void--deep-time)
+    * [Other Worlds: Ionthara](OW-Ionthara)
 
 * [Eryxian Technology](Eryxian-Technology)
     * [Premises of Eryxian Universe](Eryxian-Premises#technology-premises)

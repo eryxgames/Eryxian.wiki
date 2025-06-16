@@ -80,7 +80,7 @@ Ionthara is entirely covered by a global ocean of ionic liquids, primarily based
 - **Unique Properties**: Self-organizing electromagnetic fields, bioelectric compatibility
 
 **Physical Parameters**
-- **Pressure Range**: 1 atm (surface) to 12,000 atm ([deep interface](#mantle-interface)
+- **Pressure Range**: 1 atm (surface) to 12,000 atm ([deep interface](#mantle-interface))
 - **Temperature Range**: -85°C ([frozen zones](#freeze-thaw-zones--the-solidified-crust)) to 400°C ([deep thermal vents](#abyssal-zone))
 - **Salinity**: Supersaturated with exotic ionic compounds
 - **Viscosity**: Variable by depth and temperature

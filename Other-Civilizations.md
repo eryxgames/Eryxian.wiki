@@ -144,7 +144,7 @@ Spacefaring civilizations designed for the Eryxian Civilizations and Cargo Saga 
     *   **Expansion Challenges**: The Ascended's energy-based nature makes them vulnerable to certain types of energy disruptions and anti-matter weaponry. Their reliance on zero-point energy also makes them dependent on maintaining a network of Nexuses, which are expensive to build and vulnerable to attack. They find establishing colonies on worlds with dense atmospheres difficult.
     *   **Diplomacy and Conflict**: The Ascended will prioritize alliances with races that focus on scientific discovery. They are most likely to go to war with species who weaponize zero-point energy.
 
-Okay, let's create a civilization centered around a "synaptic lizard" concept, focusing on unique neurological structures and their implications for their society, technology, and interactions with the galaxy.
+Research of civilization centered around a "synaptic lizard" concept, focusing on unique neurological structures and their implications for their society, technology, and interactions with the galaxy.
 
 # **Civilization 23: The Neuro-Weave Collective (of the Serpent's Coil Nebula)**
 

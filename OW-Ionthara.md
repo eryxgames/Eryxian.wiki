@@ -1,8 +1,8 @@
 # Rheos System - Ionthara
 
 ## Table of Contents
-- [[OW-Ionthara#introduction|Introduction]]
-- [[OW-Ionthara#system-overview|System Overview]]
+- [Introduction](#introduction)
+- [System Overview](OW-Ionthara#system-overview)
 - [[OW-Ionthara#ionthara---the-liquid-world|Ionthara - The Liquid World]]
 - [[OW-Ionthara#planetary-dynamics-and-anomalies|Planetary Dynamics and Anomalies]]
 - [[OW-Ionthara#fauna-and-flora|Fauna and Flora]]

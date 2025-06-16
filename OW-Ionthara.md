@@ -1,16 +1,16 @@
 # Rheos System - Ionthara
 
 ## Table of Contents
-- [[#introduction|Introduction]]
-- [[#system-overview|System Overview]]
-- [[#ionthara---the-liquid-world|Ionthara - The Liquid World]]
-- [[#planetary-dynamics-and-anomalies|Planetary Dynamics and Anomalies]]
-- [[#fauna-and-flora|Fauna and Flora]]
-- [[#the-thalassicon-enigma|The Thalassicon Enigma]]
-- [[#mining-operations-and-factions|Mining Operations and Factions]]
-- [[#strategic-importance|Strategic Importance]]
-- [[#current-challenges|Current Challenges]]
-- [[#future-implications|Future Implications]]
+- [[OW-Ionthara#introduction|Introduction]]
+- [[OW-Ionthara#system-overview|System Overview]]
+- [[OW-Ionthara#ionthara---the-liquid-world|Ionthara - The Liquid World]]
+- [[OW-Ionthara#planetary-dynamics-and-anomalies|Planetary Dynamics and Anomalies]]
+- [[OW-Ionthara#fauna-and-flora|Fauna and Flora]]
+- [[OW-Ionthara#the-thalassicon-enigma|The Thalassicon Enigma]]
+- [[OW-Ionthara#mining-operations-and-factions|Mining Operations and Factions]]
+- [[OW-Ionthara#strategic-importance|Strategic Importance]]
+- [[OW-Ionthara#current-challenges|Current Challenges]]
+- [[OW-Ionthara#future-implications|Future Implications]]
 
 ---
 

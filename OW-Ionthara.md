@@ -224,6 +224,37 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 - [[#archeolifeforms-the-cryo-cryptids|Ancient Frozen Life]]
 - [[#microscopic-life|Microscopic Ecosystem Foundation]]
 
+> Marcus Li Chen - Pressure Guild Deep Operations Engineer
+> Incident Report #2387-091
+> **Date**: GSY 2387.091  
+> **Location**: Mining Platform *Depth Seeker*, 89km depth  
+> **Classification**: Priority Alert - Mega-fauna Encounter
+
+> **Incident Summary**: Close encounter with unidentified large organism during routine extraction operation. Estimated creature size: 400+ meters length.
+
+> **Detailed Account**:
+
+> We were 600 meters from the eastern mineral deposit when Patel on sensors started getting readings that made no sense. Something massive was moving toward us from the thermal vents—bigger than anything in the fauna database.
+
+> At first, all we could see were the lights. Bioluminescent patterns running along what looked like a body the size of a city block. The creature moved with purpose, not the random drifting we see with the smaller deep-dwellers. When it got within 200 meters, our pressure hull started creaking just from the water displacement.
+
+> Here's the thing that saved us: the creature completely ignored our main platform but showed intense interest in our remote mining drones. It circled them, extended what looked like massive sensory appendages, then seemed to... lose interest. As long as our equipment was properly insulated and running minimal electromagnetic signatures, the creature treated us like inanimate objects.
+
+> But when Rodriguez fired up the high-powered extraction beam, the creature's entire body lit up like a constellation. Every bioluminescent organ blazed white-hot, and the electromagnetic interference knocked out half our systems. For ten minutes, we sat in the dark wondering if we were about to be crushed by something the size of a spaceship.
+
+> Then it just... left. Descended toward the thermal vents like we'd never existed.
+
+> **Recommendations**: 
+> 1. All deep operations require electromagnetic stealth protocols
+> 2. Immediate fauna database update for mega-fauna at extreme depths  
+> 3. Develop creature detection systems for early warning
+> 4. Consider that our "empty" deep zones may not be empty at all
+
+> **Personal Note**: Three years of deep mining, and I thought we'd catalogued everything down here. This creature moved with intelligence—it was curious about our technology, cautious about our presence, and made decisions based on our behavior. Whatever that thing was, it was thinking.
+
+> Sleep's been difficult since the encounter. When you realize you're not alone in the abyss, the darkness feels different.
+
+
 ### Abyssal Titans (45-120 km depth)
 
 #### Rheostorm Leviathans (*Ionthara profundus*)

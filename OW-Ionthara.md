@@ -16,7 +16,7 @@
 
 ## Introduction
 
-> *"In the depths of Ionthara's crystalline seas, pressure becomes life, electricity becomes blood, and the very ocean conducts symphonies of alien intelligence."*  
+> *"In the depths of Ionthara's crystalline seas, pressure becomes life, electricity becomes blood, and the very ocean conducts an interconnected communication network of alien intelligence."*  
 > — Dr. Eleina Aasque, Lead Xenobiologist, Deep Current Expedition
 
 The **Rheos System**, nestled approximately 117 light-years from Earth in the Cygnus Constellation, is an ancient quintuple star system renowned for its unique oceanic Super-Earth, **Ionthara**. This world challenges conventional astrobiological paradigms with its planet-wide ionic liquid "atmosphere" and ecosystems thriving under conditions of extreme pressure, temperature, and electromagnetic flux.

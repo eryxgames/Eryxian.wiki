@@ -168,6 +168,7 @@ Ionthara's environment is shaped by its [stellar neighborhood](#stellar-characte
 - **Utilization**: [[#indigenous-life|Indigenous life]] uses for long-distance travel
 - **Industrial**: [[#rheostorm-company|Rheostorm Company]] harnesses these phenomena
 
+---
 
 > ### Iontech Syndicate Chemical Analysis Division  
 > #### Personal Research Notes - Compound Analysis Report
@@ -190,6 +191,8 @@ Ionthara's environment is shaped by its [stellar neighborhood](#stellar-characte
 > The philosophical implications are staggering. If consciousness can influence molecular structure at this level, what does that mean for the nature of matter itself?
 
 > *Note: Request additional funding for bio-molecular synthesis experiments using living Ionic Serpent tissue samples (pending Council approval).*
+
+---
 
 ### Freeze-Thaw Zones & The Solidified Crust
 
@@ -224,6 +227,8 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 - [[#archeolifeforms-the-cryo-cryptids|Ancient Frozen Life]]
 - [[#microscopic-life|Microscopic Ecosystem Foundation]]
 
+---
+
 > Marcus Li Chen - Pressure Guild Deep Operations Engineer
 > Incident Report #2387-091
 > **Date**: GSY 2387.091  
@@ -254,6 +259,7 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 
 > Sleep's been difficult since the encounter. When you realize you're not alone in the abyss, the darkness feels different.
 
+---
 
 ### Abyssal Titans (45-120 km depth)
 

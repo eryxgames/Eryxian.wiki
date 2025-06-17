@@ -457,7 +457,7 @@ The Ferrum possess metallurgical knowledge that produces materials with properti
 - **Self-Repair:** Limited self-repair capabilities through electromagnetic field application
 
 **Master-Smith Korthak's Demonstration:**
-*"The metal sings when it is ready. The fire-spirits and metal-spirits must dance together, or the blade will be dead iron. Watch - the hammer strikes, but the real shaping comes from the song in the metal."*
+*"The metal sings when it is ready. The fire-spirits and metal-spirits must join their wills together, or the blade will be dead iron. Watch - the hammer strikes, but the real shaping comes from the song in the metal."*
 
 **Technical Analysis:** Korthak's technique involves precise electromagnetic pulse timing during forging that induces controlled crystal lattice modifications. The resulting materials show properties consistent with directed molecular engineering.
 

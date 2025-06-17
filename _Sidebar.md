@@ -67,6 +67,7 @@
     * [Gordian Moon in Eryxian Universe](Gordian-Moon-in-Eryxian-Universe)
     * [Astrobiology](Gordian-Astrobiology)
     * [Star Talkers](Star-Talkers)
+    * [Gordian Magic Research](Gordian-Magic-Research)    
     * [Lifeforms](Gordian-Lifeforms)
     * [Bestiary](Gordian-Bestiary)
     * [Tech Eras](Gordian-Tech-Eras)

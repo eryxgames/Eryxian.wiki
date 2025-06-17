@@ -221,11 +221,11 @@ Ionthara's environment is shaped by its [stellar neighborhood](#stellar-characte
 Life on Ionthara represents evolution under extreme pressure, high conductivity, and unique chemical environments. **Buoyancy control** and **bioelectricity** are primary evolutionary drivers.
 
 **Navigation by Depth:**
-- [[#surface-dwellers-0-15-km-depth|Surface Zone (0-15 km)]]
-- [[#mid-zone-hunters-15-45-km-depth|Mid-Zone (15-45 km)]]
-- [[#abyssal-titans-45-120-km-depth|Abyssal Zone (45-120 km)]]
-- [[#archeolifeforms-the-cryo-cryptids|Ancient Frozen Life]]
-- [[#microscopic-life|Microscopic Ecosystem Foundation]]
+- [Surface Zone (0-15 km)](#surface-dwellers-0-15-km-depth)
+- [Mid-Zone (15-45 km)](#mid-zone-hunters-15-45-km-depth)
+- [Abyssal Zone (45-120 km)](#abyssal-titans-45-120-km-depth)
+- [Ancient Frozen Life](#archeolifeforms-the-cryo-cryptids)
+- [Microscopic Ecosystem Foundation](#microscopic-life)
 
 ---
 
@@ -390,14 +390,14 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 - **Luminescence**: Absorb and re-emit stellar radiation
 
 **Mysterious Behavior**
-- **Surface Breaching**: Emerge during [[#stellar-characteristics|stellar alignments]]
+- **Surface Breaching**: Emerge during [stellar alignments](#stellar-characteristics)
 - **Radiation Absorption**: Direct feeding on stellar energy
 - **Disappearances**: Vanish for decades at a time
-- **Deep Space Travel**: May journey between bodies in [[#system-overview|Rheos System]]
+- **Deep Space Travel**: May journey between bodies in [Rheos System](#system-overview)
 
 **Theories & Speculation**
 - **Interplanetary Migration**: Possible travel to system's other bodies
-- **Ancient Origins**: May be related to [[#archeolifeforms-the-cryo-cryptids|Cryo-Cryptids]]
+- **Ancient Origins**: May be related to [Cryo-Cryptids](#archeolifeforms-the-cryo-cryptids)
 - **Intelligence**: Unexplained coordination suggests higher cognition
 - **Cultural Impact**: Central to [[#void-walker-cults|Void Walker Cult]] beliefs
 
@@ -405,7 +405,7 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 
 **Ancient Origins**
 - **Age**: Evolved billions of years ago under different planetary conditions
-- **Preservation**: Suspended animation in [[#freeze-thaw-zones--the-solidified-crust|solidified ionic crusts]]
+- **Preservation**: Suspended animation in [solidified ionic crusts](#freeze-thaw-zones--the-solidified-crust)
 - **Metabolism**: Extremely slow-rate metabolic processes
 - **Cellular Structure**: Adapted to high-pressure, low-temperature crystalline environments
 
@@ -416,7 +416,7 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 - **Activation**: Triggered by extreme thaw events or geothermal activity
 
 **Reactivation Events**
-- **Triggers**: Multi-star alignments, [[#the-great-convergence|Great Convergence events]], deep mining
+- **Triggers**: Multi-star alignments, [Great Convergence events](#the-great-convergence), deep mining
 - **Threats**: Potentially disruptive to current ecosystems
 - **Opportunities**: Unprecedented insights into planetary deep history
 - **Industrial Risk**: [[#mining-operations-and-factions|Mining operations]] risk inadvertent awakening
@@ -434,19 +434,19 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 - **Size**: Microscopic to small multicellular
 - **Function**: Biological capacitors storing electrical energy
 - **Reproduction**: Rapid division during favorable electromagnetic conditions
-- **Distribution**: Throughout all [[#depth-stratification|depth zones]]
+- **Distribution**: Throughout all [depth zones](#depth-stratification)
 
 **Collective Behavior**
 - **Swarm Formation**: Vast bioluminescent clouds spanning thousands of cubic kilometers
 - **Aurora Storms**: Create electromagnetic phenomena visible from orbit
 - **Pulse Generation**: Coordinated electromagnetic pulses interfere with technology
-- **Synchronization**: Planet-wide behavioral patterns linked to [[#stellar-characteristics|stellar cycles]]
+- **Synchronization**: Planet-wide behavioral patterns linked to [stellar cycles](#stellar-characteristics)
 
 **Ecological Foundation**
 - **Primary Production**: Convert ionic compounds into organic matter
 - **Food Web Base**: Support all higher trophic levels
 - **Nutrient Cycling**: Process dissolved minerals throughout liquid atmosphere
-- **Ecosystem Services**: Maintain chemical balance of [[#atmospheric-composition--properties|ionic ocean]]
+- **Ecosystem Services**: Maintain chemical balance of [ionic ocean](#atmospheric-composition--properties)
 
 **Industrial Impact**
 - **Technology Interference**: Electromagnetic pulses disrupt mining equipment
@@ -477,7 +477,7 @@ Life on Ionthara represents evolution under extreme pressure, high conductivity,
 
 ## The Thalassicon Enigma
 
-Deep within the [[#abyssal-zone|70-90 km depth zone]], the planet's greatest mystery awaits: **The Thalassicon**.
+Deep within the [70-90 km depth zone](#abyssal-zone), the planet's greatest mystery awaits: **The Thalassicon**.
 
 ### Physical Description
 
@@ -489,9 +489,9 @@ Deep within the [[#abyssal-zone|70-90 km depth zone]], the planet's greatest mys
 
 **Electromagnetic Properties**
 - **Field Generation**: Produces stable electromagnetic field
-- **Calm Zones**: Creates areas of reduced turbulence in [[#convection-currents|abyssal currents]]
+- **Calm Zones**: Creates areas of reduced turbulence in [abyssal currents](#convection-currents)
 - **Resonance**: Responds to electromagnetic stimulation
-- **Field Interaction**: Affects behavior of [[#ionic-plankton-swarms|ionic plankton]] and [[#bioelectric-organisms|bioelectric organisms]]
+- **Field Interaction**: Affects behavior of [ionic plankton](#ionic-plankton-swarms) and [bioelectric organisms](#bioelectric-organisms)
 
 ### Theories of Origin
 

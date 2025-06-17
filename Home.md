@@ -12,7 +12,7 @@ Beyond the familiar laws of physics, beyond the charted stars, lies a realm wher
 
 ## A Universe Forged in Stellar Fire
 
-The Eryxian universe is not a place of gentle starlight and predictable orbits. Take this system for instance: **Eryxia**, a planet orbiting within the tumultuous GW Orionis system, a *real* stellar nursery in the constellation Orion. Here, three stars – **Athe**, **Nyx**, and **Khao** – engage in a gravitational dance that has sculpted a world unlike any other:
+The Eryxian universe is not a place of gentle starlight and predictable orbits. Take this system for instance: **Eryxia**, a planet orbiting within the tumultuous GW Orionis system, a *real* stellar nursery in the constellation Orion. Here, three stars – **Athe**, **Nyx**, and **Khao** – engage in a gravitational standoff that has sculpted a world unlike any other:
 
 *   **Athe:** The primary, sun-like star, providing the foundation of life.
 *   **Nyx:** A red dwarf, its eccentric orbit bringing the crimson-tinged **Nyx Season** and surges of radiation.
@@ -71,7 +71,7 @@ Explore the depths of the Eryxian universe through these key sections:
 *   **[Eryxian World](Eryxian-World):** Delve into the scientific and speculative exobiology and astrophysics foundations of Eryxia: its unique astronomy, geology, atmosphere, oceans, biomes, and the incredible adaptations of its flora and fauna.
 *   **[Eryxian Civilizations](Eryxian-Civilizations):** Discover the diverse cultures, technologies, and societies of the Eryxian species, and their place within the broader galactic context and that of other civilizations across time and space.
 *   **[Eryxian Mythos](Eryxian-Mythos):** Unravel the myths, legends, and religions of the Eryxians, and explore the profound mysteries of Eryxia's past, including the legacy of its lost civilization.
-
+*   **Other Worlds:** Besides Eryxia, wiki describes in detail backgrounds and features of other Eryxian Universe star systems and unique planetary biomes and their mysteries, f.i. [Gordian Moon](Gordian) and [Rheos-Ionthara](OW-Ionthara) systems, connected to Ancient Builders-Architects enigma of Eryxian Mythos.
 ***
 ## Community
 

@@ -1,3 +1,9 @@
+* **Contents** (Research on found or presumed hyperstructures):
+
+  * [The Stellar Gyrotron](Hyperstructures-and-Extragalactic-Archaeology#The-Stellar-Gyrotron)
+  * [Stellar Harvester](Hyperstructures-and-Extragalactic-Archaeology#Stellar-Harvester)
+  * [Meridian Discs](Hyperstructures-and-Extragalactic-Archaeology#Meridian-Discs)    
+
 # The Stellar Gyrotron
 
 **Journal of Extragalactic Archaeology and Retro-Propulsion, Vol. 42, Issue 7, 3784 AE (After Eryxian)**

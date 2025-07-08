@@ -311,7 +311,7 @@ Labyrinths that function as matter compilers, creating exotic materials that sho
 ## **The Threshold Gate Paradox: A Quantum-Gravitational Analysis**
 
 ### The Scenario
-Analysis of [Chief of Security Maria Gonzalez report](#colony-security-alert--new-eden-settlement). When the maintenance drone emerges at 10:59 from a Doorway it will enter at 11:00, we encounter what I propose calling a **Closed Timelike Curve Amplification Event (CTCAE)**.
+Analysis of [Chief of Security Maria Gonzalez report](#colony-security-alert-new-eden-settlement). When the maintenance drone emerges at 10:59 from a Doorway it will enter at 11:00, we encounter what I propose calling a **Closed Timelike Curve Amplification Event (CTCAE)**.
 
 ### **Mathematical Framework**
 

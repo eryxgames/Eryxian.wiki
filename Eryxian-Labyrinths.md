@@ -449,47 +449,49 @@ Labyrinths that function as matter compilers, creating exotic materials that sho
 ### The Scenario
 Analysis of [Chief of Security Maria Gonzalez report](#threshold-incident). When the maintenance drone emerges at 10:59 from a Doorway it will enter at 11:00, we encounter what I propose calling a **Closed Timelike Curve Amplification Event (CTCAE)**.
 
-### **Mathematical Framework**
+### Mathematical Framework
 
 Consider the drone's worldline in spacetime. In normal spacetime, the worldline follows:
 
-**ds² = -c²dt² + dx² + dy² + dz²**
+`ds² = -c²dt² + dx² + dy² + dz²`
 
 But within the Labyrinth's influence field, we have:
 
-**ds² = -c²dt² + dx² + dy² + dz² + λ(ψ)dtdτ**
+`ds² = -c²dt² + dx² + dy² + dz² + λ(ψ)dtdτ`
 
 Where:
-- λ is the "labyrinth coupling constant" 
+
+- λ is the "labyrinth coupling constant"
 - ψ is the quantum state of the macro-object
 - τ is the proper time within the labyrinth reference frame
 
-### **The Amplification Mechanism**
+### The Amplification Mechanism
 
 The Labyrinth acts as a **Quantum Coherence Amplifier (QCA)**, maintaining quantum superposition at macroscopic scales through:
 
-**|Ψ_macro⟩ = α|sent⟩ + β|not_sent⟩ + γ|duplicate⟩**
+`|Ψ_macro⟩ = α|sent⟩ + β|not_sent⟩ + γ|duplicate⟩`
 
 Where the decoherence time is extended by:
 
-**τ_decoherence = τ_0 × e^(E_labyrinth/kT)**
+`τ_decoherence = τ_0 × e^(E_labyrinth/kT)`
 
 The labyrinth's exotic energy field E_labyrinth prevents wavefunction collapse, allowing macro-superposition.
 
-### **Paradox Resolution Scenarios**
+### Paradox Resolution Scenarios
 
 **Scenario 1: They Decide Not to Send the Drone**
 
 If the team, seeing the emerged drone, decides not to send it:
 
-**|Ψ_paradox⟩ = |drone_exists⟩ ⊗ |drone_never_sent⟩**
+`|Ψ_paradox⟩ = |drone_exists⟩ ⊗ |drone_never_sent⟩`
 
 The labyrinth enforces consistency through **Quantum Causal Enforcement**:
+
 - Reality "splits" locally—the team experiences a quantum amnesia effect
 - The decision to not send becomes probabilistically impossible
 - The drone spontaneously enters the Doorway through quantum tunneling at macro scale
 
-**P(drone_enters) = 1 - e^(-S_labyrinth/ℏ)**
+`P(drone_enters) = 1 - e^(-S_labyrinth/ℏ)`
 
 Where S_labyrinth >> ℏ, making entry virtually certain.
 
@@ -497,45 +499,48 @@ Where S_labyrinth >> ℏ, making entry virtually certain.
 
 When they do send the drone, probability of additional copies:
 
-**P(n_drones) = (λt)^n/n! × e^(-λt)**
+`P(n_drones) = (λt)^n/n! × e^(-λt)`
 
 Following a Poisson distribution where λ is determined by the labyrinth's "temporal flux density."
 
-### **The Improved GR Framework**
+### The Improved GR Framework
 
 I propose the **Labyrinth-Modified Einstein Field Equations**:
 
-**R_μν - ½g_μν R + Λg_μν = (8πG/c⁴)T_μν + L_μν**
+`R_μν - ½g_μν R + Λg_μν = (8πG/c⁴)T_μν + L_μν`
 
 Where L_μν is the **Labyrinth Tensor**, encoding:
+
 - Quantum coherence maintenance fields
 - Temporal curvature amplification
 - Probability density currents
 
 The Labyrinth Tensor has the unique property:
 
-**∇_μ L^μν = J^ν_quantum**
+`∇_μ L^μν = J^ν_quantum`
 
 Where J^ν_quantum represents the flow of quantum information through spacetime.
 
-### **Experimental Predictions**
+### Experimental Predictions
 
 1. **Temporal Echo Effect**: Objects sent through show quantum interference patterns with their past/future selves
 2. **Probability Crystallization**: Repeated use of the same Doorway increases chances of duplicates
 3. **Causal Lockout**: Once a paradox loop begins, it becomes increasingly difficult to break
 
-### **The Three-Drone Possibility**
+### The Three-Drone Possibility
 
 If drone emerges at 10:59, is sent at 11:00, what emerges at 11:01?
 
 The **Quantum Loop Amplitude** gives:
 
-**A_loop = ∫ D[path] e^(iS[path]/ℏ) × F_labyrinth[path]**
+`A_loop = ∫ D[path] e^(iS[path]/ℏ) × F_labyrinth[path]`
 
 This suggests:
+
 - 73% chance: Nothing emerges (loop closes)
 - 24% chance: Original drone emerges again (stable loop)
 - 3% chance: Multiple drones emerge (cascade event)
+
 
 ### **Safety Protocol Recommendations**
 

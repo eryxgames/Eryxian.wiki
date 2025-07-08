@@ -222,6 +222,7 @@ I'm extending my stay. The geometries sang differently today. I think they're cl
 
 ---
 
+## Threshold Incident
 ## **Colony Security Alert - New Eden Settlement**  
 *Chief of Security Maria Gonzalez*  
 *Anomaly Classification: Threshold Gate*
@@ -415,7 +416,7 @@ As one researcher noted: "The Architects didn't just break physics. They gave ph
 
 ## **Quantum Temporal Entanglement: Insights to Labyrinth Paradoxes**
 
-### Threshold incident**
+### Threshold Incident Research
 
 Author: Dr. Rajar Leviian, Exotic Matter and Causality Specialist
 Reporting to: Chief of Security Maria Gonzalez

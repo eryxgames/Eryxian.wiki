@@ -8,7 +8,7 @@
     * [Flora and Fauna](Eryxian-World#flora-and-fauna)
     * [Lifeforms](Eryxian-World#lifeforms)
     * [Labyrinths](Eryxian-Labyrinths)
-
+      * [Labyrinths Research Data](Eryxian-Labyrinths-Research-Data)
 * [Eryxian Astronomy](Astronomy)
     * [Cosmic Framework & Navigation](Astronomy#cosmic-framework--navigation)
     * [Flagship Systems of the Eryxian Universe](Astronomy#flagship-systems-of-the-eryxian-universe)

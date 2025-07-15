@@ -29,6 +29,29 @@ This entry serves as a source for interactive Eryxian Labyrinths research simula
 > Description:
 > <h4>Primary Paradox:</h4><p>Violation of Euclidean geometry and consistent spatial metrics. Manifolds are locally folded, creating impossible connections and volumes.</p><h4>Theoretical Mechanism:</h4><p>A stabilized, microscopic wormhole network or a contained Alcubierre-like metric engineering field. The structure's topology is described by <em>g<sub>μν</sub>(x) ≠ η<sub>μν</sub></em>, where the metric tensor is actively manipulated.</p><h4>Containment Protocol Status:</h4><p>Uncontained. Navigation requires quantum compasses and anchor points outside the affected zone. Standard mapping is useless.</p>
 
+### Labyrinth: Quantum
+*   title: Quantum Labyrinth (Causal Anomaly)
+*   threat: 7
+*   warning: High Risk
+*   variants:
+    *   Déjà Vu Loops: Short, repeating time cycles.
+    *   Chronosynclastic Infundibula: Areas where past, present, and future are perceived simultaneously.
+    *   Stasis Fields: Pockets of frozen time.
+*   scenarios:
+    *   An explorer emerges from the Labyrinth, identical but claiming to be from 20 years in the future, with a dire warning.
+    *   A short, 10-minute loop is trapping a settlement. Each 'reset' the Labyrinth's internal layout changes slightly.
+    *   Objects from the planet's deep past are spontaneously appearing within the anomaly.
+*   threats:
+    *   Rapid aging to death in seconds.
+    *   Being erased from the timeline (retro-causal extinction).
+    *   Mental collapse from experiencing infinite causal loops.
+*   evidence:
+    *   A weapon that is simultaneously rusted and brand new.
+    *   A recording of a conversation that hasn't happened yet.
+    *   A fossilized footprint next to a fresh one from the same boot.
+> Description:
+> <h4>Primary Paradox:</h4><p>Violation of linear time progression and causality. Time is treated as a geometric dimension that can be looped or locally dilated.</p><h4>Theoretical Mechanism:</h4><p>A contained field of exotic matter with negative mass/energy density, generating closed timelike curves (CTCs). Governed by Gödel's rotating universe metric on a local scale.</p><h4>Containment Protocol Status:</h4><p>Partially contained via temporal dampening fields, but causal contamination is a constant risk.</p>
+
 ### Labyrinth: Temporal
 *   title: Temporal Labyrinth (Causal Anomaly)
 *   threat: 7

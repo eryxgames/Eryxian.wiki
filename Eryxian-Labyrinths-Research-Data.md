@@ -1,6 +1,6 @@
 # Interactive Research Simulation Data
 
-This entry serves as a source for interactive Eryxian Labyrinths research simulator ([Eryxian GM testing utilities](https://eryxian.com/Eryxian/)). NOTE: For adding more data keep the rigorous structure.
+This entry serves as a source for interactive Eryxian Labyrinths research simulator ([Eryxian GM testing utilities](https://eryxian.com/Eryxian/), [Eryxian Labyrinths Presentation](https://eryxian.com/Eryxian/eryxian-labyrinths.html)). NOTE: For adding more data keep the rigorous structure.
 
 ---
 <!-- ERYXIAN-LABYRINTHS-DATA-START -->

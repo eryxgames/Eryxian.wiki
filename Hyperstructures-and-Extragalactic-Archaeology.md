@@ -1,4 +1,4 @@
-* **Contents** (*Research fragments on found or presumed hyperstructures*):
+* **Contents** (*Research fragments on found or presumed hyperstructures*), you may also visit interactive [Hyperstructure Observatory](https://eryxian.com/Eryxian/eryxian_hyperstructure_v2.html):
 
   * [The Stellar Gyrotron](Hyperstructures-and-Extragalactic-Archaeology#The-Stellar-Gyrotron)
   * [Stellar Harvester](Hyperstructures-and-Extragalactic-Archaeology#Stellar-Harvester)

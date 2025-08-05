@@ -2,7 +2,7 @@ Welcome to the Eryxian Wiki!
 ![eryxian-world-logo-github-cb](https://github.com/user-attachments/assets/3ce5ba85-18e4-483d-94ff-c4a4d8eb7025)
 
 ***
-[Eryxian Science Talks on Telegram](https://t.me/+tiszM2PilHU3NmI0) | [eryxian.com](https://eryxian.com/)
+[Eryxian Science Talks on Telegram](https://t.me/+tiszM2PilHU3NmI0) | [Interactive Utilities (Experimental)](https://eryxian.com/Eryxian) | [eryxian.com](https://eryxian.com/)
 
 > Note: The terms "Eryxian Universe" is used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia star system ("Eryxian World") itself or Eryxian card game and RPG storyline
 

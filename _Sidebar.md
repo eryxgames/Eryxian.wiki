@@ -74,6 +74,7 @@
 
 * [Cargo Haulers and Other Networks](Cargo-Haulers-Networks)
     * [Humans Exploring Universe](Humans-in-Universe)
+        * [Human History in Eryxian](Human-History-in-Eryxian)
     * [Intergalactic Industry](Cargo-Industry)
     * [Human Enterprises](Human-Enterprises)
     * [Cargo Haulers of Other Factions](Cargo-Haulers-Factions)

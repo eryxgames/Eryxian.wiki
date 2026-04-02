@@ -79,6 +79,7 @@
     * [Human Enterprises](Human-Enterprises)
     * [Solarians and Other Powers](Solarians)
     * [Cargo Haulers of Other Factions](Cargo-Haulers-Factions)
+    * [Data Breakers and Computer Factions](Computer-Factions)    
     * [Measures and Units](Measures-and-Units)
     * [Linguistics and Vernacular](Eryxian-Linguistics-and-Vernacular)
 

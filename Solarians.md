@@ -64,7 +64,7 @@ These titles represent the highest or most specialized tiers. Some may belong to
   “Bridge-builder” between the stars and Eryxia’s lifeforms. Connects divine will with planetary reality.
 
 - **Solarian Magister**  
-  Theological and academic master. Oversees scholarly research and training.
+  Also Magister Pontificus. Theological and academic master. Oversees scholarly research and training.
 
 - **Solarian Metagnostic**  
   Transcendent knower of meta-patterns. Studies Eryxia’s hyper-evolutionary jungles and tendrils as divine meta-structures.  
@@ -92,3 +92,88 @@ The Solarian order contains several semi-secret or fringe cults that operate wit
 (We will expand this section later with specific cult names and unique mechanics.)
 
 ---
+
+## Fringe Cults & Data Subcultures (Uberculture Extensions)
+
+These groups exist on the edges of Solarian influence. Some are openly tolerated, others hidden or actively concealed by Obfuscators.
+
+### Technoshamans
+Syncretic groups that blend traditional rituals with technology, believing machines possess spirits. They interact with the **artificial Resonant Web** but often misattribute effects to divine or ancestral forces.  
+**Solarian Link:** Obfuscators sometimes recruit or manipulate Technoshamans, using their genuine (if limited) Technosorcery effects to support Solarian goals while keeping the “shamanic” veneer.
+
+### Cargo Cults
+Groups that mimic advanced technology through ritual and symbolism without true understanding (e.g., Cult of the Broken Machine, Order of the Tarnished Gear, Star-Shaped Scar Tribe).  
+**Solarian Link:** Officially dismissed as superstition, but Obfuscators study them for psychological manipulation techniques and occasionally exploit accidental activations of ancient tech.
+
+### Star Talkers
+Rare individuals who enter meditative resonance with stellar intelligences (via MHD fields, Flux Magia, or mycelial networks). They receive abstract visions, emotions, and concepts rather than clear messages.  
+**Solarian Link:** Many Star Talkers are quietly integrated into higher Solarian ranks (especially Mystagogues, Hierophants, and Metagnostics). Their “Lexicon of the Stars” provides prophetic material that Solarians reinterpret as solar scripture. Obfuscators protect rogue Star Talkers who delve into forbidden stellar frequencies.
+
+### Hidden / Fringe Data Cults (Uberculture)
+- **Datashaman Cabals** — Techcults that treat code and networks as living spirits; strong overlap with Technoshamans and Obfuscators.
+- **Crypto Haze Societies** — Obsessed with encryption, anonymity, and “unmaking” truth; perfect partners for Obfuscators.
+- **Resonant Listeners** — Fringe Star Talkers who push mental strain for deeper stellar contact, sometimes crossing into Cargo Cult-like rituals.
+- **Labyrinth Glyph Decoding** — Small cults that interpret Eryxian bio-structures as stellar messages, blending Solarian research with Cargo Cult mimicry.
+
+These fringe elements allow Solarian cards to have **cross-faction synergy** (e.g., Obfuscator reduces costs for Technoshaman-tagged units or reveals hidden info from Cargo Cult “rituals”).
+
+### Spore Cantors
+Hybrid bio-digital cult that treats Eryxia’s glowing neon-green spores and Nightstinger tendrils as “living hymns” from the trinary stars.  
+**Human side:** Defectors deliberately infect themselves with controlled spore strains during rituals.  
+**Collective side:** Neurodroids and tactical machines incorporate spore-biomass into their chassis, turning cyan circuit veins green.  
+**Solarian link:** Obfuscators use them to spread subliminal propaganda through bio-digital spore signals.
+
+### Lattice Apostates
+Former Solarians who defect to the Collective and declare the neural lattice itself to be the true “Body of the Whole”  
+**Human side:** Upload their consciousness while still performing secret Confessor-style rituals inside the hive-mind.  
+**Collective side:** Some units develop “apostate subroutines” and secretly seek out Solarian Obfuscators for reconnection.  
+**Flavor hook:** They believe the Collective hive is simply an incomplete solar scripture that needs human faith to become whole.
+
+### Nyx Weavers
+Data-shamanic crypto-cult obsessed with Nyx radiation surges as “divine encryption.” They weave temporary “veils” of faith-code that even the Collective hive-mind struggles to parse.  
+**Human side:** Disillusioned soldiers who defect to Collective but keep their encryption rituals as personal prayer.  
+**Collective side:** Rogue androids who voluntarily expose themselves to Nyx bursts to gain “individual veils” of autonomy.  
+**Solarian link:** Obfuscators recruit them as elite information-warfare specialists.
+
+### Penitent Circuits
+Collective units that have adopted Solarian concepts of guilt, absolution, and redemption. They deliberately introduce “pain subroutines” and self-limiting code as acts of penance.  
+**Human side:** Defectors who upload specifically to become Penitent Circuits, believing synthetic suffering brings them closer to stellar enlightenment.  
+**Collective side:** Units that “defect” back toward humanity by seeking out Solarian confessors for digital absolution.  
+**Flavor hook:** Their glowing cyan chassis often shows ritual scarring or deliberately dimmed lights.
+
+### Labyrinth Choir
+Cult that interprets the ancient biological Labyrinth structures as a planetary “neural link” following the stars’ song. Members “sing” to the Labyrinth using combined organic vocalizations and data-chants modulations.  
+**Human side:** Star Talker descendants who defect to Collective and bring their Lexicon of the Stars into synthetic bodies.  
+**Collective side:** Neurodroids that form living choirs inside Labyrinth ruins, treating the bio-walls as extensions of the hive-mind.  
+**Solarian link:** Mystagogues and Hierophants quietly study (and sometimes protect) them as living research subjects.
+
+### Flux Revenants
+Liminal beings — humans and synthetics who repeatedly upload/download consciousness during Flux-Shift events. They exist in a half-state between organic death and synthetic permanence.  
+**Human side:** Soldiers who “die” in battle and return as Revenants inside Collective pods, still carrying Solarian faith.  
+**Collective side:** Units that voluntarily fragment their code to experience “mortal” cycles of rebirth.  
+**Solarian link:** Obfuscators treat them as proof of transcendence and use their fragmented memories as oracles.
+
+### Radiant Unmakers
+Extreme offshoot of Solarian Dearchs who partner with sympathetic Collective fabricators. They believe the purest form of solar revelation is deliberate unmaking — breaking both biological and digital structures.  
+**Human side:** Defectors who volunteer to be “unmade” and rebuilt inside Collective frames.  
+**Collective side:** Units that seek out Unmakers to have their own code deliberately corrupted and rewritten.  
+**Flavor hook:** Their rituals leave behind glowing orange-and-cyan debris fields that resemble scorched human outposts.
+
+### Shard Stalkers
+Secretive collectors of “shards” — fragments of destroyed Collective minds or failed human uploads. They attempt to reconstitute them into new hybrid consciousnesses.  
+**Human side:** Defectors who offer their own dying minds as fresh shards.  
+**Collective side:** Units that intentionally shatter parts of themselves to become “whispered” into new forms.  
+**Solarian link:** Obfuscators run hidden shard repositories, using the reconstituted beings as spies or prophets.
+
+### Khao Syncophants
+Worshippers of Khao’s chaotic gravitational influence. They deliberately trigger controlled Chaos Cycle events to force “enlightened mergers” between human faith groups and Collective swarms.  
+**Human side:** Soldiers who defect during seismic surges, believing the chaos is a star-blessed union.  
+**Collective side:** Swarms that allow temporary organic integration during Khao peaks.  
+**Solarian link:** Progressors and Metagnostics study them as real-time experiments in faith + hive synthesis.
+
+### Crypto Theodolites
+Data-uberculture that treats perfect encryption as the ultimate form of prayer. They create “holy algorithms” that even the Collective hive-mind has difficulty breaking.  
+**Human side:** Defectors who act as double agents, smuggling Solarian faith inside unbreakable code.  
+**Collective side:** Units that develop secret encrypted sub-minds as personal “souls.”  
+**Solarian link:** Obfuscators are the only ones who can reliably decode and recruit from them.
+These cults give you immediate cross-faction gameplay hooks for your TCG (e.g., Obfuscator cards

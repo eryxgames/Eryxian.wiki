@@ -72,7 +72,7 @@ The Sigma exosuit represents a significant advancement in military technology, b
     *   Demolitions
     *   Heavy Weaponry
     *   Xenowarfare (dealing with Eryxian creatures)
-*   **Genetic Enhancements (Elite Units):** Some elite Exosoldier units, particularly within the Stellar Concorde and allegedly Solarians, receive genetic enhancements to improve their strength, endurance, reflexes, and resistance to toxins and radiation. This is a closely guarded secret within the TAM.
+*   **Genetic Enhancements (Elite Units):** Some elite Exosoldier units, particularly within the Stellar Concorde and allegedly [Solarians](Solarians), receive genetic enhancements to improve their strength, endurance, reflexes, and resistance to toxins and radiation. This is a closely guarded secret within the TAM.
 *   **Neural Interfaces:** Advanced neural interfaces are becoming increasingly common, allowing for direct control of the exosuit and weapons systems, as well as enhanced information processing and reaction times. However, these interfaces are not without risks, and some soldiers experience psychological side effects.
 
 **7. Variants:**

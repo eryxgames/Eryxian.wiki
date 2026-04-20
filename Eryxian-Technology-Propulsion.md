@@ -83,86 +83,87 @@ This system stays rigorously within known (or plausibly extrapolatable) physics 
 
 Quantised Inertia gives the base inertial-mass modification in the instantaneous rest frame:
 
-\[
+$$
 \frac{m_i}{m} = 1 - \frac{2c^2}{|a|\Theta}
-\]
+$$
 
-where \(\Theta \approx 8.8 \times 10^{26}\) m is the cosmic horizon scale (co-moving diameter), and \(|a|\) is the proper acceleration relative to the vacuum reference frame. Inertia collapses (\(m_i \to 0\)) when \(|a| \to a_{\rm min} = 2c^2 / \Theta \approx 6.7 \times 10^{-10}\) m s⁻².
+where $$\Theta \approx 8.8 \times 10^{26}$$ m is the cosmic horizon scale (co-moving diameter), and $$|a|$$ is the proper acceleration relative to the vacuum reference frame. Inertia collapses $$(m_i \to 0$$) when $$|a| \to a_{\rm min} = 2c^2 / \Theta \approx 6.7 \times 10^{-10}$$ m s⁻².
 
-At **relativistic bulk velocity** \(\beta = v/c\), the Unruh radiation (which supplies the inertial “push”) is anisotropically Doppler-boosted. In the forward direction the effective frequency (and therefore the pressure imbalance) is multiplied by the relativistic Doppler factor \(\approx \gamma (1 + \beta) \approx 2\gamma\) for \(\beta \to 1\). The effective forward acceleration felt by the vacuum fluctuations therefore becomes
 
-\[
+At **relativistic bulk velocity** $$\beta = v/c$$, the Unruh radiation (which supplies the inertial “push”) is anisotropically Doppler-boosted. In the forward direction the effective frequency (and therefore the pressure imbalance) is multiplied by the relativistic Doppler factor $$\approx \gamma (1 + \beta) \approx 2\gamma$$ for $$\beta \to 1$$. The effective forward acceleration felt by the vacuum fluctuations therefore becomes
+
+$$
 a_{\rm eff, forward} \approx a_{\rm drive} \cdot \gamma^2
-\]
+$$
 
-(standard relativistic transformation of 4-acceleration projected along the boost plus Doppler weighting of the ZPF spectrum). The drive’s superconducting/metamaterial cavity is engineered to produce a local proper acceleration \(a_{\rm drive}\) (tunable, typically 10–1000 m s⁻² for crew comfort or military probes). The **Bekkenheim resonance** (full forward inertia collapse allowing the quantum “slip”) occurs when
+(standard relativistic transformation of 4-acceleration projected along the boost plus Doppler weighting of the ZPF spectrum). The drive’s superconducting/metamaterial cavity is engineered to produce a local proper acceleration $$a_{\rm drive}$$ (tunable, typically 10–1000 m s⁻² for crew comfort or military probes). The **Bekkenheim resonance** (full forward inertia collapse allowing the quantum “slip”) occurs when
 
-\[
+$$
 a_{\rm eff, forward} = \frac{2c^2}{\Theta} \quad \Rightarrow \quad \gamma_{\rm HS}^2 \approx \frac{2c^2}{a_{\rm drive} \Theta}
-\]
+$$
 
-Solving for the critical velocity (Helmholtz–Steinmetz ratio) at high \(\gamma\):
+Solving for the critical velocity (Helmholtz–Steinmetz ratio) at high $$\gamma$$:
 
-\[
+$$
 \beta_{\rm HS} \approx 1 - \frac{1}{2\gamma_{\rm HS}^2} \approx 1 - \frac{a_{\rm drive} \Theta}{4c^2}
-\]
+$$
 
-For a typical military probe cavity (\(a_{\rm drive} = 100\) m s⁻²) this gives \(\gamma_{\rm HS} \approx 2 \times 10^5\), so
+For a typical military probe cavity ($$a_{\rm drive} = 100$$ m s⁻²) this gives $$\gamma_{\rm HS} \approx 2 \times 10^5$$, so
 
-\[
+$$
 \beta_{\rm HS} \approx 0.9999999999875 \quad (1 - \beta_{\rm HS} \approx 1.25 \times 10^{-11})
-\]
+$$
 
-Civilian luxury liners might run gentler \(a_{\rm drive} = 1\) g \(\approx 10\) m s⁻² → \(\gamma_{\rm HS} \approx 6 \times 10^5\), \(\beta_{\rm HS}\) even closer to 1. The exact value is also cavity-Q-tuned (plasma-frequency resonance + dynamical Casimir pumping), so engineering sets the final digit after the 9s.
+Civilian luxury liners might run gentler $$a_{\rm drive} = 1$$ g $$\approx 10$$ m s⁻² → $$\gamma_{\rm HS} \approx 6 \times 10^5$$, $$\beta_{\rm HS}$$ even closer to 1. The exact value is also cavity-Q-tuned (plasma-frequency resonance + dynamical Casimir pumping), so engineering sets the final digit after the 9s.
 
 **Sample jump calculation — feasibility, times, energy**
 
-Assume a 1000-tonne (\(m_0 = 10^6\) kg) military probe or luxury courier. Constant proper acceleration \(\alpha = 10\) m s⁻² (≈1 g, comfortable for crew). Target \(\gamma = 1000\) (a conservative \(\beta \approx 0.9999995\); real \(\beta_{\rm HS}\) is higher but the scaling is identical).
+Assume a 1000-tonne $$(m_0 = 10^6$$ kg) military probe or luxury courier. Constant proper acceleration $$\alpha = 10$$ m s⁻² (≈1 g, comfortable for crew). Target $$\gamma = 1000$$ (a conservative $$\beta \approx 0.9999995$$; real $$\beta_{\rm HS}$$ is higher but the scaling is identical).
 
-Relativistic rocket equations (constant proper \(\alpha\)):
+Relativistic rocket equations (constant proper $$\alpha$$):
 
-\[
+$$
 \gamma = \cosh\phi, \quad \beta = \tanh\phi, \quad \phi = \frac{\alpha \tau}{c}
-\]
+$$
 
-\[
+$$
 t_{\rm lab} = \frac{c}{\alpha} \sinh\phi, \quad d_{\rm accel} = \frac{c^2}{\alpha} (\cosh\phi - 1)
-\]
+$$
 
 Computed values:
-- Proper time to reach \(\gamma = 1000\): \(\tau_{\rm accel} \approx 7.36\) years  
-- Lab-frame time for acceleration phase: \(t_{\rm lab} \approx 968\) years  
-- Distance covered *while accelerating*: \(\approx 967\) light-years  
+- Proper time to reach $$\gamma = 1000$$: $$\tau_{\rm accel} \approx 7.36$$ years  
+- Lab-frame time for acceleration phase: $$t_{\rm lab} \approx 968$$ years  
+- Distance covered *while accelerating*: $$\approx 967$$ light-years  
 
 Symmetric deceleration phase is identical. The **Dharr Santor jump itself** is effectively instantaneous in proper time (the coherence window is set by the Bekenstein bound). Total crew-experienced maneuver time for a ~2000 ly effective displacement (accel + jump + decel) is therefore ~15 years ship time, while centuries pass outside. The jump replaces the long relativistic-coast phase entirely.
 
 **Energy budget** (ideal case, photon rocket or perfect antimatter drive):
 
-Rest energy \(E_0 = m_0 c^2 \approx 9 \times 10^{22}\) J  
-Total energy at \(\gamma = 1000\): \(E = \gamma E_0 \approx 9 \times 10^{25}\) J  
-Kinetic energy invested: \((\gamma - 1)E_0 \approx 9 \times 10^{25}\) J  
+Rest energy $$E_0 = m_0 c^2 \approx 9 \times 10^{22}$$ J  
+Total energy at $$\gamma = 1000$$: $$E = \gamma E_0 \approx 9 \times 10^{25}$$ J  
+Kinetic energy invested: $$(\gamma - 1)E_0 \approx 9 \times 10^{25}$$ J  
 
-That is roughly 2 million times humanity’s current annual primary energy production — feasible only for military/black-budget projects or trillionaire megacorps with vacuum-energy extraction or zero-point harvesting tech (even if the vast ratio of the energy cost is nullified by temporal dampening combustion or vector desintegrators in some propulsion systems). Over-use also produces Unruh thermal bath \(T_{\rm Unruh} \approx \frac{\hbar \alpha}{2\pi k_B c} \approx 4 \times 10^{-20}\) K at 1 g, but the cavity fields amplify it locally; crews need heavy shielding or the drive bay becomes a plasma furnace.
+That is roughly 2 million times humanity’s current annual primary energy production — feasible only for military/black-budget projects or trillionaire megacorps with vacuum-energy extraction or zero-point harvesting tech (even if the vast ratio of the energy cost is nullified by temporal dampening combustion or vector desintegrators in some propulsion systems). Over-use also produces Unruh thermal bath $$T_{\rm Unruh} \approx \frac{\hbar \alpha}{2\pi k_B c} \approx 4 \times 10^{-20}$$ K at 1 g, but the cavity fields amplify it locally; crews need heavy shielding or the drive bay becomes a plasma furnace.
 
 **Bekenstein-bound limit on jump coherence**
 
-The maximum coherent displacement \(\Delta x\) before vacuum decoherence is bounded by the information capacity of the ship:
+The maximum coherent displacement $$\Delta x$$ before vacuum decoherence is bounded by the information capacity of the ship:
 
-\[
+$$
 \frac{S}{k_B} \leq \frac{2\pi R E}{\hbar c}
-\]
+$$
 
-(\(R \approx 10\) m ship radius, \(E = \gamma m_0 c^2\)). This gives ~10⁵⁰–10⁶⁰ bits of allowable phase-space information for \(\gamma \gtrsim 10^3\) — enough for a macroscopic object to maintain coherence over thousands of light-years. Beyond that the drive simply fails or the ship emerges as a hot plasma (practical safety limit).
+$$(R \approx 10$$ m ship radius, $$E = \gamma m_0 c^2$$). This gives ~10⁵⁰–10⁶⁰ bits of allowable phase-space information for $$\gamma \gtrsim 10^3$$ — enough for a macroscopic object to maintain coherence over thousands of light-years. Beyond that the drive simply fails or the ship emerges as a hot plasma (practical safety limit).
 
 **Gravitational-wave jet geometry (correct relativistic calculation)**
 
-The sudden drop in effective inertial mass + position shift is a violent, non-spherical change in the ship’s stress-energy tensor — a strong quadrupole (and higher) moment. In GR this radiates a burst of gravitational waves. Because the event occurs at ultra-relativistic \(\gamma\), the radiation is **beamed forward into a narrow cone** of opening angle
+The sudden drop in effective inertial mass + position shift is a violent, non-spherical change in the ship’s stress-energy tensor — a strong quadrupole (and higher) moment. In GR this radiates a burst of gravitational waves. Because the event occurs at ultra-relativistic $$\gamma$$, the radiation is **beamed forward into a narrow cone** of opening angle
 
-\[
+$$
 \theta \approx \frac{1}{\gamma} \quad (\text{or } \approx \frac{1}{\gamma(1+\beta)} \text{ for the exact Doppler factor})
-\]
+$$
 
-For \(\gamma = 1000\), \(\theta \approx 0.057^\circ\) — an extremely tight, pencil-like GW jet exactly along the velocity vector, exactly analogous to the relativistic jets in microquasars or GRBs. In a dense medium (nebula, atmosphere) the GW couples via relativistic Kelvin-Helmholtz instability at the drive sheath, producing the audible “sonic boom.”
+For $$\gamma = 1000$$, $$\theta \approx 0.057^\circ$$ — an extremely tight, pencil-like GW jet exactly along the velocity vector, exactly analogous to the relativistic jets in microquasars or GRBs. In a dense medium (nebula, atmosphere) the GW couples via relativistic Kelvin-Helmholtz instability at the drive sheath, producing the audible “sonic boom.”
 
 > *"The drive generates heat proportional to the square of the proper acceleration. The crew generates complaints proportional to the cube. We have solved the engineering problem. The command problem remains open."*
 >
@@ -179,9 +180,9 @@ For \(\gamma = 1000\), \(\theta \approx 0.057^\circ\) — an extremely tight, pe
 
 The Bekenstein bound is the fundamental information-theoretic limit on how much entropy (or equivalently, distinguishable quantum information) a physical system of energy *E* and radius *R* can contain without collapsing into a black hole:
 
-\[
+$$
 \frac{S}{k_B} \leq \frac{2\pi R E}{\hbar c}
-\]
+$$
 
 In the relativistic jump context, we apply this directly to the boosted ship:  
 - *R* = ship’s circumscribing radius (≈ 10 m for our 1000-tonne probe example)  
@@ -189,24 +190,24 @@ In the relativistic jump context, we apply this directly to the boosted ship:
 
 This gives the *maximum* information capacity *I* (in bits) the ship’s quantum state can support while remaining coherent:
 
-\[
+$$
 I \leq \frac{2\pi R E}{\hbar c \ln 2}
-\]
+$$
 
-**Numerical evaluation for the example ship** (\(m_0 = 10^6\) kg, \(\gamma = 1000\), \(R = 10\) m):  
-- Rest energy \(m_0 c^2 \approx 9 \times 10^{22}\) J  
-- Total energy \(E \approx 9 \times 10^{25}\) J  
-- \(\hbar c \approx 3.16 \times 10^{-26}\) J m  
-- \(\frac{S}{k_B} \approx 1.786 \times 10^{53}\)  
-- \(I \approx 2.58 \times 10^{53}\) bits  
+**Numerical evaluation for the example ship** $$(m_0 = 10^6$$ kg, $$\gamma = 1000$$, $$R = 10$$ m):  
+- Rest energy $$m_0 c^2 \approx 9 \times 10^{22}$$ J  
+- Total energy $$E \approx 9 \times 10^{25}$$ J  
+- $$\hbar c \approx 3.16 \times 10^{-26}$$ J m  
+- $$\frac{S}{k_B} \approx 1.786 \times 10^{53}$$  
+- $$I \approx 2.58 \times 10^{53}$$ bits  
 
 This is an *astronomically* large information capacity — far more than needed to specify every quantum degree of freedom of every atom in the ship, plus enormous redundancy for error correction. In the Dharr Santor model, the “jump-distance formula” therefore becomes:
 
-\[
+$$
 \Delta x_{\max} \approx c \cdot \tau_{\rm coherence}
-\]
+$$
 
-where \(\tau_{\rm coherence}\) is the lab-frame duration the vacuum resonance can be maintained before cumulative phase errors (from Unruh radiation, cavity Q-factor drift, or higher-order quantum-gravity corrections) force a drive cooldown. The Bekenstein capacity itself imposes **no practical upper limit** below galactic scales; it simply confirms that a macroscopic object can remain fully coherent while its centre-of-mass wavefunction slips forward by thousands of light-years in the lab frame. Engineering reality caps safe jumps at roughly few × 10³ – 10⁴ ly per cycle (resonance stability + fuel budget).
+where $$\tau_{\rm coherence}$$ is the lab-frame duration the vacuum resonance can be maintained before cumulative phase errors (from Unruh radiation, cavity Q-factor drift, or higher-order quantum-gravity corrections) force a drive cooldown. The Bekenstein capacity itself imposes **no practical upper limit** below galactic scales; it simply confirms that a macroscopic object can remain fully coherent while its centre-of-mass wavefunction slips forward by thousands of light-years in the lab frame. Engineering reality caps safe jumps at roughly few × 10³ – 10⁴ ly per cycle (resonance stability + fuel budget).
 
 **Scientific & lore insights from the visualisation & formula**
 - The GW burst is **instantaneous in proper time** but appears as a short, intense flash in the lab frame because of relativistic beaming. Observers far off-axis see almost nothing until the jet sweeps across their line of sight.

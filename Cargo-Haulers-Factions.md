@@ -1,4 +1,53 @@
-# Cargo Haulers of Other Factions: A Motley Fleet
+## THE HAULER DYNASTIES — THE LOOP
+
+Before the factions, because everything else runs on top of this.
+
+Sublight cargo haulers operate on timescales that shatter linear genealogy. A hauling house that has been running the same route for five generations has family members distributed across relativistic time — some aged by the journey, some aged by staying behind, none of them occupying the same experiential timeline. The result is what hauler culture calls **the Loop**: a family structure where seniority, inheritance, and authority cannot be determined by birth order, age, or even direct biological relationship in any conventional sense.
+
+The hauler houses responded to the Loop not by solving it but by **ritualizing it** — building family governance structures that explicitly acknowledge the paradox and work around it through contract, reputation, and cargo-share rather than bloodline logic.
+
+---
+
+### THE ROCKWARDENS
+**Type:** Mining and heavy cargo dynasty — the oldest continuous hauler house with confirmed Eryxian system presence
+**Ironic register:** *The family that owns the rocks and argues about who owns which cousin*
+
+The Rockwardens began as an asteroid mining cooperative that formalized into a family compact across four generations of sublight transit. At any given time, the Rockwarden family contains members from at least three incompatible relativistic timelines, none of whom agree on who the current patriarch is because the last three patriarchs are all still alive and in their mid-fifties.
+
+The current governance structure is a **Council of Captains** — every ship captain in the family compact has a vote, weighted by cargo tonnage under active contract. This is theoretically meritocratic. In practice, the two oldest ships have been under contract so long that their captains hold a combined 61% of voting weight and have been deadlocked on the same inheritance dispute for eleven years. The ships are called *Stonewright* and *Deepcourse*. The captains haven't spoken directly since the dispute began. They communicate through cargo manifests with pointed notation.
+
+**Key character — MARET ROCKWARDEN:** Third-generation captain of *Stonewright*, chronologically 54 but biologically 38 due to transit time. Her eldest son is biologically older than she is and extremely uncomfortable about it. She finds this less interesting than the asteroid survey she's currently running and has declined to discuss it in three separate formal family proceedings. She owes TAM a significant favor from the Ashgate resupply incident and owes the Stellar Concord significantly more from something she won't document. She is currently the most useful person in the Eryxian system to know and the most expensive.
+
+**Locations:** The Rockwardens maintain **Cairn Ridge Depot** under a service contract with TAM that technically expired two seasons ago and neither party has addressed. Their primary independent installation is **Stonewright Station** — a carved asteroid facility at the system's inner belt margin, neutral territory, known for the most reliable parts supply within three transit weeks and the worst food anywhere in the system. The food has been the same since the station was founded. The Rockwardens consider this a point of pride.
+
+---
+
+### THE COMPACT
+**Type:** Passenger and mixed cargo hauler — the second-tier hauler house, specializing in colony transfer and population movement
+**Ironic register:** *The people who move people, who have forgotten what it means to stay anywhere*
+
+The Compact operates the colony transfer haulers — the enormous slow ships that carry settler populations between systems on journeys of decades. Their crews are born on the ships, age on the ships, and in many cases die on the ships before the destination is reached. Their children carry on. The ships carry on.
+
+The Compact culture has developed a distinct psychology around impermanence — they call it **the Transit Mind**, a cognitive orientation in which no location is considered permanent, no relationship is expected to survive a jump, and no situation is assumed to continue beyond the next waypoint. This makes line personnel exceptionally adaptable and extremely difficult to build long-term alliances with. 
+
+**The genealogical consequence:** line passenger manifests from three generations ago contain the names of people whose descendants are now line crew. The original passengers became the crew because the destination never quite worked out and the ship kept going. Nobody formally decided this. It accumulated. The Compact is currently carrying approximately 4,000 people who are technically paying passengers on journeys to destinations that no longer exist as specified in the original contract. 
+
+**Key character — OELG DYS:** The Compact lines route coordinator, born mid-transit between two systems nobody remembers the names of anymore. Age is a number he finds conceptually interesting but personally irrelevant. He coordinates passenger manifests across eleven active haulers and knows, with uncomfortable precision, which passengers have been on board long enough to have legal cases for permanent residency under three different jurisdictional frameworks. He uses this knowledge carefully and very rarely. He is currently managing a situation on the *Pale Covenant* hauler that he has described to nobody as a situation, but which involves a passenger who arrived as an infant forty years ago and is now the most technically qualified navigator on board, which was not anticipated in the original transit contract.
+
+**Locations:** The Compact doesn't own territory in the conventional sense. Their locations are ships. The notable ones: ***Pale Covenant*** — a colony transfer hauler now in its third generation of transit, currently running a modified route nobody originally specified; ***The Gradual*** — a Compact depot station in the system's outer approach corridor, the last waypoint before inner-system access, where every ship stops and where information about every faction's movements concentrates, because information is the one cargo nobody declares on a manifest.
+
+---
+
+Cargo Hauler families often use name structure showing their bloodline or property assignments.
+
+**CONT** functions as primary cryptonobility marker — not a feudal title but a **compact designation**, short for *Concordant* in formal Stellar Concord usage, but understood colloquially as simply *old money with a charter*. It precedes the personal name as a rank marker.
+
+In Eryxian usage, GRAB is the title held by the senior captain of a hauler dynasty house — it signals not investment wealth but **operational command lineage**. A GRAB has commanded ships. A CONT has funded them. The distinction is socially loaded and occasionally violent.
+
+---
+
+
+# Blue Collar Cargo Haulers of Other Factions: A Motley Fleet
 
 While human endeavors, from the corporate fleets of the [Terran Ascendancy Mandate (TAM)](Terran--Mandate) to the cobbled-together vessels of the [Fractured Humanity Conglomerate (FHC)](Humanity-Conglomerate), form a significant portion of interstellar commerce as displayed in Eryxian games, they are by no means the only entities plying the trade routes. The Eryxian Universe is home to a multitude of species and polities, each with unique philosophies, technologies, and approaches to the challenges of cargo hauling.
 

@@ -1,6 +1,6 @@
 ## Propulsion Systems
 
-Travel within the Eryxian and Gordian universe is achieved through a variety of propulsion systems, categorized by their operational range: orbital (atmospheric), interplanetary (within a solar system) and interstellar (between stars). Intergalactic travel utilizes specialized, highly advanced speculative technologies.
+Travel within the Eryxian and Gordian universe is achieved through a variety of propulsion systems, categorized by their operational range: orbital (atmospheric), interplanetary (within a solar system) and interstellar (between stars). Intergalactic travel utilizes specialized, [highly advanced speculative technologies](Eryxian-Technology-Propulsion).
 
 **Interplanetary Propulsion (Within a Solar System):**
 

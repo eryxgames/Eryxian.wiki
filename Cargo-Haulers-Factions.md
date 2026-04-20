@@ -2,7 +2,7 @@
 
 While human endeavors, from the corporate fleets of the [Terran Ascendancy Mandate (TAM)](Terran--Mandate) to the cobbled-together vessels of the [Fractured Humanity Conglomerate (FHC)](Humanity-Conglomerate), form a significant portion of interstellar commerce as displayed in Eryxian games, they are by no means the only entities plying the trade routes. The Eryxian Universe is home to a multitude of species and polities, each with unique philosophies, technologies, and approaches to the challenges of cargo hauling.
 
-This section delves into how some of these other factions engage in interstellar transport, highlighting their distinct methods and the specialized roles they might play within the galactic economy or their own spheres of influence.
+This section delves into how some of these other factions engage in [interstellar transport](Eryxian-Technology-Propulsion), highlighting their distinct methods and the specialized roles they might play within the galactic economy or their own spheres of influence.
 
 ---
 

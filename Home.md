@@ -28,6 +28,10 @@ Eryxia itself is a testament to the resilience and adaptability of life. This vi
 *   **Constrained Existence:** A dense, layered atmosphere confines breathable conditions for humanoids to a specific altitude range, shaping the planet's ecosystems and civilizations.
 *   **Hidden Depths:** Vast plankton oceans conceal deep-sea volcanic activity and chemosynthetic life, hinting at secrets yet to be uncovered.
 
+
+![Eryxian Eryxia Planet Scan](images/eryxia-scan-orbit_512.png)
+
+
 ## Eryxian Civilizations: Across Space and Time
 
 The Eryxian universe is not limited to a single planet. It's a vast canvas where civilizations rise and fall, leaving behind echoes of their existence across space and time, *stretching from the familiar corners of the galaxy to the cosmic microwave background radiation horizon and beyond*. This setting explores:

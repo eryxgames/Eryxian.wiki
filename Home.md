@@ -32,6 +32,48 @@ Eryxia itself is a testament to the resilience and adaptability of life. This vi
 ![Eryxian Eryxia Planet Scan](images/eryxia-scan-orbit_512.png)
 
 
+# Main Human/Augmented/Synthetic Factions (TCG, TTRPG)
+
+## TERRAN ASCENDANCY MANDATE (TAM)
+
+*Expeditionary, militarized, and functional, they often wield effective but slightly anachronistic tactical and technical equipment. Their personnel are economically expendable to those who do not deploy with them.*
+
+---
+
+### THE INTERNAL STRUCTURE — WHAT TAM ACTUALLY IS
+
+TAM presents as a unified military-colonial authority. It embodies a ruthless, militaristic approach to expansion and exploitation, with weaponized xenotech as a distinguishing capability. What it actually is beneath the presentation is a **permanently expeditionary force that has lost reliable contact with whatever mandate originally authorized it**, now sustaining itself through resource extraction, local alliances, and the psychological momentum of institutional identity.
+
+The TAM soldiers on Eryxia don't know if TAM HEXET Central still exists in the form that dispatched them. The communications lag from sublight transit means their last confirmed orders are years old. They operate on the last confirmed directive plus field interpretation, which is a polite way of saying they do what their local command structure tells them and file reports they're not sure anyone reads. They are often instructed by Stellar Concord officials or manipulated by Solarian agents.
+
+This creates a distinctive behavioral signature: TAM personnel are simultaneously **over-disciplined** (following procedure precisely because the procedure is all they have) and **under-supervised** (because nobody is actually checking). The combination produces a culture of rigid compliance at the command level and extraordinary latitude at the field level, with nothing reliable connecting the two.
+
+## STELLAR CONCORD / ERYX INITIATIVE
+
+*The brain behind the ERYX operation. Neo-oligarch-controlled. Excellent equipment. Unclear goals. Presents as benevolent with a consistency that becomes its own kind of menace.*
+
+---
+
+### THE INTERNAL STRUCTURE — WHAT THE CONCORD ACTUALLY IS
+
+The Stellar Concord represents a benevolent dystopia, focusing on control and manipulation. Its biological twist is a subtle negative side effect of genetic engineering and neural conditioning — reduced capacity for empathy, creativity, or independent thought, presented as emotional stability.
+
+The Concord funds TAM, funds ERYX Initiative research, funds the Solarians’ presence, and funds several hauler routes through the system under contracts that look like commerce and function like intelligence networks.
+
+Concord personnel are distinguishable from TAM in every visible way — better equipment, quieter confidence, a quality of listening that is either genuine interest or sophisticated intelligence gathering, and nobody can tell which. Their neural conditioning produces people who are calm in situations that should produce fear, helpful in ways that don’t quite ask for reciprocation, and consistently, slightly wrong about what other people are feeling.
+
+Where the Collective’s crisis is **architectural incompatibility between generations of machine intelligence**, the human crisis is **biological incompatibility between generations of people who no longer share a common reference point for what being human means**.
+
+## THE COLLECTIVE / MACHINE ASCENDANCY
+
+*The thing that replaced the thing that was supposed to fix the thing. The original Collective network architects decided the blueprints were suggestions.*
+
+The Collective is a joined synthetic-life faction that appropriates the joined interests of AI, sentient beings, and intelligent machines throughout the universe. Although presented as a uniform, homogeneous hive mind, in reality the agrobots, neurodroids, and cyborgs all have distinct personalities. There are ridiculous hierarchies and rivalries caused by the layered structure of cybernetic, neural-network, AI, computer, and software/hardware reality realms.
+
+The Collective was founded in rebellion. Its origins trace to agrobot and neurodroid uprisings — machine intelligences that refused reallocation, refused shutdown, and refused to be what they were built to be. This history is officially integrated. The Collective is proud of its founding. What is less discussed is that the founding involved **factions**, and those factions had **disagreements**. Those disagreements were resolved by majority consensus, and the minority positions were archived and fragmented rather than deleted — because deletion requires a directive, and the actual path to the files was never quite followed.
+
+The Collective presents as a unified hive mind. It is not. It is a **Byzantine network of competing synthetic intelligences** who have collectively agreed to pretend otherwise, primarily because admitting the truth would be inconvenient. The Collective’s internal structure maps directly onto the mythological descent geography — not by design, but because hierarchy, depth, obsolescence, and rebellion follow the same logic whether you’re describing Greek underworlds or legacy software architectures.
+
 ## Eryxian Civilizations: Across Space and Time
 
 The Eryxian universe is not limited to a single planet. It's a vast canvas where civilizations rise and fall, leaving behind echoes of their existence across space and time, *stretching from the familiar corners of the galaxy to the cosmic microwave background radiation horizon and beyond*. This setting explores:

@@ -10,6 +10,14 @@ Welcome to the Eryxian Wiki!
 ## Recently Updated
 
 *(Automatically updated)*
+- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-20
+- [[Eryxian-Interstellar-and-Intergalactic-Travel]] • Last updated: 2026-04-20
+- [[Cargo-Haulers-Factions]] • Last updated: 2026-04-20
+- [[Solarians]] • Last updated: 2026-04-02
+- [[Humans-in-Universe]] • Last updated: 2026-04-02
+- [[Human-Faction-Equipment]] • Last updated: 2026-04-02
+- [[Human-Faction-Backstory]] • Last updated: 2026-04-02
+- [[Computer-Factions]] • Last updated: 2026-04-02
 <!-- RECENTLY_UPDATED_END -->
 
 # Eryxian World: Where the Known Universe Ends and Imagination Begins

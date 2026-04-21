@@ -10,7 +10,7 @@ Welcome to the Eryxian Wiki!
 ## Recently Updated
 
 *(Articles updated)*
-- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-20
+- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-21
 - [[Eryxian-Interstellar-and-Intergalactic-Travel]] • Last updated: 2026-04-20
 - [[Cargo-Haulers-Factions]] • Last updated: 2026-04-20
 - [[Solarians]] • Last updated: 2026-04-02

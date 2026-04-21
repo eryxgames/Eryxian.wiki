@@ -1,3 +1,5 @@
+![Interstellar Travel Eryxian Needle](images/needle-ships6.png)
+
 # Eryxian Universe Interstellar Travel and Propulsion Systems
 
 > *"The universe does not forbid faster travel. It merely charges more for it than most can afford, and lets the rest rot in time."*  

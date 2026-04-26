@@ -1,5 +1,7 @@
 > This list outlines some concepts for unique devices in Eryxian Universe. Abreviations I use are for possible concept extension for gamemasters, and they are prone to future change. **Storytelling Potential** part is a loose guide for game masters (check the actual version of Rulebook).  
 
+More detailed articles or [Propulsion Systems](Eryxian-Technology-Propulsion) or [Eryxian Navigation](Eryxian-Planetary-Navigation) may be relevant to some items in use in Eryxian Universe. Many factions may use oudated or anachronistic devices, with high technology used for [Labyrinths](Eryxian-Labyrinths) research and operational on special missions or campaigns.
+
 # **I. Quantum Phenomena: Entanglement & Field Theory (Zero-Point Energy)**
 
 

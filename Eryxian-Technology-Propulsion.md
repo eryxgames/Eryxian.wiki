@@ -42,6 +42,18 @@ When the ship is operating inside a planetary atmosphere, nebula, or dense inter
 
 The ratio itself is a dimensionless number (e.g., β ≈ 1 − 10⁻ⁿ where n is set by the cavity Q-factor and Planck-scale cutoffs) at which the vacuum resonance + KHI threshold is reached.
 
+### Convoy Configurations and Mega-Needle Formations
+
+A signature of large-scale Eryxian commerce and military logistics is the **mega-needle convoy** — a linear formation that can stretch from several hundred metres (short-haul tactical groups) to **hundreds of kilometres** for extreme-range expeditions. The lead vessel is invariably a massive **Dharr Santor hauler** towing or pushing a captured asteroid (often 1–10 km in diameter) that serves as both reaction mass and mobile energy stash. The asteroid is pre-accelerated during the initial boost phase and then acts as a kinetic-energy reservoir for the final deceleration burn, dramatically reducing the need for onboard antimatter or zero-point harvesting systems on the trailing ships.
+
+Behind the hauler trails a long “needle” of utility vessels, support tugs, and cargo modules linked by rigid or electromagnetic tethers, or flying in extremely tight formation. These ships **surf the relativistic wake** created by the lead hauler’s vacuum-polarization sheath and its forward-beamed GW jet. At sub-critical β the needle remains shielded by the low-density tunnel of cleared interstellar medium (ISM) carved by the leader; once the entire convoy reaches the Helmholtz–Steinmetz ratio, relativistic causal effects (Lorentz contraction of the wake, beaming of incoming radiation into a narrow forward cone, and the drive’s own inertial-mass reduction bubble) turn the entire formation into a single coherent object for the duration of the jump. This dramatically lowers the per-ship energy budget and radiation exposure.
+
+Shorter convoys (hundreds of metres) are common for intra-cluster hops of a few dozen light-years. The longest documented needles — sometimes exceeding 300 km and containing several thousand vessels in single file — are reserved for crossings measured in **thousands of light-years**. Only the wealthiest megacorps, military expeditionary fleets, or Bekkenheim Fund-sponsored colonial arks can afford the engineering and coordination required to keep such a formation stable across the acceleration phase.
+
+> *"You don’t ride the needle. The needle rides the hole the lead ship punches through the universe. Your job is to stay inside that hole until physics forgets you exist."*  
+> — **GRAB Krane DELL'Oorn**, *Gradual Theorem* convoy master, pre-jump briefing (declassified excerpt)
+
+
 > *"Directive inquiry: Does the Bekkenheim resonance constitute a natural phenomenon, an engineered phenomenon, or a discovered phenomenon? Classification determines licensing jurisdiction.*
 > *Status: Standing review.*
 > — Collective Standing Registry, Public Node Summary Index, Entry 7,441-B

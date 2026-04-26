@@ -9,8 +9,8 @@ Welcome to the Eryxian Wiki!
 <!-- RECENTLY_UPDATED_START -->
 ## Recently Updated
 
-*(Automatically updated)*
-- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-20
+*(Articles updated)*
+- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-22
 - [[Eryxian-Interstellar-and-Intergalactic-Travel]] • Last updated: 2026-04-20
 - [[Cargo-Haulers-Factions]] • Last updated: 2026-04-20
 - [[Solarians]] • Last updated: 2026-04-02
@@ -42,9 +42,9 @@ Eryxia itself is a testament to the resilience and adaptability of life. This vi
 *   **Constrained Existence:** A dense, layered atmosphere confines breathable conditions for humanoids to a specific altitude range, shaping the planet's ecosystems and civilizations.
 *   **Hidden Depths:** Vast plankton oceans conceal deep-sea volcanic activity and chemosynthetic life, hinting at secrets yet to be uncovered.
 
-
-![Eryxian Eryxia Planet Scan](images/eryxia-scan-orbit_512.png)
-
+<p align="center">
+  <img src="images/eryxia-scan-orbit_512.png" alt="Eryxian Eryxia Planet Scan">
+</p>
 
 # Main Human/Augmented/Synthetic Factions (TCG, TTRPG)
 

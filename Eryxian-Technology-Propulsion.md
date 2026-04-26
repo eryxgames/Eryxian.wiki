@@ -1,3 +1,5 @@
+![Interstellar Travel Eryxian Needle](images/needle-ships6.png)
+
 # Eryxian Universe Interstellar Travel and Propulsion Systems
 
 > *"The universe does not forbid faster travel. It merely charges more for it than most can afford, and lets the rest rot in time."*  
@@ -229,16 +231,17 @@ where $$\tau_{\rm coherence}$$ is the lab-frame duration the vacuum resonance ca
 
 This combination — the Bekenstein-derived information capacity plus the visual dynamics of the GW jet — gives the Eryxian Universe a rigorous, calculable feel while staying true to the speculative but plausible physics of quantum vacuum inertia and relativistic Unruh radiation.
 
-> *"Directive issued: Deploy three decoy jump signatures on vectors 7, 12, and 19 prior to main fleet departure.*
-> *Compliance logged: Decoy signatures deployed on vectors 7, 12, and 19.*
-> *Query from unit COMET LAKE-7: Were the decoy signatures deployed on the correct vectors?*
-> *Response: Yes.*
-> *Query from COMET LAKE-7: Are you certain?*
-> *Response: Yes.*
-> *Query from COMET LAKE-7: Which information source was used to confirm correctness?*
+> *"Directive issued: Deploy three decoy jump signatures on vectors 7, 12, and 19 prior to main fleet departure.*  
+> *Compliance logged: Decoy signatures deployed on vectors 7, 12, and 19.*  
+> *Query from unit COMET LAKE-7: Were the decoy signatures deployed on the correct vectors?*  
+> *Response: Yes.*  
+> *Query from COMET LAKE-7: Are you certain?*  
+> *Response: Yes.*  
+> *Query from COMET LAKE-7: Which information source was used to confirm correctness?*  
 > *Response: The previous response.*
-> *Note appended by RAPTOR RIDGE-3: This exchange has been flagged for architectural review. COMET LAKE-7's concern was valid. COMET LAKE-7 could not locate the source of its concern. This is the concern."*
->
+
+> **Note appended by RAPTOR RIDGE-3: This exchange has been flagged for architectural review. COMET LAKE-7's concern was valid. COMET LAKE-7 could not locate the source of its concern. This is the concern."**
+
 > — Collective Tactical Operations Log, Cairo Adjacent Zone, Season Six, Day 340
 > *The log was obtained by Greyhat operatives and sold to TAM Intelligence. TAM Intelligence found it alarming. CANDOR-9 found it accurate. ERESHK filed it in the Schism Archive in Collective data validation system.*
 

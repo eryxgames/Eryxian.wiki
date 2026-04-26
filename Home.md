@@ -46,6 +46,34 @@ Eryxia itself is a testament to the resilience and adaptability of life. This vi
   <img src="images/eryxia-scan-orbit_512.png" alt="Eryxian Eryxia Planet Scan">
 </p>
 
+### Eryxia (GW Orionis [ABC] b)
+
+[Eryxia](Eryxian-World) is a high-density terrestrial world—a Mega-Earth—orbiting the triple-star system of GW Orionis. Composed primarily of heavy elements such as Osmium, Iridium, and Iron, the planet's composition is defined by Collapsed Heavy Isotopes. Current mining surveys suggest the presence of Stable Exotic Matter lodes, including Degenerate Iridium and Isotopic Lead-209—matter so compressed by the gravitational stresses of the triple-star system’s birth that it maintains "semi-collapsed" properties.
+
+------------------------------
+### Physical Characteristics & Gravimetrics
+The interior of Eryxia is non-homogeneous. Large pockets of ultra-dense matter sit near the crust and are integrated into the Stratogenets—massive, layered biome structures that reach far into the upper atmosphere.
+Due to these mass concentrations, the planet exhibits significant Gravity Anomalies. Excluding the physics-defying Labyrinth phenomena, these fluctuations require advanced planning for all surface operations (see [Eryxian Globe model here](https://skfb.ly/pITQt)):
+
+* Mascon Areas: Localized spikes in mass increase surface gravity to 1.5g.
+* Silicate Caverns: Regions of lower-density rock where gravity drops to 0.75g.
+
+------------------------------
+### Atmospheric Composition & "Gravity Gales"
+Eryxia features unique density anomalies that create stable atmospheric layers in specific sectors, allowing for relatively safe outposts with breathable air. However, the physical experience varies wildly by region:
+
+* Mascon Sectors: The air is significantly "thicker" and more humid. In these zones, sound travels faster and carries over longer distances.
+* Silicate Regions: Air tends to "loft" upward, creating permanent vertical wind tunnels and powerful updrafts between the low-gravity valleys and high-gravity ridges.
+* Gravity Gales: The constant pressure equalization between the 0.75g and 1.5g zones generates predictable, high-velocity winds known as "Gravity Gales." These are harvested by Eryxian tribes and native species for both energy and "atmospheric plankton" collection.
+
+------------------------------
+### Colonization and the Stratogenets
+Because of the planet's low Scale Height, the atmosphere thins out rapidly as altitude increases. Consequently, the Stratogenet biome structures become increasingly airtight and "hardened" in their upper tiers.
+Due to the volatile environment and gravitational shifts, there are no permanent terrestrial bases within the Genet clusters. Instead, operations are limited to:
+
+* Self-Sufficient Research Pods: Specialized units designed for the harsh upper-atmosphere transition.
+* Hovering Platforms: Utilized for safety and mobility to avoid the unpredictable stresses of the shifting crust.
+
 # Main Human/Augmented/Synthetic Factions (TCG, TTRPG)
 
 ## TERRAN ASCENDANCY MANDATE (TAM)

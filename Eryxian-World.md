@@ -41,14 +41,112 @@ Eryxia resides within a *gap* in the Middle Ring, a region of relative stability
 **Eryxia's Properties:**
 
 *   **Type:** Terrestrial (rocky) planet
-*   **Size:** Slightly larger than Earth (approximately 1.2 - 1.3 times Earth's radius).
-*   **Gravity:** Slightly stronger than Earth's (around 1.1 - 1.2 g).
-*   **Atmosphere:** Dense and humid, with a composition that varies regionally. Some areas are breathable for humans, while others contain toxic gases. The atmosphere is rich in oxygen, but also contains unusual compounds related to the radiotrophic metabolism of Eryxian life.
-*   **Axial Tilt:** Significant (35-40 degrees), leading to extreme seasonal variations.
-*   **Rotation:** Relatively fast (16-Earth-hour day), resulting in short days and nights.
+*   **Size:** Significantly larger than Earth (approximately 2.6 times Earth's
+    radius), but with a mass approaching that of Jupiter. This anomalous
+    mass-to-volume ratio is explained by an extraordinary concentration of
+    heavy elements in the core and crust, along with degenerate or collapsed
+    exotic matter believed to exist deep within the planet's interior.
+*   **Gravity:** Inhomogeneous and highly variable across the surface,
+    ranging from approximately 0.75g in low-density zones to 1.5g+ in
+    high-density mascon regions (see [Mascons and Gravity
+    Anomalies](#mascons-and-gravity-anomalies)). Average surface gravity is
+    near 1.1g, but the local gravitational field can shift dramatically
+    over relatively short distances. This presents significant engineering
+    and biological challenges for any species inhabiting or operating on
+    the planet.
+*   **Atmosphere:** Dense and humid at sea level (2-3 atmospheres of
+    pressure), with composition that varies regionally. Some areas are
+    breathable for humans within a specific altitude band; others contain
+    toxic gases. The atmosphere is rich in oxygen but also contains unusual
+    compounds related to the radiotrophic metabolism of Eryxian life.
+*   **Axial Tilt:** Significant (35-40 degrees), leading to extreme seasonal
+    variations.
+*   **Rotation:** Relatively fast (16-Earth-hour day), resulting in short
+    days and nights.
 *   **Moons:** None. Eryxia is a solitary planet within its ring gap.
-* **Orbital period:** Roughly 400 earth days.
-*   **Surface:** Predominantly covered in lush, hyper-evolved jungle biomes, interspersed with plankton oceans, moors, swamps, and some localized desert or frozen regions.
+*   **Orbital period:** Roughly 400 Earth days.
+*   **Surface:** Predominantly covered in lush, hyper-evolved jungle biomes,
+    interspersed with plankton oceans, moors, swamps, and localized desert
+    or frozen regions.
+
+## Mascons and Gravity Anomalies
+
+Eryxia's irregular gravitational field is one of its most operationally
+significant features. Unlike Earth, where surface gravity varies only
+slightly between regions, Eryxia exhibits *gravitational mosaicism* — local
+gravity can change by a factor of two or more across distances of just a
+few kilometers, with implications for biology, infrastructure, and
+navigation.
+
+**Mechanism.** Mass concentrations (mascons) deep within the crust and
+mantle produce localized gravitational anomalies. These mascons consist of:
+
+*   *Heavy-element lodes* — concentrations of degenerate iridium, osmium,
+    and other dense elements, sometimes near surface, sometimes at great
+    depth.
+*   *Exotic-matter lodes* — concentrations of stable or metastable exotic
+    matter formations, typically at greater depth, that contribute
+    disproportionately to local gravitational pull due to their high mass
+    density.
+*   *Subsurface vertical city extents* — the buried lower portions of
+    [vertical cities](#vertical-cities) appear to be unusually massive and
+    contribute to local mascon effects in their immediate vicinity, though
+    this contribution is structurally distinct from natural lode-induced
+    anomalies.
+
+**Local Gravity Ranges.**
+
+*   **Low-G zones (0.75-0.9g):** Found in regions of lighter crustal
+    composition, often associated with plankton oceans, lower-density
+    sedimentary basins, and certain Stratogenet upper layers. Eryxian
+    lifeforms in these zones tend to grow tall and develop gliding or
+    soaring adaptations.
+*   **Standard zones (0.9-1.2g):** The most widespread gravitational
+    regime, where most surface activity occurs and most colonial
+    infrastructure is built.
+*   **High-G zones (1.2-1.5g):** Mascon regions associated with
+    near-surface heavy-element lodes. Notable concentrations occur near
+    deep-extraction sites such as the [Lode of Caspian
+    Hollows](Locations#caspian-lode). Eryxian Ironshell tribes have
+    biologically adapted to permanent residence in these zones.
+*   **Extreme zones (1.5g+):** Rare regions of exceptional mascon
+    concentration, generally associated with deep exotic-matter formations
+    near the surface. Most colonial operations avoid these zones; specialist
+    Eryxian tribes occupy them.
+
+**Implications.**
+
+*   **Infrastructure.** Any structure on Eryxia must account for local
+    gravity conditions, which may differ significantly from regional
+    averages. Mandate engineering doctrine includes mandatory mascon
+    surveys before major construction. The discipline of [Mascon
+    Engineering](Sciences-Eryxian#geophysics) emerged from these requirements.
+*   **Biology.** Eryxian organisms have evolved features such as variable
+    bone density and gravity-responsive metabolic shifts to navigate
+    gravity gradients. Off-world species without such adaptations
+    experience cumulative skeletal and cardiovascular stress in high-G
+    zones; long-term exposure produces significant physiological damage.
+*   **Travel.** Ground travel routes are often planned around gravity
+    gradients rather than purely geographic considerations. Cargo Hauler
+    crews exploit certain low-G corridors for efficient overland transport
+    of heavy goods.
+*   **Atmospheric Effects.** Local gravity variations subtly affect
+    atmospheric pressure distribution, contributing to the
+    [layered-atmosphere](#atmosphere) phenomenon and to localized weather
+    patterns.
+*   **Photonic Distortion.** Mascon density affects local light propagation
+    in measurable ways, a phenomenon studied by the field of [Mascon
+    Photonics](Sciences-Eryxian#mascon-photonics).
+
+**The Question of Engineered Anomalies.** A small but persistent body of
+research within both [Geophysics](Sciences-Eryxian#geophysics) and
+[Exogeology](Sciences-Eryxian#exogeology) suggests that Eryxia's mascon
+distribution is *non-random* in ways that imply engineered intervention.
+The hypothesis is treated cautiously by mainstream academic institutions
+but has been articulated in published work by Doctor Ilse Threnody and
+others. The hypothesis is consistent with the broader question of whether
+Eryxia itself was *shaped* by the [Architects](Eryxian-Mythos) to function
+as the kind of world it is.
 
 **Tides Without a Moon:**
 
@@ -174,7 +272,43 @@ Eryxia is prone to:
     *   Khao Perihelion: Brilliant orange-red.
 *   **Stars:** Frequently obscured by rings and atmospheric conditions, although they can appear in desert regions.
 
+## The Eryxian Magnetic Field
 
+Eryxia possesses an unusually strong magnetic field, significantly more
+intense than Earth's. The field's strength is attributed to the planet's
+heavy-element-rich core and to deep convection patterns in the molten
+interior, possibly involving the same exotic-matter formations that
+contribute to the planet's anomalous mass.
+
+The field's strength has several practical consequences:
+
+*   **Radiation Shielding.** The field deflects a substantial portion of
+    the radiation produced by [Athe](#the-stars), [Nyx](#the-stars), and
+    [Khao](#the-stars), making the surface considerably more habitable
+    than would otherwise be possible at the planet's distance from its
+    primary star.
+*   **Auroral Activity.** Frequent and intense auroral displays at all
+    latitudes, including occasional auroras visible from equatorial
+    regions during major solar storms.
+*   **Communications Interference.** Standard radio communication is
+    subject to significant magnetic interference, particularly during
+    [Nyx Season](#nyx-season) and the [Chaos Cycle](#chaos-cycle).
+    Colonial operations rely on hardened communications infrastructure
+    and, where possible, quantum-mediated signaling.
+*   **Biological Effects.** Eryxian biology has co-evolved with the
+    strong magnetic field. Several Eryxian organisms exhibit
+    magnetosensitive behavior (the Alpha Ripper's "magnetodynamic howl,"
+    for example, exploits the interaction of iron-rich tissues with the
+    planetary field).
+*   **Photonic Effects.** The field interacts with mascon-induced
+    photonic distortions in ways that are still being characterized by
+    [Mascon Photonics](Sciences#mascon-photonics) researchers.
+
+The field's strength is *not* uniform. Localized weakening occurs in
+some mascon zones (where exotic matter appears to interfere with the
+field's coherence) and unusual reinforcement occurs in others. These
+local variations contribute to the planet's overall magnetospheric
+complexity.
 
 **Auroras:**
 
@@ -182,7 +316,125 @@ Eryxia is prone to:
 *   Colors influenced by atmospheric composition (oxygen, nitrogen, radiotrophic metabolites).
 * It is possible, that the most intense solar storms, will cause the aurora to appear even near equator.
 
-## Eryxia's Oceans: A Chemical Tapestry
+# The Chaos Cycle
+
+Every several thousand years, [Khao](#the-stars) — the distant K-type
+giant in the [Athe trinary system](#the-athe-system-of-muted-chaos) —
+reaches its perihelion approach to the Athe-Nyx pair. During this
+approach, Khao's gravitational and radiative influence on Eryxia
+intensifies dramatically, producing a sustained period of environmental
+disruption known as the *Chaos Cycle*.
+
+## Mechanism
+
+Khao's eccentric orbit carries it through perihelion passages that last
+for several Eryxian years (each Eryxian year being roughly 400 Earth
+days). During the approach, perihelion, and recession phases:
+
+*   **Stellar radiation increases.** Khao's heat and orange-red radiation
+    add to the baseline output of Athe, producing a global temperature
+    increase of several degrees Celsius and significantly elevated
+    radiation levels at the surface.
+*   **Gravitational disturbance peaks.** Khao's gravitational influence on
+    Eryxia and its protoplanetary ring environment intensifies,
+    triggering tidal surges, increased seismic activity, and disturbances
+    in the [warped protoplanetary disk](#the-rings-of-creation-and-destruction)
+    that produce meteor showers and unpredictable
+    rogue-planetesimal trajectories.
+*   **Atmospheric expansion.** The increased thermal energy expands the
+    atmosphere, shifting the [breathable
+    layer](#the-breathable-layer-a-lifeline-in-the-sky) upward by several
+    hundred meters and altering pressure gradients across the planet.
+*   **Chemical instability.** Atmospheric and oceanic chemistry shift
+    temporarily, with elevated levels of unusual radiotrophic metabolites,
+    chemical rains in some regions, and toxic outgassing from disturbed
+    geological formations.
+*   **Storm activity increases dramatically.** Severe weather events
+    become near-continuous in some regions. Plankton-ocean cyclones reach
+    intensities not observed in normal periods.
+
+## Biological Consequences
+
+The Chaos Cycle is one of the primary drivers of Eryxian biological
+evolution. The combination of elevated radiation, environmental stress,
+and extended duration produces:
+
+*   **Mass [Flux-Shift](#flux-shift-system) events.** Many Eryxian
+    organisms undergo significant transformations during Chaos Cycle
+    conditions, with some species emerging in radically different forms
+    after the cycle concludes.
+*   **Population restructuring.** Some species expand dramatically;
+    others retreat or experience local extinctions. The ecosystem
+    reorganizes around the new conditions.
+*   **Genetic exchange acceleration.** Horizontal gene transfer rates
+    increase, producing novel combinations of traits that would not
+    emerge during normal periods.
+*   **Eryxian tribal stress.** Most Eryxian tribes have evolved
+    behavioral and biological responses to Chaos Cycle conditions, but
+    the cycle remains a period of significant mortality and cultural
+    pressure. Some tribal traditions hold that previous Chaos Cycles have
+    completely destroyed and remade tribal populations.
+
+## Cultural and Political Implications
+
+The Chaos Cycle is anticipated and feared across all factions on Eryxia:
+
+*   **Eryxian preparation.** Many tribes maintain traditions and
+    [reset-stable inscriptions](Sciences#sevyn-thara) specifically aimed
+    at preserving knowledge across Chaos Cycle disruptions. Some Eryxian
+    [songlines](Eryxian-Tribes#cultural-practices) include ritual
+    components that are activated only during Chaos Cycle approaches.
+*   **Architect-lineage involvement.** Shrouded caretaker tribes are
+    believed to play specific roles during Chaos Cycle events, possibly
+    related to [vertical city](#vertical-cities) maintenance, though the
+    nature of their involvement is not understood by colonial science.
+*   **Mandate operational planning.** Mandate operations include
+    long-term Chaos Cycle planning, with infrastructure designed to
+    survive cycle conditions and contingency protocols for major surface
+    operations.
+*   **Cargo Hauler logistics.** The cycle disrupts orbital approach lanes
+    and ground operations alike. Cargo Hauler crews schedule major
+    operations to avoid cycle peaks.
+*   **Stellar Concord political timing.** Major political agreements
+    affecting Eryxia are often timed to occur in the long quiet periods
+    between cycles, partly because cycle conditions disrupt diplomatic
+    travel and partly because the political weight of the cycle's
+    approach makes certain agreements difficult to negotiate.
+
+## The Question of Engineered Mitigation
+
+A significant body of speculative research within
+[Atmospheric Stratigraphy](Sciences#atmospheric-stratigraphy) and other
+fields suggests that Eryxia's atmosphere and ecosystems are *unusually
+stable* across Chaos Cycle conditions — more stable than purely natural
+processes would predict. The hypothesis is that the planet's environment
+has been *engineered* to withstand cycle disruption, possibly by the
+[Architects](Eryxian-Mythos), through mechanisms involving
+[vertical cities](#vertical-cities), atmospheric layer management, or
+biome-mediated buffering effects.
+
+The hypothesis is treated as eccentric within mainstream colonial
+science but is supported by Eryxian tribal traditions that hold the
+planet itself *resists* the cycle in ways that exceed what biology alone
+could accomplish. Whether the resistance is real and whether it is
+engineered remain open questions.
+
+## The Current Cycle Position
+
+At present, Eryxia is in the long quiet period between cycles. The next
+Khao perihelion is estimated to be several centuries away — within the
+operational lifetime of current Mandate institutions and most living
+Eryxians, but distant enough that no current generation has experienced
+a full Chaos Cycle directly. Knowledge of the cycle's effects derives
+from geological and biological records, from [reset-stable Eryxian
+inscriptions](Sciences#sevyn-thara), and from the much-studied
+*Concord-period records* of the previous cycle, which were partially
+documented by early Mandate-Concord scientific operations on the planet
+before being lost or archived inaccessibly during the political
+disruptions of the intervening centuries.
+
+
+# Eryxia's Oceans: A Chemical Soup
 
 Eryxia's plankton oceans are vast and vital to the planet's ecosystem. Their composition reflects the unique interplay of the planet's atmosphere, geology, and radiotrophic life.
 
@@ -253,6 +505,31 @@ Different types of vents exist:
 **Localized Toxicity:**
 
 The areas around hydrothermal vents are highly toxic to most Earth life, but support thriving ecosystems of adapted Eryxian organisms.
+
+## Volcanism and Mascon Distribution
+
+The distribution of submarine volcanism on Eryxia correlates with the
+planet's [mascon structure](#mascons-and-gravity-anomalies). Volcanic
+activity is concentrated in regions where heavy-element lodes lie
+relatively close to the surface, producing thinner and more easily
+fractured oceanic crust. This pattern produces several effects:
+
+*   **Hydrothermal vents cluster near mascon edges**, where lode-induced
+    heat flow combines with crustal thinning to produce optimal venting
+    conditions.
+*   **Vent chemistry varies with local mascon composition.** Vents in
+    iridium-rich mascon zones produce different mineral assemblages than
+    those in osmium-rich zones, supporting different chemosynthetic
+    communities.
+*   **Some hydrothermal systems may be associated with exotic-matter
+    deposits.** A minority of vents produce energy and chemical outputs
+    that exceed what standard volcanism would predict, suggesting
+    contributions from unusual deep substrates. These systems are of
+    significant research interest to both [Anomalous-Substrate
+    Geology](Sciences#geophysics) and [Coherence
+    Practice](Sciences#coherence-practice) practitioners — some
+    cognitive-resonance phenomena have been weakly detected in their
+    vicinity, though never rigorously confirmed.
 
 **Limited Direct Atmospheric Impact:**
 
@@ -337,6 +614,204 @@ Areas far from vents and with low radiation penetration may be relatively barren
 > **(Sound of a loud CLANG, followed by static)**
 
 > **Host (Kai):** Uh… what was that? Dr. Ramirez? Are you still there? Hello?… (Fades out with static and increasingly frantic button pressing sounds)
+
+# Vertical Cities
+
+Among the most distinctive and least understood features of Eryxia are the
+*vertical cities* — massive, hermetically sealed structures of unknown
+origin and age that descend deep into the planet's crust. Despite their
+name, vertical cities are not cities in any conventional sense. They
+contain no accessible interior, no entrances, no apertures of any kind.
+Their components are fitted with such precision that no instrument has
+been able to introduce a probe between them. Their function is unknown.
+
+## Physical Description
+
+Vertical cities take the form of conic or concentric tubular structures
+that extend downward into the crust to depths estimated at several tens of
+kilometers. Their above-surface portions range from a few hundred meters
+to several kilometers in height, with the largest known specimen
+serving as the foundation upon which [Cairo](Cairo) is built. Smaller
+vertical cities are scattered across the continents.
+
+The structures are:
+
+*   **Solid throughout.** No interior cavity, no hollow space, no
+    detectable internal architecture beyond their external geometry.
+*   **Geometrically perfect.** Concentric and conic surfaces show no
+    measurable deviation from ideal geometry within the precision limits
+    of available instruments.
+*   **Hermetic.** No instrument or tool, including high-pressure cutting
+    devices, has succeeded in introducing material between the
+    components.
+*   **Ancient.** Estimated ages range from several hundred thousand to
+    several million years, but the dating is uncertain because the
+    structures show no measurable weathering or erosion. Some are believed
+    to predate the current Eryxian biome entirely.
+*   **Materially anomalous.** External composition includes elements and
+    isotopes in proportions not consistent with natural geological
+    processes. The structures appear to be *manufactured* or *grown*
+    rather than geological, but no industrial process known to colonial
+    science could produce them.
+
+## The Biome-Exclusion Effect
+
+The most operationally significant property of vertical cities is the
+*biome-exclusion zone* that surrounds each one. Within a radius
+proportional to the city's size — typically several hundred meters for
+small cities, several hundred kilometers for the largest — the local
+biome avoids the structure. The exclusion zone manifests as:
+
+*   **Vegetation absence or thinning.** Eryxian flora does not grow within
+    a city's exclusion zone. Where the zone meets surrounding biome, a
+    sharp transition is visible.
+*   **Insect and small fauna avoidance.** Even mobile organisms avoid
+    crossing the boundary, with the exception of certain non-Eryxian
+    species (and certain Eryxian tribes — see below).
+*   **Atmospheric stabilization.** Within the exclusion zone, atmospheric
+    pressure, temperature, and humidity are unusually stable across the
+    [Chaos Cycle](#chaos-cycle) and [Nyx Season](#nyx-season). Storm
+    activity is reduced. Radiation levels are lower than the surrounding
+    region.
+*   **Gravitational stabilization.** Local gravity within the exclusion
+    zone is consistent and free of the mascon-driven variability that
+    characterizes most of the planet.
+*   **Geological stability.** Seismic activity is suppressed within
+    exclusion zones, and the surrounding rock shows fewer faults and
+    fractures than would be expected.
+
+The mechanism producing the exclusion is unknown. Current hypotheses
+include subtle electromagnetic field generation, biome-detectable
+chemical signaling, gravitational micro-anomaly patterning, or
+combinations of these. The exclusion is not *coercive* in any detectable
+sense — animals do not appear to be repelled actively, but rather to
+*avoid* the zone in ways that resemble preference rather than aversion.
+
+This effect is the reason colonial settlements on Eryxia cluster around
+vertical cities. [Cairo](Cairo) sits atop the largest known vertical
+city precisely because the exclusion zone provides the stable environment
+necessary for large-scale human habitation. Smaller settlements, including
+[Vespertine](Locations#vespertine) and elements of [Riven](Locations#riven),
+similarly use smaller vertical cities as anchors. Without the exclusion
+effect, no permanent human settlement on Eryxia would be viable.
+
+## Eryxian Tribal Relationship
+
+Most Eryxian tribes *avoid* vertical cities. Standard Eryxian biology
+appears to share the biome's general aversion to the structures, with
+tribes routing migrations around exclusion zones and considering the
+zones culturally inappropriate for habitation.
+
+Two notable exceptions exist:
+
+*   **More-humanoid tribes.** Tribes of clearly Stranded-blood or
+    Cargo-touched lineage often settle near vertical cities and operate
+    surrounding infrastructure. Their reduced aversion to the zones
+    appears to correlate with their greater proportion of imported
+    biological material. See [Eryxian-Tribes](Eryxian-Tribes) for detailed
+    treatment.
+*   **Shrouded / Architect-lineage tribes.** These tribes do not share
+    the standard Eryxian aversion at all and appear biologically
+    *engineered* to interface with vertical cities. They serve as the
+    cities' long-term caretakers.
+
+## Hypotheses on Function
+
+The function of vertical cities remains unresolved. Major hypotheses,
+none of which are confirmed:
+
+*   **Tombs.** The cities may serve as containment structures for
+    Architect biological remains in dormant or stasis states. Some
+    research within the [Convergence in
+    Cairo](Campaigns#the-convergence-in-cairo) framework supports this
+    interpretation.
+*   **Cognitive substrate.** The cities may serve as substrate for
+    distributed Architect cognition operating at deep-time scales. This
+    interpretation aligns with the [partitioned coherence
+    framework](Sciences#imprint-coherence-studies) developed by
+    Persistent-Inquiry-7's research and confirmed at the Convergence in
+    Cairo.
+*   **Energy or computational devices.** Some researchers propose the
+    cities are functional engineering structures whose purpose operates
+    at scales current instruments cannot measure. The discipline of
+    [Vertical Geometry](Sciences#vertical-geometry) primarily studies this
+    hypothesis.
+*   **Containers for non-Architect contents.** A minority view, supported
+    in part by findings from [The Architect's
+    Children](Campaigns#the-architects-children), holds that the cities
+    contain biological consciousnesses that are *not* the Architects
+    themselves but something the Architects *kept* — entities the
+    Architects either created, rescued, or imprisoned.
+*   **Multidimensional structures.** A speculative hypothesis holds that
+    the cities are full structures whose *interior* exists in dimensions
+    not accessible to standard physical instruments. The hypothesis is
+    difficult to test but is consistent with some observed phenomena
+    including the cities' impenetrability.
+
+The hypotheses are not mutually exclusive. The cities may serve multiple
+functions simultaneously, or different cities may serve different
+functions. The question may not, in any meaningful sense, *have* a single
+answer.
+
+## Convergence Phenomena
+
+In rare events, vertical cities have been observed to *call* nearby
+Eryxian populations — producing biome-mediated compulsions that draw
+tribal members from across the continent toward a specific city. The
+compulsions affect tribal Eryxians regardless of distance and appear to
+intensify as approach proceeds. The biome itself participates in these
+events, easing migration paths for affected individuals.
+
+Convergence events are extremely rare. None have occurred in living
+memory of most tribes; the most recent confirmed event is documented in
+[The Architect's Children](Campaigns#the-architects-children). Shrouded
+caretaker tribes manage the events, which appear to involve some form of
+*acknowledgment* between the city's contents and the convergent
+population. The events do not appear to be threatening; they are also not
+explicable by any framework available to colonial science.
+
+## The Inviolability Principle
+
+By formal accord between the colonial factions and by ancient Eryxian
+tradition, vertical cities are not to be excavated, breached, or
+penetrated by force. The accord is observed not from reverence but from
+practicality: every recorded attempt at violation has failed, often with
+significant cost to the attempting party. Mandate, Concord, and Collective
+operations all explicitly forbid breach attempts, and any operation
+proposing extraction or excavation in vertical-city proximity must be
+certified by [excavation ethics](Sciences-Eryxian#exogeology) practitioners
+before proceeding.
+
+The inviolability principle does not extend to the *exclusion zones*.
+Construction within an exclusion zone is permitted and is, in fact, the
+standard pattern for major settlements. Mining and extraction operations
+that approach but do not breach the city's outer surface are also
+permitted, though they are subject to graduated protocols (see
+[Caspian Lode](Locations#caspian-lode) and the [Deep
+Bore](Campaigns#deep-bore) operation).
+
+## Other Vertical-Form Structures
+
+Several other architectural categories on Eryxia are sometimes confused
+with vertical cities but are structurally and functionally distinct:
+
+*   **Stratogenets.** Naturally occurring vertical formations of layered
+    rock, often associated with mascon zones. Not artificial; not
+    impenetrable. Eryxian tribes (particularly Sky-Striders) inhabit
+    Stratogenet upper layers.
+*   **Reverse Ziggurats.** Inverted-pyramid structures, partially buried,
+    of uncertain age but probably pre-Architect. Function is documented:
+    they filter and supply water to surrounding communities. Some are
+    still operational, including the central feature of
+    [Riven](Locations#riven). They are accessible and are not associated
+    with biome-exclusion effects.
+*   **Surface Ruins.** Remains of pre-Mandate human settlements, prior
+    colonization waves, and (more rarely) genuinely ancient structures of
+    disputed origin. Most surface ruins are not Architect work; some are
+    *replications* of Architect structures by later inhabitants who did
+    not understand what they were copying. These ruins are accessible and
+    have been extensively excavated by [stratigraphic
+    xenoarchaeology](Sciences-Eryxian#exogeology) practitioners.
 
 # Flora and Fauna
 

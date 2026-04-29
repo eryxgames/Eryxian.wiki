@@ -1177,6 +1177,30 @@ The sentient inhabitants of Eryxia are not a single species, but a diverse colle
 
 **The Eryxian Groups:**
 
+The Eryxian tribes are known by multiple names across multiple registers.
+Colonial xenobiology produced formal taxonomic names following Earth
+scientific conventions, sometimes accurately and sometimes reflecting
+colonial researcher discomfort with the populations being classified.
+Mandate operational personnel use shorter colloquial names that may or
+may not align with the taxonomic categories. Collective register tends
+toward institutional category designations. The tribes themselves use
+self-names that often predate colonial contact and that may be only
+imperfectly translated into off-world languages.
+
+The pairs below give the formal Mandate-Concord name, the Mandate
+operational colloquial, the Collective register, and the Eryxian
+self-name where it has been recorded. Where colonial naming traditions
+disagree with each other or with tribal self-naming, the disagreement
+is itself a piece of cultural information worth preserving.
+
+Note, as stated above, that the Eryxian populations are not a single biological species.
+The genus *Synaptosaurus* applies to the saurian-insectoid tribes; a
+separate genus *Architeuthihominis* covers the cephalopod-derived
+tribes. Some intermediate populations are taxonomically contested. The
+question of whether all Eryxian tribes share a common ancestral lineage
+is unresolved and is unlikely to be resolved through colonial scientific
+methods alone.
+
 **A. The Aerav (The Sky-Dwellers):**
 
 *   **Physical Adaptations:**
@@ -1190,7 +1214,7 @@ The sentient inhabitants of Eryxia are not a single species, but a diverse colle
     *   Lightweight materials (plant fibers, insect silks, creature membranes).
     *   Atmospheric knowledge.
     *   Rudimentary energy weapons (focused radiation or sonic technology). (*Scientific Note:  Could be based on focusing and amplifying the natural radiation from the three stars, or on manipulating the resonant frequencies of the atmosphere.*)
-*   **Culture:** Spiritual, freedom-loving, nomadic/semi-nomadic, skilled artisans.
+*   **Culture:** Supposed spiritual, freedom-loving, nomadic/semi-nomadic, skilled artisans and forgers.
 *   **Techno-Myth:** Descendants of winged humanoids from a sky-world.
 
 **B. The Terrax (The Grounded Ones):**
@@ -1250,4 +1274,100 @@ The sentient inhabitants of Eryxia are not a single species, but a diverse colle
 *   **Limited Exploration:** The high-pressure lowlands and deep oceans remain largely unexplored, requiring specialized technology (pressure suits, submersibles) and posing significant dangers.
 * **Rumors and legends:** About creatures.
 
-The indigenous Eryxians are a testament to the power of adaptation, the persistence of culture, and the enduring mysteries of the past. Their interactions with each other, with the environment, and with any human explorers will be a major source of conflict, cooperation, and discovery. Synaptic lizards. Star talkers.
+---
+
+## Tribal naming with scientific-and-colloquial pairs
+
+Here are working pairs for each tribal category. I'll give the formal Mandate-Concord name, the Mandate operational colloquial, the Collective register where it differs, the Eryxian self-name, and a note on the name's connotations:
+
+### Saur-kin (baseline)
+
+**Formal:** *Synaptosaurus eryxianus* — "synaptic lizard of Eryxia." The taxonomic genus *Synaptosaurus* is the colonial researchers' attempt to capture both the saurian morphology and the unusual nervous system; *eryxianus* simply locates the species. The name was coined by an early Mandate xenobiology team and stuck despite later researchers noting that the synaptic-system characterization is imprecise.
+
+**Mandate colloquial:** *Saur-kin*, occasionally *the kin* in shorthand. Not pejorative; respectful enough that the Mandate uses it in formal communications when *Synaptosaurus* would be too clinical. The "kin" suffix carries an accidental kinship implication that some Mandate personnel find uncomfortable.
+
+**Collective register:** *Synaptosaur populations*, *baseline Eryxian populations*, *category-S inhabitants*. Always plural, always institutional. The Collective has not adopted the colloquial name because *kin* implies a relational claim that does not fit the Collective's frame.
+
+**Eryxian self-name:** *Korven* (singular and plural; root meaning approximately "the people walking now," with the time qualifier carrying weight because Korven understand themselves as the current iteration of an ongoing population). The word predates all colonial contact and was reconstructed from Eryxian linguistic material by [Faction Linguistics](Sciences-Eryxian#faction-linguistics) practitioners.
+
+### Bloom-tribes
+
+**Formal:** *Synaptosaurus floralis* — "the flowering synaptic lizard," named for the tribes' apparent biological synchrony with biome bloom events. Some xenobiologists have argued for separate genus status (*Floraventis*) but the proposal has not gained traction.
+
+**Mandate colloquial:** *Bloom-tribes*, *bloomers* in informal usage (slightly diminishing in tone, used by personnel who have not worked with them; respected operational personnel avoid the diminutive). *Tide-folk* in some coastal contexts.
+
+**Collective register:** *Bloom-cycle Eryxians*, *category-F inhabitants*.
+
+**Eryxian self-name:** *Veshara* (root meaning approximately "those who turn with"). The word implies a relationship to biome cycles that the colonial *Bloom-tribes* roughly captures but flattens.
+
+### Cargo-touched
+
+**Formal:** *Synaptosaurus mercator* — "trader synaptic lizard," named for the tribes' historical role in off-world trade contact. The name is somewhat patronizing in its framing (it implies the tribes' identity is defined by their relationship to colonial commerce) but is too established to change.
+
+**Mandate colloquial:** *Cargo-touched* (formal-colloquial), *Cargo kin* in some operational contexts. Among Cargo Hauler crews who have worked with them for generations, simply *the touched* — a usage that has acquired affection and that crews defend against outsiders.
+
+**Collective register:** *Trade-contact Eryxians*, *category-M inhabitants*. The Collective does not particularly trust the category, since cargo-touched populations sometimes operate in trade networks the Collective has not authorized.
+
+**Eryxian self-name:** *Drevin* (root meaning approximately "those who hold the long road"). The word emphasizes the tribes' role as keepers of trade traditions rather than as objects of trade contact, which is the inversion of the colonial framing.
+
+### Stranded-blood
+
+**Formal:** *Synaptosaurus exterius* — "outsider synaptic lizard," named for the tribes' descent from off-world ancestors. Some colonial researchers have argued the name is misleading because the tribes are now thoroughly Eryxian; the name persists from early classification work and reflects colonial researcher discomfort with the lineage rather than tribal characteristics.
+
+**Mandate colloquial:** *Stranded-blood*, occasionally *the stranded* or *the blood*. The name carries the weight of the lineage's origin and is used carefully. Mandate personnel who have learned the tribal histories sometimes find the term distasteful and avoid it; alternatives like *the descended* have been proposed but have not displaced *Stranded-blood*.
+
+**Collective register:** *Hybrid-lineage Eryxians*, *category-X inhabitants*. The Collective is institutionally uncomfortable with these tribes because their existence implies the bidirectional permeability of Collective-style boundaries between organic categories.
+
+**Eryxian self-name:** *Kel-orven* ("those who came returning") or, in some specific tribal traditions, *Kel-shava* ("those who came once"). The doubled meaning — *coming and returning*, or *coming once and remaining* — captures the lineage's origin in a way that *Stranded-blood* does not. Some Stranded-blood elders consider the colonial name actively wrong; their position is that nothing has been *stranded* because the tribes are home.
+
+### Shrouded / Architect-lineage
+
+**Formal:** *Synaptosaurus archtypicus* — "archetypal synaptic lizard," a name that sounds elevated but reflects colonial researchers' uncertainty about what they are looking at. The *archtypicus* suffix hedges between "primary type specimen" and "archetype in the metaphysical sense," and was chosen partly because researchers could not agree on a more specific characterization.
+
+**Mandate colloquial:** *Shrouded*, *the shrouded ones* in formal contexts. The name reflects both their reclusive habits and their unsettling aspect; it has stuck despite some attempts to rename them with less-loaded terminology.
+
+**Collective register:** *Architect-adjacent populations*, *category-A inhabitants* (the *A* designation is institutionally significant because it implies categorical priority that the Collective rarely assigns to non-Collective entities). The Collective's institutional position toward the Shrouded is one of cautious deference, partly because the Convergence in Cairo confirmed that the Shrouded retain knowledge the Collective cannot otherwise access.
+
+**Eryxian self-name:** Among Shrouded themselves, the self-designation is rarely shared with outsiders. In the linguistic material that has been collected, the term appears to be *Velshen* or *Velsharen* (root meaning approximately "those who tend across the keeping"). The doubled aspect of the word — *tending* and *keeping* — captures both their caretaker function and their continuous-memory biology in a way no other tribal self-name does. Other Eryxian tribes refer to the Shrouded with a different term, *Halshen* ("those who do not turn"), reflecting their reset-resistance.
+
+### Ironshells
+
+**Formal:** *Synaptosaurus barytus* — "heavy synaptic lizard," named for both their morphology and their habitat. *Barytus* derives from *baryon* (heavy particle) but also carries the connotation of *gravity* and *weight*, which is appropriate for a tribe adapted to high-G zones.
+
+**Mandate colloquial:** *Ironshells*, *the heavies* in some operational contexts (used by personnel who have worked with them in mascon zones, where the comparative weight of the Ironshells is operationally relevant). *Stoneskins* in certain regional usages.
+
+**Collective register:** *Mascon-adapted Eryxians*, *category-B inhabitants*.
+
+**Eryxian self-name:** *Tharven* (root meaning approximately "those who hold the deep weight"). The word treats the Ironshells' heaviness as a chosen relationship to gravity rather than a passive adaptation, which fits the tribe's culture better than the colonial naming does.
+
+### Sky-Striders
+
+**Formal:** *Synaptosaurus aerius* — "aerial synaptic lizard," named for their gliding adaptations. The name is straightforward and uncontested, partly because the Sky-Striders themselves seem to find the colonial classification unobjectionable.
+
+**Mandate colloquial:** *Sky-Striders*, *the striders*, *gliders* (the last sometimes used dismissively by ground-based personnel; Sky-Striders themselves use it without offense). Among Stratogenet-region operational personnel, simply *the up-folk*.
+
+**Collective register:** *Atmospheric-adapted Eryxians*, *category-V inhabitants* (V for *vertical*, since Sky-Strider habitat distribution is vertical along Stratogenet layers rather than horizontal across landmasses).
+
+**Eryxian self-name:** *Aren-velka* ("those who walk the high air"). The doubled motion verbs — *walking* and *flying-falling* — capture the Sky-Strider relationship to gliding as a form of locomotion that is neither walking nor flying but specifically *both at once*.
+
+## A few additional taxonomic notes
+
+The genus *Synaptosaurus* itself is contested in the academic literature. Some xenobiologists have argued for separate genera (*Eryxosaurus* for the baseline, *Architectyron* for the Shrouded, etc.) but the Mandate-Concord scientific establishment has resisted further subdivision because it would require revising decades of published work. The current taxonomy is, like most institutional taxonomies, a *consensus of inertia* rather than a consensus of accuracy.
+
+The *species* names within *Synaptosaurus* are also problematic in technical terms — the boundary between species is fuzzy due to horizontal gene transfer, reset cycles, and biome appropriation. Some research argues that all Eryxian humanoids are technically a single species exhibiting extreme phenotypic plasticity. The argument is academically respectable and operationally ignored.
+
+A small piece of texture worth establishing: the Mandate-Concord *Synaptosaurus* taxonomy does not include the Eryxian self-names at all. The colonial scientific apparatus was built without consulting the tribes, and incorporating tribal terminology after the fact has been considered "irregular." More recent researchers, particularly within [Reset Anthropology](Sciences#reset-anthropology) and [Faction Linguistics](Sciences#faction-linguistics), have begun publishing Eryxian self-names alongside the colonial taxonomic terms in their own work, but this is not yet standard practice. The tribes themselves are aware of this situation and find it variously amusing, irritating, or simply expected.
+
+
+---
+
+
+> *"It is tempting, after a career on this planet, to declare that we have finally understood it. We have not. We have produced a great deal of careful work, and we have learned that the work is not finished. That, in the end, may be the most accurate finding the discipline has produced."*
+>
+> — Doctor Halen Vorrek-Ardvell, Senior Reset Anthropologist, *Closing Remarks at the Forty-Seventh Eryxian Symposium*, Cairo, third year of the current quiet cycle.
+
+Or, in the pure Eryxian simplest register:
+
+> *"What we know we have been told by the place that lets us live. What we do not know it has not yet decided to tell us. We listen. We wait. We do not ask twice."*
+>
+> — Tribal saying, attribution uncertain, recorded across multiple Eryxian populations during early colonial-Eryxian contact.

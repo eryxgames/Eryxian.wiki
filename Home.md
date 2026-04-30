@@ -11,13 +11,13 @@ Welcome to the Eryxian Wiki!
 
 *(Articles updated)*
 - [[Sciences-Eryxian]] • Last updated: 2026-04-29
+- [[Locations]] • Last updated: 2026-04-29
 - [[Eryxian-World]] • Last updated: 2026-04-29
 - [[Eryxian-Tribes-Summary]] • Last updated: 2026-04-29
+- [[Deep-Bore]] • Last updated: 2026-04-29
 - [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-26
 - [[Eryxian-Planetary-Navigation]] • Last updated: 2026-04-26
 - [[Devices-and-Applications]] • Last updated: 2026-04-26
-- [[Eryxian-Interstellar-and-Intergalactic-Travel]] • Last updated: 2026-04-20
-- [[Cargo-Haulers-Factions]] • Last updated: 2026-04-20
 <!-- RECENTLY_UPDATED_END -->
 
 # Eryxian World: Where the Known Universe Ends and Imagination Begins

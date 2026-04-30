@@ -10,14 +10,14 @@ Welcome to the Eryxian Wiki!
 ## Recently Updated
 
 *(Articles updated)*
+- [[Locations-TCG]] • Last updated: 2026-04-30
+- [[Hexet]] • Last updated: 2026-04-30
 - [[Sciences-Eryxian]] • Last updated: 2026-04-29
 - [[Locations]] • Last updated: 2026-04-29
 - [[Eryxian-World]] • Last updated: 2026-04-29
 - [[Eryxian-Tribes-Summary]] • Last updated: 2026-04-29
 - [[Deep-Bore]] • Last updated: 2026-04-29
 - [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-26
-- [[Eryxian-Planetary-Navigation]] • Last updated: 2026-04-26
-- [[Devices-and-Applications]] • Last updated: 2026-04-26
 <!-- RECENTLY_UPDATED_END -->
 
 # Eryxian World: Where the Known Universe Ends and Imagination Begins

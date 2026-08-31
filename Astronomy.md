@@ -26,7 +26,7 @@ While countless stars dot the void, certain systems hold pivotal importance in t
 
 *   **GW Orionis (Eryxia System):**
     *   **Significance:** A scientifically real, young trinary star system (Athe, Nyx, Khao) hosting the planet [Eryxia](Eryxian-World). Central to much of the Eryxian lore.
-    *   **Features:** Characterized by its three suns, complex gravitational interactions, a warped protoplanetary disk creating [Scorched Cycles](Scorched-Cycles), and unique atmospheric and geological conditions on Eryxia that foster bizarre life and [Flux-Shift](Eryxian-World#eryxian-metamorphosis-the-flux-shift-system) phenomena. Rich in [Xantrium](Project-ERYX) and [Architect Labyrinths](Eryxian-Labyrinths).
+    *   **Features:** Characterized by its three suns, complex gravitational interactions, a warped protoplanetary disk creating [Scorched Cycles](Scorched-Cycles), and unique atmospheric and geological conditions on Eryxia that foster bizarre life and [Flux-Shift](Eryxian-World#eryxian-metamorphosis-the-flux-shift-system) phenomena. The planet itself is wrapped in [the Ballast](The-Ballast), the Architect mass-lattice that makes it read as a giant from any distance; for the real system's observation record, see [GW Orionis: Observations](GW-Orionis-Observations). Rich in [Xantrium](Project-ERYX) and [Architect Labyrinths](Eryxian-Labyrinths).
 
 *   **The Er System (Gordian Moon's System):**
     *   **Significance:** Home to the gas giant Gord and its enigmatic moon, [Gordian](Gordian-Moon-in-Eryxian-Universe) – a colossal, ancient Worldship. Located in the constellation Lyra, obscured by a molecular cloud.

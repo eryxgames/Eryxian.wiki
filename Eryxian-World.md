@@ -36,16 +36,21 @@ The defining feature of the Athe system is its **warped protoplanetary disk**. T
 
 **Eryxia: The Improbable Planet**
 
-Eryxia resides within a *gap* in the Middle Ring, a region of relative stability carved out by its own gravity. It's a "planet that shouldn't exist," a testament to the tenacity of life (or perhaps the intervention of forces beyond our current understanding).
+Eryxia resides within a *gap* in the Middle Ring, a region of relative stability carved out by its combined gravity — the planet's own, and that of [the Ballast](The-Ballast) above it. It is a "planet that shouldn't exist": a world whose survival looks less like luck and more like intervention by forces beyond current understanding.
 
 **Eryxia's Properties:**
 
 *   **Type:** Terrestrial (rocky) planet
-*   **Size:** Significantly larger than Earth (approximately 2.6 times Earth's
-    radius), but with a mass approaching that of Jupiter. This anomalous
-    mass-to-volume ratio is explained by an extraordinary concentration of
-    heavy elements in the core and crust, along with degenerate or collapsed
-    exotic matter believed to exist deep within the planet's interior.
+*   **Size and mass:** Significantly larger than Earth (approximately 2.6
+    times Earth's radius), with a planetary mass of about 7.4 Earths. From
+    any distance, however, Eryxia registers as a body of several Jupiter
+    masses. The difference is real, and it is not the planet's: it orbits
+    above the world, in the dark node swarm known as [the
+    Ballast](The-Ballast), whose mass shapes the ring gap while cancelling
+    to nothing at the surface. The interior remains extraordinary in its
+    own right — non-homogeneous, threaded with ultra-dense lodes of
+    degenerate and semi-collapsed exotic matter, much of it believed to be
+    the buried remains of ancient falls from the lattice above.
 *   **Gravity:** Inhomogeneous and highly variable across the surface,
     ranging from approximately 0.75g in low-density zones to 1.5g+ in
     high-density mascon regions (see [Mascons and Gravity
@@ -53,7 +58,9 @@ Eryxia resides within a *gap* in the Middle Ring, a region of relative stability
     near 1.1g, but the local gravitational field can shift dramatically
     over relatively short distances. This presents significant engineering
     and biological challenges for any species inhabiting or operating on
-    the planet.
+    the planet. Rare charted anomaly pockets above shallow exotic-matter
+    lodes fall outside even this range and are marked as no-go terrain on
+    operational maps.
 *   **Atmosphere:** Dense and humid at sea level (2-3 atmospheres of
     pressure), with composition that varies regionally. Some areas are
     breathable for humans within a specific altitude band; others contain

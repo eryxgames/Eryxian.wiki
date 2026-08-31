@@ -4,39 +4,39 @@ Welcome to the Eryxian Wiki!
 ***
 [Eryxian Science Talks on Telegram](https://t.me/+tiszM2PilHU3NmI0) | [Interactive Utilities (Experimental)](https://eryxian.com/Eryxian) | [eryxian.com](https://eryxian.com/)
 
-> Note: The terms "Eryxian Universe" is used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia star system ("Eryxian World") itself or Eryxian card game and RPG storyline
+> Note: The term "Eryxian Universe" is used loosely to describe the narrative world which is shared by all stellar systems and planets in Eryxian games—not only the Eryxia star system ("Eryxian World") itself or Eryxian card game and RPG storyline
 
 <!-- RECENTLY_UPDATED_START -->
 ## Recently Updated
 
 *(Articles updated)*
-- [[Currency]] • Last updated: 2026-05-05
-- [[Collective-Vectorspace]] • Last updated: 2026-05-05
 - [[Locations-TCG]] • Last updated: 2026-04-30
 - [[Hexet]] • Last updated: 2026-04-30
 - [[Sciences-Eryxian]] • Last updated: 2026-04-29
 - [[Locations]] • Last updated: 2026-04-29
 - [[Eryxian-World]] • Last updated: 2026-04-29
 - [[Eryxian-Tribes-Summary]] • Last updated: 2026-04-29
+- [[Deep-Bore]] • Last updated: 2026-04-29
+- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-26
 <!-- RECENTLY_UPDATED_END -->
 
-# Eryxian World: Where the Known Universe Ends and Imagination Begins
+# Eryxian World: A Living Planet in a Broken Sky
 
-Beyond the familiar laws of physics, beyond the charted stars, lies a realm where science and myth intertwine. Welcome to the **Eryxian universe**, a science fantasy setting born from the real chaos of the **GW Orionis** trinary star system (GW stands for *G*ould *W*indow, a region of the sky rich in young stars), yet expanding to encompass cosmic mysteries, ancient technologies, and the very nature of sentience itself. This wiki is your guide to exploring this boundless frontier, a frontier that extends to the furthest reaches of the cosmos and beyond.
+The **Eryxian universe** is a science-fantasy setting built on a real, damaged star system: **GW Orionis**, a young trinary in Orion whose planet-forming disk has been torn into three misaligned rings. (The designation follows the variable-star lettering convention; the system sits among the young stars of Orion's Gould Belt fields.) The wiki keeps the real sky's shape — three suns, torn rings, a gap that demands several Jupiter masses — and builds outward from it: a planet, its tribes and colonists, the machine Collective, the ruins of the Architects, and the deep-time questions underneath them all. This is the lorebook: the reference for the games, and a place where the strange parts come with numbers you can check.
 
-## A Universe Forged in Stellar Fire
+## Three Suns and a Torn Disk
 
-The Eryxian universe is not a place of gentle starlight and predictable orbits. Take this system for instance: **Eryxia**, a planet orbiting within the tumultuous GW Orionis system, a *real* stellar nursery in the constellation Orion. Here, three stars – **Athe**, **Nyx**, and **Khao** – engage in a gravitational standoff that has sculpted a world unlike any other:
+Nothing here orbits quietly. **Eryxia** circles inside the GW Orionis system, a *real* stellar nursery in Orion, where three stars – **Athe**, **Nyx**, and **Khao** – hold an uneasy gravitational arrangement that has shaped everything below:
 
-*   **Athe:** The primary, sun-like star, providing the foundation of life.
+*   **Athe:** The sun-like primary; Eryxia's daylight, warmth, and calendar.
 *   **Nyx:** A red dwarf, its eccentric orbit bringing the crimson-tinged **Nyx Season** and surges of radiation.
-*   **Khao:** A distant giant, its millennia-long passage unleashing the cataclysmic **Chaos Cycle**, a crucible of destruction and rebirth.
+*   **Khao:** A distant giant on a millennia-long orbit; each passage brings the **Chaos Cycle**, which scorches the surface and forces the biosphere to rebuild.
 
-Surrounding this stellar trio is a **warped protoplanetary disk**, a swirling maelstrom of dust, gas, and the building blocks of worlds – a constant reminder of the universe's inherent chaos.
+Around all three lies a **warped protoplanetary disk**, torn into misaligned rings and still fed by an infalling gas stream – the same structure our own telescopes have mapped ([GW Orionis: Observations](GW-Orionis-Observations)).
 
-## Eryxia: Life on the Edge of Reality
+## Eryxia: Life Under Three Suns
 
-Eryxia itself is a testament to the resilience and adaptability of life. This vibrant world, *a key location within a larger, interconnected saga*, is characterized by:
+Eryxia is where the setting's questions get bodies. The planet — *one key location in a larger, interconnected story* — is defined by:
 
 *   **Hyper-Evolution:** Driven by radiotrophic metabolism (harnessing stellar radiation), frequent genetic exchange, and the pressures of the Chaos Cycle, Eryxian lifeforms exhibit an astonishing diversity and a unique system of metamorphosis known as **Flux-Shift**.
 *   **Constrained Existence:** A dense, layered atmosphere confines breathable conditions for humanoids to a specific altitude range, shaping the planet's ecosystems and civilizations.
@@ -48,7 +48,7 @@ Eryxia itself is a testament to the resilience and adaptability of life. This vi
 
 ### Eryxia (GW Orionis [ABC] b)
 
-[Eryxia](Eryxian-World) is a high-density terrestrial world—a Mega-Earth—orbiting the triple-star system of GW Orionis. Composed primarily of heavy elements such as Osmium, Iridium, and Iron, the planet's composition is defined by Collapsed Heavy Isotopes. Current mining surveys suggest the presence of Stable Exotic Matter lodes, including Degenerate Iridium and Isotopic Lead-209—matter so compressed by the gravitational stresses of the triple-star system’s birth that it maintains "semi-collapsed" properties.
+[Eryxia](Eryxian-World) is a terrestrial super-Earth of roughly 7.4 Earth masses and 2.6 Earth radii, orbiting the triple-star system of GW Orionis — yet from any distance it registers as a body of several Jupiter masses. The difference is not the planet's: it orbits above it, in [the Ballast](The-Ballast), the dark Architect node-lattice bound around Eryxia. The interior is dramatically non-homogeneous — a light, cavern-riddled bulk threaded with lodes of Osmium, Iridium, Iron and Collapsed Heavy Isotopes. Current mining surveys confirm Stable Exotic Matter lodes, including Degenerate Iridium and Isotopic Lead-209: matter that holds its "semi-collapsed" state above a critical mass, compressed in the system’s violent birth or delivered by ancient falls from the lattice.
 
 ------------------------------
 ### Physical Characteristics & Gravimetrics
@@ -57,6 +57,7 @@ Due to these mass concentrations, the planet exhibits significant Gravity Anomal
 
 * Mascon Areas: Localized spikes in mass increase surface gravity to 1.5g.
 * Silicate Caverns: Regions of lower-density rock where gravity drops to 0.75g.
+* Anomaly Pockets: Rare charted zones above shallow exotic-matter lodes exceed both bounds and are flagged as no-go terrain (see [The Ballast](The-Ballast)).
 
 ------------------------------
 ### Atmospheric Composition & "Gravity Gales"
@@ -118,16 +119,16 @@ The Collective presents as a unified hive mind. It is not. It is a **Byzantine n
 
 ## Eryxian Civilizations: Across Space and Time
 
-The Eryxian universe is not limited to a single planet. It's a vast canvas where civilizations rise and fall, leaving behind echoes of their existence across space and time, *stretching from the familiar corners of the galaxy to the cosmic microwave background radiation horizon and beyond*. This setting explores:
+The Eryxian universe is not limited to a single planet. Civilizations rise and fall across it, leaving traces from the familiar corners of the galaxy out to the cosmic microwave background horizon. The setting follows:
 
 *   **The Eryxians:** The diverse humanoid inhabitants of Eryxia, each adapted to unique niches and possessing fragmented knowledge of a lost past.
 *   **The Ancient Legacy:** The remnants of a technologically advanced civilization that once spanned this region of space, leaving behind enigmatic ruins, bio-engineered creatures, and unanswered questions.
 *   **The Human Frontier:** The expansion of humanity into the cosmos, encountering new worlds, new challenges, and the potential for both conflict and cooperation.
-*   **Beyond Comprehension:** Hints of forces operating on scales far grander than individual stars or galaxies – ancient entities, cosmic horrors, and the very fabric of reality itself. *The mysteries of Eryxia's planetary and stellar system are but threads in this larger, interconnected storyline*.
+*   **Beyond Comprehension:** Forces working far above stellar scale – old entities, engineered stars, structures that use horizons as archives. *Eryxia's own mysteries are threads in this larger storyline.*
 
 ## The Eryxian Philosophy: Exploring Sentience and the Limits of Science
 
-At its core, the Eryxian universe is a meditation on the nature of sentience, the relationship between technology and environment, and the potential for scientific understanding to evolve along radically different paths.
+At its core, the Eryxian universe is about sentience, about technology shaped by environment, and about how differently scientific understanding can develop.
 
 It asks:
 
@@ -135,11 +136,11 @@ It asks:
 *   What forms might technology take when shaped by forces we barely comprehend?
 *   Can science truly grasp the ultimate mysteries of the cosmos, or are there limits to what can be known?
 
-While embracing elements of fantasy, Eryxia strives for **internal scientific consistency**. Its bizarre features are grounded in plausible (though often extrapolated) principles of physics, biology, chemistry, and astrobiology. It is a universe designed to inspire both awe and critical thinking.
+While embracing elements of fantasy, Eryxia strives for **internal scientific consistency**. Its bizarre features are grounded in plausible (though often extrapolated) principles of physics, biology, chemistry, and astrobiology. It is a universe meant to be argued with: the marvels come with numbers you can check.
 
 ## The Eryxian Project: Games and Beyond
 
-The Eryxian universe provides the vibrant backdrop for a growing range of interconnected projects:
+The Eryxian universe is the shared setting of a growing range of connected projects:
 
 *   **Eryxian:** A strategic card game (available in both print-and-play and interactive digital formats) where players lead their chosen Eryxian faction to dominance, navigating the challenges of this extraordinary world.
 *  **Future expansions:** Will include role playing games, and other board games.
@@ -150,15 +151,15 @@ The Eryxian universe also connects to the broader techno-sci-fi and techno-fanta
 *   **Stardrift:** A text-based adventure game, powered by the custom open-source text game engine CLIo.
 *   **Gordian:** A text-based strategy techno-fantasy building and resource management adventure game.
 
-These projects offer diverse perspectives and gameplay experiences within a shared, ever-expanding cosmos.
+These projects offer different perspectives and gameplay experiences within one shared, still-growing cosmos.
 
 ## Wiki Contents
 
 Explore the depths of the Eryxian universe through these key sections:
 
-*   **[Eryxian World](Eryxian-World):** Delve into the scientific and speculative exobiology and astrophysics foundations of Eryxia: its unique astronomy, geology, atmosphere, oceans, biomes, and the incredible adaptations of its flora and fauna.
-*   **[Eryxian Civilizations](Eryxian-Civilizations):** Discover the diverse cultures, technologies, and societies of the Eryxian species, and their place within the broader galactic context and that of other civilizations across time and space.
-*   **[Eryxian Mythos](Eryxian-Mythos):** Unravel the myths, legends, and religions of the Eryxians, and explore the profound mysteries of Eryxia's past, including the legacy of its lost civilization.
+*   **[Eryxian World](Eryxian-World):** The scientific and speculative exobiology and astrophysics foundations of Eryxia: its astronomy, geology, atmosphere, oceans, biomes, and the adaptations of its flora and fauna.
+*   **[Eryxian Civilizations](Eryxian-Civilizations):** The cultures, technologies, and societies of the Eryxian species, and their place within the broader galactic context and that of other civilizations across time and space.
+*   **[Eryxian Mythos](Eryxian-Mythos):** The myths, legends, and religions of the Eryxians, and the mysteries of Eryxia's past, including the legacy of its lost civilization.
 *   **Other Worlds:** Besides Eryxia, wiki describes in detail backgrounds and features of other Eryxian Universe star systems and unique planetary biomes and their mysteries, f.i. [Gordian Moon](Gordian) and [Rheos-Ionthara](OW-Ionthara) systems, connected to Ancient Builders-Architects enigma of Eryxian Mythos.
 ***
 ## Community
@@ -173,5 +174,3 @@ Copyright Daniel Sandner © 2024-25. This Eryxian Game Lore Wiki is licensed und
 
 This wiki aims to provide a strong foundation for Eryxian Game Masters to forge their unique stories and campaigns within the Eryxian universe.
 Moreover, to serve as a developing and centralized resource for unified information and lore concerning the Eryxian Universe, ensuring consistency and depth for all contributors and players.
-
-

@@ -11,13 +11,13 @@ Welcome to the Eryxian Wiki!
 
 *(Articles updated)*
 - [[The-Ballast]] • Last updated: 2026-08-31
+- [[Other-Civilizations]] • Last updated: 2026-08-31
+- [[Hyperstructures-and-Extragalactic-Archaeology]] • Last updated: 2026-08-31
 - [[GW-Orionis-Observations]] • Last updated: 2026-08-31
+- [[Ethnosorcery-and-Technosorcery]] • Last updated: 2026-08-31
 - [[Eryxian-World]] • Last updated: 2026-08-31
 - [[Eryxian-TCG-World-Overview]] • Last updated: 2026-08-31
-- [[Campaigns]] • Last updated: 2026-08-31
-- [[Cairo]] • Last updated: 2026-08-31
-- [[Astronomy]] • Last updated: 2026-08-31
-- [[Currency]] • Last updated: 2026-05-05
+- [[Eryxian-Mythos]] • Last updated: 2026-08-31
 <!-- RECENTLY_UPDATED_END -->
 
 # Eryxian World: A Living Planet in a Broken Sky

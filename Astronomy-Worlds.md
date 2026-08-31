@@ -41,7 +41,7 @@ This section details the primary star systems associated with the major factions
 *   **K'harr Prime System (Gliese 667 Cc dominant, with Kepler-16b & Aethel in resonance)**
     *   **Astronomical Data:** Gliese 667C is a real trinary system of red dwarf stars. Gl 667Cc is a super-Earth in the habitable zone. Kepler-16b (real) is a circumbinary planet. 51 Pegasi b ("Dimidium," real) is a hot Jupiter; Aethel is its (fictional) moon.
     *   **Eryxian Universe Lore & Significance:**
-        *   **Factional Interest:** Homeworld/Primary Nexus of the silicon-based [Twaar Concordance](Other-Civilizations#civilization-1-the-ktharr-concordance). The complex gravitational resonances are vital for their technology and energy.
+        *   **Factional Interest:** Homeworld/Primary Nexus of the silicon-based [Twaar Concordance](Other-Civilizations#civilization-1-the-twaar-concordance). The complex gravitational resonances are vital for their technology and energy.
         *   **Strategic Value:** Source of Harmonized Crystals. The unique system dynamics might be impossible for other factions to easily navigate or exploit.
         *   **Narrative Hooks:** Exploring the Twaar's crystalline cities, understanding their resonant technology, diplomatic missions to this incredibly alien but ordered civilization.
 

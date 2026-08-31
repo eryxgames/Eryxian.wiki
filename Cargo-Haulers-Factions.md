@@ -82,7 +82,7 @@ The [Collective](Eryxian-Civilizations#collective) does not engage in "trade" in
 
 ## Concordance: Resonant Caravans of Crystal
 
-The silicon-based [K'tarr](Other-Civilizations#civilization-1-the-ktharr-concordance) prioritize harmony, stability, and the expansion of their understanding of cosmic resonances. Their "cargo hauling" reflects this deliberate and methodical nature.
+The silicon-based [K'tarr](Other-Civilizations#civilization-1-the-twaar-concordance) prioritize harmony, stability, and the expansion of their understanding of cosmic resonances. Their "cargo hauling" reflects this deliberate and methodical nature.
 
 *   **Nature of "Cargo":**
     *   **Harmonized Crystals:** Their most crucial resource, essential for energy, communication, and their unique technology.

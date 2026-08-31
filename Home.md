@@ -10,14 +10,14 @@ Welcome to the Eryxian Wiki!
 ## Recently Updated
 
 *(Articles updated)*
-- [[Locations-TCG]] • Last updated: 2026-04-30
-- [[Hexet]] • Last updated: 2026-04-30
-- [[Sciences-Eryxian]] • Last updated: 2026-04-29
-- [[Locations]] • Last updated: 2026-04-29
-- [[Eryxian-World]] • Last updated: 2026-04-29
-- [[Eryxian-Tribes-Summary]] • Last updated: 2026-04-29
-- [[Deep-Bore]] • Last updated: 2026-04-29
-- [[Eryxian-Technology-Propulsion]] • Last updated: 2026-04-26
+- [[The-Ballast]] • Last updated: 2026-08-31
+- [[GW-Orionis-Observations]] • Last updated: 2026-08-31
+- [[Eryxian-World]] • Last updated: 2026-08-31
+- [[Eryxian-TCG-World-Overview]] • Last updated: 2026-08-31
+- [[Campaigns]] • Last updated: 2026-08-31
+- [[Cairo]] • Last updated: 2026-08-31
+- [[Astronomy]] • Last updated: 2026-08-31
+- [[Currency]] • Last updated: 2026-05-05
 <!-- RECENTLY_UPDATED_END -->
 
 # Eryxian World: A Living Planet in a Broken Sky

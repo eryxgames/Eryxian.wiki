@@ -79,7 +79,7 @@ This constant interplay creates a dynamic and strategically rich environment, wh
 **Disciplines (Schools) of Ethnosorcery:**
 
 *   **Stellar Arts (Electromagnetic Manipulation)**
-    *   **Practitioners:** Stellar Seraphs, Neuro-Weave Collective, Eryxians (Flux Sorcery), K'tharr Concordance.
+    *   **Practitioners:** Stellar Seraphs, Neuro-Weave Collective, Eryxians (Flux Sorcery), Twaar Concordance.
     *   **Focus:** Manipulation of electromagnetic forces, plasma, and magnetic fields.
     *   **Example Spells:**
         *   **Tier 1:**

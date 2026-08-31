@@ -1,32 +1,32 @@
 Spacefaring civilizations designed for the Eryxian Civilizations and Cargo Saga strategic games, incorporating the new "Executive Considerations" section:
 
-# **Civilization 1: The K'tharr Concordance**
+# **Civilization 1: The Twaar Concordance**
 
 *   **Homeworld:**
     *   **Category A:** Kepler-16b (Circumbinary)
     *   **Category B:** 51 Pegasi b's moon, *Aethel* (Hot Jupiter Moon)
     *   **Category C:** Gliese 667 Cc (Super-Earth)
 
-**Homeworld Synthesis:** *K'tharr Prime* is Gliese 667 Cc, existing in a trinary star system and a circumbinary orbit around two of the red dwarf stars. It experiences chaotic gravitational interactions with Kepler-16b and the moon Aethel, with all celestial bodies existing in a state of celestial harmonic resonance with one another.
+**Homeworld Synthesis:** *Twaar Prime* is Gliese 667 Cc, existing in a trinary star system and a circumbinary orbit around two of the red dwarf stars. It experiences chaotic gravitational interactions with Kepler-16b and the moon Aethel, with all celestial bodies existing in a state of celestial harmonic resonance with one another.
 
-*   **Biological Basis:** The K'tharr are silicon-based lifeforms, evolved to withstand the extreme temperature fluctuations and radiation bursts characteristic of their home system. Their bodies are crystalline structures, incredibly durable but slow-moving and slow to reproduce. They have a natural resonance with certain types of crystalline formations, allowing them to manipulate energy fields with surprising precision. Their sensory organs are attuned to subtle shifts in gravitational and electromagnetic fields, making them excellent navigators in complex star systems. They "see" through fluctuations in the electromagnetic spectrum.
+*   **Biological Basis:** The Twaar are silicon-based lifeforms, evolved to withstand the extreme temperature fluctuations and radiation bursts characteristic of their home system. Their bodies are crystalline structures, incredibly durable but slow-moving and slow to reproduce. They have a natural resonance with certain types of crystalline formations, allowing them to manipulate energy fields with surprising precision. Their sensory organs are attuned to subtle shifts in gravitational and electromagnetic fields, making them excellent navigators in complex star systems. They "see" through fluctuations in the electromagnetic spectrum.
 
 *   **Technological Path:**
-    *   **Energy Sources:** The K'tharr have mastered the art of harnessing energy from the gravitational and magnetic interactions within their complex star system. They utilize massive orbital "Resonance Siphons" that draw power from the fluctuating fields. They also exploit geothermal energy from K'tharr Prime's core, channeled through naturally occurring crystalline veins.
+    *   **Energy Sources:** The Twaar have mastered the art of harnessing energy from the gravitational and magnetic interactions within their complex star system. They utilize massive orbital "Resonance Siphons" that draw power from the fluctuating fields. They also exploit geothermal energy from Twaar Prime's core, channeled through naturally occurring crystalline veins.
     *   **Space Travel:** Their primary mode of travel is a form of "Gravitic Sailing." They use large, crystalline sails that interact with the gravitational currents and magnetic fields of star systems. This allows for relatively fast in-system travel, but interstellar journeys are long and require careful planning to utilize gravitational slingshots and "resonance lanes" between stars. They do possess a crude form of FTL, based on momentarily phasing into a higher spatial dimension where distances are compressed, but it is extremely energy-intensive and imprecise.
     *   **Communication:** They communicate through modulated electromagnetic pulses, capable of reaching across interstellar distances, but susceptible to interference from strong stellar activity. They also use a form of "quantum entanglement resonance" with specially grown crystals for instantaneous communication, but this is limited to pre-paired crystals.
     *   **Weapons/Defense:** Their weaponry focuses on manipulating gravitational fields and energy. They can create localized gravity wells to trap or crush enemies, project focused beams of electromagnetic radiation, and erect shimmering energy shields based on resonant crystalline structures.
 
 *   **Culture and Society:**
-    *   **Social Structure:** The K'tharr Concordance is a collective consciousness, with individual K'tharr acting as nodes within a larger network. Decisions are made through a complex process of consensus, guided by ancient algorithms and the wisdom of the oldest, most resonant crystals.
-    *   **Values and Goals:** The K'tharr value stability, harmony, and the expansion of their understanding of the universe's fundamental forces. They are driven by a desire to map and control the chaotic energies of the galaxy, bringing order to what they perceive as a dangerously unstable system.
+    *   **Social Structure:** The Twaar Concordance is a collective consciousness, with individual Twaar acting as nodes within a larger network. Decisions are made through a complex process of consensus, guided by ancient algorithms and the wisdom of the oldest, most resonant crystals.
+    *   **Values and Goals:** The Twaar value stability, harmony, and the expansion of their understanding of the universe's fundamental forces. They are driven by a desire to map and control the chaotic energies of the galaxy, bringing order to what they perceive as a dangerously unstable system.
     *   **Relationship with the Galaxy:** They are cautiously expansionist, seeking to establish "Resonance Nodes" on strategically important celestial bodies to expand their network and control the flow of energy. They are wary of other civilizations, viewing them as potential disruptors of the cosmic balance.
 
 *   **Factions/Subfactions:**
     *   **The Harmonizers:** The dominant faction, focused on maintaining stability and expanding the Concordance's influence through careful planning and control.
     *   **The Resonators:** A more radical faction that believes in actively shaping and manipulating the galaxy's energy flows, even at the risk of creating temporary instability. They are responsible for developing the more experimental technologies, including the crude FTL drive.
 
-*   **Techno-Fantasy Element:** **Crystalline Matrix Manipulation.** The K'tharr can grow and manipulate complex crystalline structures with incredible precision, using them for everything from energy storage and computation to construction and warfare. They can even create temporary, sentient crystalline entities to serve specific purposes.
+*   **Techno-Fantasy Element:** **Crystalline Matrix Manipulation.** The Twaar can grow and manipulate complex crystalline structures with incredible precision, using them for everything from energy storage and computation to construction and warfare. They can even create temporary, sentient crystalline entities to serve specific purposes.
 
 *   **Eryxian Game Integration:**
     *   **Unique Units/Structures:**
@@ -39,12 +39,12 @@ Spacefaring civilizations designed for the Eryxian Civilizations and Cargo Saga 
     *   **Strategic Strengths/Weaknesses:**
         *   **Strengths:** Powerful in-system defense, strong energy generation, resilient units.
         *   **Weaknesses:** Slow interstellar travel, vulnerable to EMP weapons, slow unit production.
-    *   **Lore Hooks:** The K'tharr Concordance are ancient guardians of a region of space riddled with gravitational anomalies and unstable energy flows. They hold the key to understanding and navigating these dangerous regions, but their methods are often inscrutable to other civilizations.
+    *   **Lore Hooks:** The Twaar Concordance are ancient guardians of a region of space riddled with gravitational anomalies and unstable energy flows. They hold the key to understanding and navigating these dangerous regions, but their methods are often inscrutable to other civilizations.
 
 * **Executive Considerations**
-    *   **Strategic Resource Focus**: **Harmonized Crystals**. These unique crystals, grown only under the specific conditions of K'tharr Prime's trinary star system, are crucial for the K'tharr's energy generation, gravitic manipulation, and communication technologies. The scarcity of these crystals outside their home system limits their expansion and makes them fiercely protective of their crystal mines.
-    *   **Expansion Challenges**: The K'tharr's reliance on complex gravitational and magnetic fields for energy and travel makes it difficult for them to establish colonies outside of systems with similar characteristics. Their silicon-based biology is also poorly adapted to environments with abundant organic life, which they view as chaotic and potentially disruptive.
-        *  **Diplomacy and Conflict**:The K'tharr will favor deals that bring resource stability and a lack of conflict, in order to preserve universal balance. They will likely be extremely wary of any civilizations that tamper with celestial bodies and magnetic fields.
+    *   **Strategic Resource Focus**: **Harmonized Crystals**. These unique crystals, grown only under the specific conditions of Twaar Prime's trinary star system, are crucial for the Twaar's energy generation, gravitic manipulation, and communication technologies. The scarcity of these crystals outside their home system limits their expansion and makes them fiercely protective of their crystal mines.
+    *   **Expansion Challenges**: The Twaar's reliance on complex gravitational and magnetic fields for energy and travel makes it difficult for them to establish colonies outside of systems with similar characteristics. Their silicon-based biology is also poorly adapted to environments with abundant organic life, which they view as chaotic and potentially disruptive.
+        *  **Diplomacy and Conflict**:The Twaar will favor deals that bring resource stability and a lack of conflict, in order to preserve universal balance. They will likely be extremely wary of any civilizations that tamper with celestial bodies and magnetic fields.
 
 ---
 
@@ -110,7 +110,7 @@ Spacefaring civilizations designed for the Eryxian Civilizations and Cargo Saga 
 
 *   **Technological Path:**
     *   **Energy Sources:** They have mastered the art of manipulating zero-point energy, drawing power from the quantum vacuum itself. This provides them with a virtually limitless supply of clean energy.
-    *   **Space Travel:** They utilize "Dimensional Shunting." They can briefly shift themselves and their constructs into a higher spatial dimension, where distances are compressed, allowing for faster-than-light travel. This is a refined version of the K'tharr's crude FTL, based on a deeper understanding of the underlying physics. They also developed a technology referred to as "stargates."
+    *   **Space Travel:** They utilize "Dimensional Shunting." They can briefly shift themselves and their constructs into a higher spatial dimension, where distances are compressed, allowing for faster-than-light travel. This is a refined version of the Twaar's crude FTL, based on a deeper understanding of the underlying physics. They also developed a technology referred to as "stargates."
     *   **Communication:** They communicate through telepathy, projecting their thoughts and emotions directly into the minds of others. This is facilitated by their energy-based nature and their mastery of zero-point energy.
     *   **Weapons/Defense:** Their weaponry focuses on manipulating energy fields and spacetime itself. They can create powerful energy shields, project beams of concentrated energy, and even generate localized distortions in spacetime to disrupt enemy attacks.
 

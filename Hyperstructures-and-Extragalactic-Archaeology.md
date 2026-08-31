@@ -28,7 +28,7 @@
 **Authors:**
 *   Dr. Xy'laria Threnn, *Lead Archaeophysicist*
 *   Dr. Vor'tak Zyl, *Senior Propulsion Theorist*
-*   Dr. K'tharr'ra, *Astro-Engineering Specialist*
+*   Dr. Twaar'ra, *Astro-Engineering Specialist*
 
 **Affiliation:**
 *   The Xenotech Retrieval and Reconstruction Laboratory (XRRL), Cygnus X-1 Research Station, Eryxian Federation

@@ -102,7 +102,7 @@ The silicon-based [K'tarr](Other-Civilizations#civilization-1-the-ktharr-concord
     *   Extreme patience in transit; their journeys can take centuries by external reckoning.
     *   Highly defensive of their "Resonance Siphons" and crystal sources.
     *   Communication via modulated EM pulses or paired quantum-entangled crystals.
-*   **Novel Idea:** *Resonant Cargo Transfer:* The K'tharr might not physically "dock" to transfer cargo in the human sense. Instead, they could use focused gravitational or resonant energy fields to transfer materials (especially energy or raw crystal dust) between ships or stations at a short distance, a process that looks like a shimmering energy bridge.
+*   **Novel Idea:** *Resonant Cargo Transfer:* The Twaar might not physically "dock" to transfer cargo in the human sense. Instead, they could use focused gravitational or resonant energy fields to transfer materials (especially energy or raw crystal dust) between ships or stations at a short distance, a process that looks like a shimmering energy bridge.
 
 ---
 

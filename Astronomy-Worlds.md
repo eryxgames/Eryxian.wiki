@@ -41,9 +41,9 @@ This section details the primary star systems associated with the major factions
 *   **K'harr Prime System (Gliese 667 Cc dominant, with Kepler-16b & Aethel in resonance)**
     *   **Astronomical Data:** Gliese 667C is a real trinary system of red dwarf stars. Gl 667Cc is a super-Earth in the habitable zone. Kepler-16b (real) is a circumbinary planet. 51 Pegasi b ("Dimidium," real) is a hot Jupiter; Aethel is its (fictional) moon.
     *   **Eryxian Universe Lore & Significance:**
-        *   **Factional Interest:** Homeworld/Primary Nexus of the silicon-based [K'tharr Concordance](Other-Civilizations#civilization-1-the-ktharr-concordance). The complex gravitational resonances are vital for their technology and energy.
+        *   **Factional Interest:** Homeworld/Primary Nexus of the silicon-based [Twaar Concordance](Other-Civilizations#civilization-1-the-ktharr-concordance). The complex gravitational resonances are vital for their technology and energy.
         *   **Strategic Value:** Source of Harmonized Crystals. The unique system dynamics might be impossible for other factions to easily navigate or exploit.
-        *   **Narrative Hooks:** Exploring the K'tharr's crystalline cities, understanding their resonant technology, diplomatic missions to this incredibly alien but ordered civilization.
+        *   **Narrative Hooks:** Exploring the Twaar's crystalline cities, understanding their resonant technology, diplomatic missions to this incredibly alien but ordered civilization.
 
 *   **Cygnus Prime System (Kepler-186f dominant, interacting with PH1b & Xylos)**
     *   **Astronomical Data:** Kepler-186f (real) is an Earth-sized planet in the habitable zone of a red dwarf. PH1b (Kepler-64b, real) is a planet in a quadruple star system. HD 209458 b ("Osiris," real) is a hot Jupiter; Xylos is its (fictional) resource-rich moon.
@@ -114,7 +114,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Earth-like planets in close, tidally locked orbits (e.g., ~10-hour periods) around white dwarfs could maintain liquid water for 7-8 billion years. Rapid rotation on tidally locked worlds can promote habitability. Planets may be "second-generation," formed from red giant debris.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Ancient, isolated civilizations on "graveyard worlds" or "second chance" planets. Discovery of artificially moved planets or Architect-seeded life.
-        *   **Factional Interest:** Neuro-Weave (long-term stable energy). K'tharr (research into extreme stability). Ascendancy Transients (potential sites of ancient wisdom or long-slumbering entities).
+        *   **Factional Interest:** Neuro-Weave (long-term stable energy). Twaar (research into extreme stability). Ascendancy Transients (potential sites of ancient wisdom or long-slumbering entities).
         *   **Architect Connections/Eryxian Twist:** A white dwarf is an Architect-modified "stellar heart" powering a hidden enclave or computational network. The planets contain recycled Architect tech within their geology.
         *   **Source Type:** Astrophysical modeling, exoplanet detection surveys. (Ref: `p-1-G25P.md`, §I.A.1)
 
@@ -122,7 +122,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Second-generation planets orbiting rapidly spinning neutron stars. PSR J0337+1715 is a hierarchical trinary (pulsar + 2 WDs) with a debated sub-Moon-mass exoplanet candidate. "Diamond planets" (e.g., around PSR J1719-1438) are carbon-rich cores of former stars.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Extreme radiation hazard. The "ghost planet" of PSR J0337+1715 could be an Architect artifact or illusion. Diamond planets are sources of ultra-hard materials.
-        *   **Factional Interest:** TAM/Human Enterprises (mining diamond planets). K'tharr (materials science). Ascendancy Transients (extreme physics research).
+        *   **Factional Interest:** TAM/Human Enterprises (mining diamond planets). Twaar (materials science). Ascendancy Transients (extreme physics research).
         *   **Architect Connections/Eryxian Twist:** PSR J0337+1715 "planet" is a dormant Architect sentinel. The trinary system itself is an Architect-engineered resonator or beacon. "Red noise" is a cloaking field.
         *   **Source Type:** Pulsar timing observations, astrophysical modeling. (Ref: `p-1-G25P.md`, §I.A.2)
 
@@ -138,7 +138,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** ~10.5 Jupiter-mass gas giant in a triple K-M-M star system (68 ly). Orbits at ~12,000 AU with a ~1.26 million-year period. Likely young, part of Carina-Near moving group. Infrared colors suggest low surface gravity.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Isolated deep-time observation post, hidden base, forgotten colony, or home to a species with very slow perception.
-        *   **Factional Interest:** K'tharr (espionage/long-term research). Neuro-Weave (isolated network node). Ascendancy Transients (meditation/observation point).
+        *   **Factional Interest:** Twaar (espionage/long-term research). Neuro-Weave (isolated network node). Ascendancy Transients (meditation/observation point).
         *   **Architect Connections/Eryxian Twist:** A colossal Architect generation ship or deep-time archive in a deliberate parking orbit. Its low gravity signature is due to artificial, hollow internal structures.
         *   **Source Type:** Direct imaging, astrometry. (Ref: `p-1-G25P.md`, §I.A.4)
 
@@ -146,7 +146,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Systems with multiple planets in mean motion resonance (e.g., TOI-700 d & e near 4:3; TOI-1136 has a chain of six). Suggests convergent disk migration.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Sites of unusual energy phenomena due to gravitational harmonics. Stable locations for delicate hyperstructures. Keys to ancient tech (alignments).
-        *   **Factional Interest:** K'tharr (study of resonance). Ascendancy Transients (energy nexuses).
+        *   **Factional Interest:** Twaar (study of resonance). Ascendancy Transients (energy nexuses).
         *   **Architect Connections/Eryxian Twist:** Architect "tuning" for system stability, energy extraction via gravitational waves, or components in celestial computational arrays. Alignments might open temporary jump points or activate Architect devices.
         *   **Source Type:** Transit surveys (TESS, Kepler), radial velocity. (Ref: `p-1-G25P.md`, §I.A.4)
 
@@ -202,7 +202,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Globular cluster, 25,000 ly, hundreds of thousands of ~13 Gyr old stars. Target of 1974 Arecibo message. Inner regions have extreme stellar density.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** "Ancient stellar city." Site of Architect ruins or dormant megastructures. Humanity's first interstellar message target – potential future contact.
-        *   **Factional Interest:** Xeno-archaeologists. Ascendancy Transients (ancient energies). K'tharr (stable, ancient systems).
+        *   **Factional Interest:** Xeno-archaeologists. Ascendancy Transients (ancient energies). Twaar (stable, ancient systems).
         *   **Architect Connections/Eryxian Twist:** The core of M13 *is* a massive, dormant Architect computational device, using the stars as processing nodes.
         *   **Source Type:** Established astronomical data.
 
@@ -232,7 +232,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Planetary nebula, ~1,500 ly in Taurus. Central binary: one star expelling layers, one hot white dwarf. JWST revealed complex hourglass shape and nested rings, suggesting turbulent binary interaction.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Ethereal, hazardous location. Pilgrimage site. Study of late-stage stellar evolution and binary interactions.
-        *   **Factional Interest:** Ascendancy Transients (energy patterns). K'tharr (crystalline gas structures).
+        *   **Factional Interest:** Ascendancy Transients (energy patterns). Twaar (crystalline gas structures).
         *   **Architect Connections/Eryxian Twist:** The "rings" are remnants of an Architect containment system designed to manage or harness the star's death, now partially failed. The binary is its control engine.
         *   **Source Type:** Infrared (JWST MIRI, WISE), optical. (Ref: `p-1-G25P.md` §II.A.2)
 
@@ -269,7 +269,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Erratic, highly polarized radio transient near GC. Variable brightness (factor of 100), switches on/off randomly. Steep spectral index. No significant circular polarization (THOR-GC). Rotation measure highly variable. Plausibly a supersonic neutron star interacting with variable GC interstellar medium.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Enigmatic alien beacon, malfunctioning Architect artifact, new type of stellar object, or a natural but rare plasma phenomenon. Navigational hazard due to interference.
-        *   **Factional Interest:** Neuro-Weave (complex signal, network potential). Ascendancy Transients (new physics). K'tharr (scientific/military intelligence).
+        *   **Factional Interest:** Neuro-Weave (complex signal, network potential). Ascendancy Transients (new physics). Twaar (scientific/military intelligence).
         *   **Architect Connections/Eryxian Twist:** The "heartbeat" of a dormant, colossal Architect biomechanical entity in the GC. Its signals are responses to galactic events or attempts at communication. The variable environment is stirred by the entity.
         *   **Source Type:** Radio surveys (ASKAP, MeerKAT, THOR-GC). (Ref: `p-1-G25P.md` §I.B.1)
 
@@ -277,7 +277,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** SMBH (~1M M⊙, 270 Mly) that had an optical outburst, then extreme X-ray variability. Now shows X-ray QPOs whose period rapidly decreased (18 min in 2022 to 7 min in 2024). Possibly a white dwarf orbiting close to the event horizon, emitting gravitational waves (LISA target).
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Mystery of QPO cause. Radiation hazard.
-        *   **Factional Interest:** Ascendancy Transients/K'tharr (gravity/energy research).
+        *   **Factional Interest:** Ascendancy Transients/Twaar (gravity/energy research).
         *   **Architect Connections/Eryxian Twist:** Architect device/captured star "strumming" the SMBH for energy, FTL comms, or as a weapon. Period change is a countdown or operational modulation. The "white dwarf" is a petrified alien starship core.
         *   **Source Type:** X-ray observatories (XMM-Newton), optical surveys. (Ref: `p-1-G25P.md` §I.B.2)
 
@@ -293,14 +293,14 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Closest ULIRG (250 Mly). Luminosity comparable to a quasar, powered by intense starburst from a galactic merger. >200 massive young star clusters in core. JWST reveals complex chemistry (CO, H2O, HCN, C2H2, CH4) and shock-heated gas in western nucleus (WN), similar to Galactic hot cores but with added shock signatures. Ortho-to-para ratio of C2H2 suggests "chemical fossil" of colder gas. Starburst deeply buried in dust.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Extreme environment (radiation, supernovae, shocks, dust). Source of exotic molecules/isotopes. "Radiation Mist" on galactic scale.
-        *   **Factional Interest:** Ascendancy Transients (exotic energy/matter). TAM (weapon principles, resource). K'tharr (materials science).
+        *   **Factional Interest:** Ascendancy Transients (exotic energy/matter). TAM (weapon principles, resource). Twaar (materials science).
         *   **Architect Connections/Eryxian Twist:** WN is a "wound" from colliding Architect technologies from the two merging galaxies, causing ongoing exotic reactions. The starburst is a byproduct.
         *   **Source Type:** Multi-wavelength observations (IRAS, JWST, Hubble, Chandra, Radio). (Ref: `p-1-G25P.md` §II.A.1)
 
 *   **Galactic Event: Virgo Radial Merger (VRM) - Milky Way's Recent Past**
     *   **Astronomical Data:** Major merger event in Milky Way, <3 billion years ago (more recent than Gaia Sausage/Enceladus). Evidenced by "wrinkles" in stellar phase space (shells, caustics) and "Splash" stars (Fe/H-rich, eccentric orbits in inner halo). Progenitor was likely a massive dwarf galaxy on a radial trajectory.
     *   **Eryxian Universe Lore & Significance:**
-        *   **Narrative Potential:** Discovery of Architect artifacts/K'tharr colony within VRM debris. Dynamically "settling" regions with unusual stellar densities/hazards. Tracing VRM progenitor remnants.
+        *   **Narrative Potential:** Discovery of Architect artifacts/Twaar colony within VRM debris. Dynamically "settling" regions with unusual stellar densities/hazards. Tracing VRM progenitor remnants.
         *   **Factional Interest:** Xeno-archaeologists, explorers. Human colonies might unknowingly be in VRM-affected regions.
         *   **Architect Connections/Eryxian Twist:** VRM progenitor was Architect-processed or inhabited. Collision was a deliberate (or failed) seeding event. "Splash" stars' orbits influenced by a hidden, massive Architect object accompanying the VRM.
         *   **Source Type:** Gaia astrometry/photometry, simulations, spectroscopy. (Ref: `p-1-G25P.md` §II.B.2)
@@ -309,7 +309,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Elongated, river-like structures of stars tidally stripped from dwarf galaxies/globular clusters. Gaia revealed >100. Density variations (gaps, clumps) and "spurs" (like in GD-1, ~26,000 ly away) suggest perturbations by dark matter subhalos or molecular clouds. GD-1's low velocity dispersion consistent with ΛCDM.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Ethereal "star highways" affecting FTL. Mystery of irregularities (Architect influence?). Resource potential if from metal-rich progenitors.
-        *   **Factional Interest:** Explorers Guilds, K'tharr (mapping), Neuro-Weave (network theory).
+        *   **Factional Interest:** Explorers Guilds, Twaar (mapping), Neuro-Weave (network theory).
         *   **Architect Connections/Eryxian Twist:** GD-1's "spur" is the gravitational wake of a colossal derelict Architect ship. The "blob" is exotic particle/micro-artifact shedding. Some streams are Architect-engineered energy conduits or pathways. "Haunted" by psychic residue of progenitors.
         *   **Source Type:** Gaia data, spectroscopy, N-body simulations. (Ref: `p-1-G25P.md` §II.B.3)
 
@@ -317,7 +317,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Iconic ring galaxy. Luminous older yellow core, perfectly circular detached outer ring of young blue stars, with a clear gap. Formation a puzzle; accretion event >2-3 Gyr ago? HI radio data shows extensive HI ring co-spatial with blue ring but larger and mildly warped; no sign of recent major accretion (<1-2 Gyr). Two small HI sources and an optical companion galaxy ~1 Mpc away.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Prime Architect megastructure (arena, preserve, energy collector, artwork, beacon). Mystery of its formation and stability. Unique environments in the ring.
-        *   **Factional Interest:** Ascendancy Transients, K'tharr (intelligent design study).
+        *   **Factional Interest:** Ascendancy Transients, Twaar (intelligent design study).
         *   **Architect Connections/Eryxian Twist:** Central core is Architect control hub/power source. Ring is for specific long-term experiments (stellar evolution, biospheres). Nearby HI clouds are discarded materials.
         *   **Source Type:** Optical (Hubble), HI radio (WSRT), theoretical modeling. (Ref: `p-1-G25P.md` §II.B.4)
 
@@ -333,7 +333,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Collision previously predicted in ~4.5-5 Gyr. 2025 study (Sawala et al.), including LMC's gravity, revises this to ~50% chance of direct collision in next 10 Gyr. LMC's gravity pulling Milky Way slightly off course. Merger (Milkomeda) would be giant elliptical/lenticular. Sol's fate uncertain (distant orbit, ejection). Earth uninhabitable much sooner (0.5-1.5 Gyr due to Sun's evolution).
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Long-term civilizational planning. Misaligned Architect relics based on older predictions. Factional ideologies clashing over preparation strategies. Deep future intergalactic exodus.
-        *   **Factional Interest:** Very advanced/long-lived species (Ascended, K'tharr).
+        *   **Factional Interest:** Very advanced/long-lived species (Ascended, Twaar).
         *   **Architect Connections/Eryxian Twist:** LMC's gravity subtly manipulated by hidden intelligence (Architects, LMC entity) to alter collision course for unknown reasons. "Milkomeda" is a prophesied "birthplace" for a new cosmic entity.
         *   **Source Type:** HST/Gaia astrometry, N-body simulations, modeling. (Ref: `p-1-G25P.md` §II.C.1)
 
@@ -349,7 +349,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** White dwarf collapses to neutron star (possibly magnetar) without typical Type Ia SN, if mass gain from companion (AIC) or merger (MIC) is right (e.g., ONe WD, rapid accretion). Ejects r-process elements (gold, platinum). Radioactive decay powers kilonova-like transient. Rotation shapes ejecta (polar outflows vs. equatorial torus). Stealthier neutron star formation.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** "Gold rush" sites for heavy elements. Mystery of isolated magnetars or r-process clouds.
-        *   **Factional Interest:** TAM/Human Enterprises (mining). K'tharr (metallurgy).
+        *   **Factional Interest:** TAM/Human Enterprises (mining). Twaar (metallurgy).
         *   **Architect Connections/Eryxian Twist:** Architects "farmed" elements via controlled AIC/MIC or created custom neutron stars. Ejecta pattern is a coded message/map. The progenitor WD was an Architect "seed" artifact.
         *   **Source Type:** Astrophysical simulations, theoretical modeling. (Ref: `p-1-G25P.md` §II.C.3)
 
@@ -357,7 +357,7 @@ This section details the primary star systems associated with the major factions
     *   **Astronomical Data:** Passing stars perturb planetary orbits. Solar System ~50% less stable considering flybys; ~1 in 200 chance of significant disruption in next few Gyr. Pluto has ~5% instability risk. Mercury disruption can cascade. Dominant stability factor for Sol for next 4-4.5 Gyr.
     *   **Eryxian Universe Lore & Significance:**
         *   **Narrative Potential:** Explains ruined civilizations/altered worlds. Future flyby becomes plot point (mitigation/evacuation).
-        *   **Factional Interest:** Long-term planners (Stellar Concord, K'tharr).
+        *   **Factional Interest:** Long-term planners (Stellar Concord, Twaar).
         *   **Architect Connections/Eryxian Twist:** Architects stabilized key systems or deliberately caused/redirected flybys for strategic purposes. A faction learns to induce/redirect them. Sol's "1 in 200 chance" is a known prophecy.
         *   **Source Type:** N-body simulations, stellar dynamics modeling. (Ref: `p-1-G25P.md` §II.C.4)
 
@@ -396,17 +396,17 @@ This section details the primary star systems associated with the major factions
 
 | Phenomenon/Location             | Scientific Basis (Brief)                                                                 | Potential Opportunity/Interest for Faction(s)                                                                                                                                                             | Potential Threat/Hazard for Faction(s)                                                                                                 | Relevant Factions                                                               |
 | :------------------------------ | :--------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ |
-| White Dwarf Habitable Zones     | Long-term stability, unique energy spectrum, close HZ 1                                 | Hidden colonies, unique biological resources (extremophiles), sites for ancient knowledge, long-term research outposts, "second chance" civilizations.                                                         | Gravitational instability if planet migrated recently, unusual radiation spectrum requiring specific adaptation, potential isolation.      | Neuro-Weave, Ancient Human Colonies, K'tharr (research), Ascendancy Transients    |
-| Pulsar Planets (Diamond)        | Carbon-rich remnants of companion stars, extreme environments 7                         | Source of ultra-hard materials (diamond, carbides), exotic crystals, high-density matter for construction or weaponry, study of matter under extreme pressure.                                                     | Extreme radiation (X-ray, gamma-ray, pulsar wind), intense and complex magnetic fields, severe navigational complexity.                | TAM, Human Enterprises, Ascendancy Transients, K'tharr                           |
-| Disintegrating Planets          | Rocky planets vaporizing close to stars, creating dust/gas tails 9                      | "Mining" tails for planetary core/mantle elements, real-time planetary autopsy, studying extreme physics of planetary destruction, harvesting unique chemical species.                                         | Debris impact hazard from tail material, obscuration of sensors, unpredictable energetic events from stellar interaction.             | TAM, Scientific Corps (Human/K'tharr), Ascendancy Transients                     |
-| Gliese 900 b (Ultra-long orbit) | Gas giant with ~1.26M year orbit in triple system, very isolated 12                     | Deep-time observation post, hidden base for clandestine activities or long-term experiments, study of unique evolutionary pathways for isolated life (if any moons).                                             | Extreme cold and darkness, exceptionally difficult to reach/resupply, potential for profound psychological effects of isolation.      | K'tharr (espionage/research), Neuro-Weave, Rogue Human elements, Ascendancy Transients |
+| White Dwarf Habitable Zones     | Long-term stability, unique energy spectrum, close HZ 1                                 | Hidden colonies, unique biological resources (extremophiles), sites for ancient knowledge, long-term research outposts, "second chance" civilizations.                                                         | Gravitational instability if planet migrated recently, unusual radiation spectrum requiring specific adaptation, potential isolation.      | Neuro-Weave, Ancient Human Colonies, Twaar (research), Ascendancy Transients    |
+| Pulsar Planets (Diamond)        | Carbon-rich remnants of companion stars, extreme environments 7                         | Source of ultra-hard materials (diamond, carbides), exotic crystals, high-density matter for construction or weaponry, study of matter under extreme pressure.                                                     | Extreme radiation (X-ray, gamma-ray, pulsar wind), intense and complex magnetic fields, severe navigational complexity.                | TAM, Human Enterprises, Ascendancy Transients, Twaar                           |
+| Disintegrating Planets          | Rocky planets vaporizing close to stars, creating dust/gas tails 9                      | "Mining" tails for planetary core/mantle elements, real-time planetary autopsy, studying extreme physics of planetary destruction, harvesting unique chemical species.                                         | Debris impact hazard from tail material, obscuration of sensors, unpredictable energetic events from stellar interaction.             | TAM, Scientific Corps (Human/Twaar), Ascendancy Transients                     |
+| Gliese 900 b (Ultra-long orbit) | Gas giant with ~1.26M year orbit in triple system, very isolated 12                     | Deep-time observation post, hidden base for clandestine activities or long-term experiments, study of unique evolutionary pathways for isolated life (if any moons).                                             | Extreme cold and darkness, exceptionally difficult to reach/resupply, potential for profound psychological effects of isolation.      | Twaar (espionage/research), Neuro-Weave, Rogue Human elements, Ascendancy Transients |
 | Rogue Planets (PMOs)            | Unbound to stars, disk collision formation, binary PMOs, potential for moons 21           | Mobile bases, untraceable outposts, pristine primordial materials from early disk phases, unique environments for life if moons are habitable and internally heated.                                            | Unpredictable gravitational encounters, potential for swarms of PMOs creating hazardous corridors or impacting settled systems.        | Cygnus Swarm, Pirate Factions, Neuro-Weave, Explorers                             |
-| ASKAP J173608.2-321635          | Erratic, highly polarized radio source near Galactic Center 24                          | Potential unique energy source, new physics discovery, possible alien signal or artifact, strategic importance if it's a controllable or predictable phenomenon.                                                 | Interference with Galactic Center communications/navigation, unpredictable high-energy bursts, unknown underlying cause.             | Neuro-Weave, Ascendancy Transients, K'tharr (scientific/military intelligence)   |
-| Arp 220 (Starburst Core)        | Extreme shocks, unique chemistry, high SN rate in merger remnant 33                       | Harvesting rare molecules/isotopes formed in shocks, studying high-energy astrophysics and starburst physics, potential for new weapon principles based on extreme energy.                                       | Intense radiation fields, frequent supernovae, chaotic gravitational environment, extremely dense and obscuring dust clouds.           | Ascendancy Transients, TAM, Warlike Human Factions, K'tharr (materials science) |
-| Stellar Streams (GD-1)          | Relics of accreted dwarf galaxies/globular clusters, density variations 38              | Tracing galactic history, finding isolated or unusual star systems within streams, potential for "lost" Architect outposts or resources along ancient galactic pathways.                                       | Gravitational perturbations from unseen dark matter subhalos or other massive objects, potentially variable radiation environments. | Explorers Guilds, Archaeologists, K'tharr (mapping), Neuro-Weave (network theory) |
+| ASKAP J173608.2-321635          | Erratic, highly polarized radio source near Galactic Center 24                          | Potential unique energy source, new physics discovery, possible alien signal or artifact, strategic importance if it's a controllable or predictable phenomenon.                                                 | Interference with Galactic Center communications/navigation, unpredictable high-energy bursts, unknown underlying cause.             | Neuro-Weave, Ascendancy Transients, Twaar (scientific/military intelligence)   |
+| Arp 220 (Starburst Core)        | Extreme shocks, unique chemistry, high SN rate in merger remnant 33                       | Harvesting rare molecules/isotopes formed in shocks, studying high-energy astrophysics and starburst physics, potential for new weapon principles based on extreme energy.                                       | Intense radiation fields, frequent supernovae, chaotic gravitational environment, extremely dense and obscuring dust clouds.           | Ascendancy Transients, TAM, Warlike Human Factions, Twaar (materials science) |
+| Stellar Streams (GD-1)          | Relics of accreted dwarf galaxies/globular clusters, density variations 38              | Tracing galactic history, finding isolated or unusual star systems within streams, potential for "lost" Architect outposts or resources along ancient galactic pathways.                                       | Gravitational perturbations from unseen dark matter subhalos or other massive objects, potentially variable radiation environments. | Explorers Guilds, Archaeologists, Twaar (mapping), Neuro-Weave (network theory) |
 | Intergalactic Filaments       | Vast channels of gas/dark matter connecting galaxies 42                               | Faster/safer FTL routes between galaxies, harvesting pristine intergalactic medium for fuel/materials, establishing intergalactic outposts at filament nexuses.                                               | Navigational challenges in voids between filaments, potential for encountering unknown intergalactic nomadic species or threats.       | All Factions with Intergalactic Ambitions/Capabilities, Long-Range Explorers    |
 | Future Double WD Supernova      | Predictable, highly energetic Type Ia supernova in ~23 Gyr 46                             | Long-term strategic planning for observation, scientific study of unique "quadruple detonation," potential to harness energy if technology advances sufficiently.                                                | Localized devastation at ~150ly upon detonation, potential for unexpected precursor events or radiation surges.                    | Long-term planners (Architect-descendants?), Advanced Scientific Factions      |
-| Accretion-Induced Collapse    | Neutron star formation from WD collapse, r-process element (gold) creation 47             | "Mining" sites for freshly synthesized heavy elements (gold, platinum), studying alternative neutron star formation channels, understanding galactic chemical enrichment.                                        | Unpredictable timing of events, potentially unique radiation signatures during collapse, nature of remnant object.                  | TAM, Human Enterprises, K'tharr (metallurgy)                                      |
+| Accretion-Induced Collapse    | Neutron star formation from WD collapse, r-process element (gold) creation 47             | "Mining" sites for freshly synthesized heavy elements (gold, platinum), studying alternative neutron star formation channels, understanding galactic chemical enrichment.                                        | Unpredictable timing of events, potentially unique radiation signatures during collapse, nature of remnant object.                  | TAM, Human Enterprises, Twaar (metallurgy)                                      |
 
 ---
 ## Potential Architect Signatures & Anomalies

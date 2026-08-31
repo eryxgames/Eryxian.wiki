@@ -33,7 +33,7 @@ While countless stars dot the void, certain systems hold pivotal importance in t
     *   **Features:** A binary star system (Er Prime G-type, Er Minor K-type). Gordian Moon itself features extreme [MHD activity](Gordian-Moon#magnetohydrodynamics-and-the-magic-of-gordian), methane-based biochemistry, and unique [Tech Eras](Gordian-Tech-Eras) stemming from its artificial origins and subsequent cataclysm.
 
 *   **Key Factional Systems (Briefly):**
-    *   **K'tharr Prime (Gliese 667 Cc, etc.):** A complex multi-star, multi-planet resonant system, home to the silicon-based [K'tharr Concordance](Other-Civilizations#civilization-1-the-ktharr-concordance).
+    *   **Twaar Prime (Gliese 667 Cc, etc.):** A complex multi-star, multi-planet resonant system, home to the silicon-based [Twaar Concordance](Other-Civilizations#civilization-1-the-ktharr-concordance).
     *   **Cygnus Prime (Kepler-186f, PH1b, etc.):** A chaotic, radiation-rich system resulting from cosmic collisions, now the heart of the consuming [Cygnus Swarm](Other-Civilizations#civilization-2-the-cygnus-swarm).
     *   **Ascendancy's Pyra (Kepler-452b, Kepler-47c, etc.):** A system of intricate orbital mechanics, home to the energy-based [Ascendancy Transcients](Other-Civilizations#civilization-3-the-ascendancy-transcients-of-pyra).
     *   **Serpent's Coil Nebula (Neuro-Weave Collective):** A vibrant star-forming nebula, the domain of the electromagnetically attuned [Neuro-Weave Collective](Other-Civilizations#civilization-23-the-neuro-weave-collective-of-the-serpents-coil-nebula).
